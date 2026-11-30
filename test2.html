@@ -1,1514 +1,2579 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Parenting Classes | WAFAA – Women and Family Ascending Association</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Crisis Intervention Therapy | WAFAA – Women and Family Ascending Association</title>
+
   <meta name="description"
-    content="WAFAA parenting classes: guidance for new and current parents on discipline, hygiene, work–childcare balance and the stress of parenting.">
+    content="WAFAA provides crisis intervention support, private sessions, de-escalation assistance, and resources to help individuals and families navigate difficult situations.">
+
+  <meta name="theme-color" content="#1a235c">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
   <link
-    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
     rel="stylesheet">
+
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
   <style>
     :root {
-      --ink: #1f2a37;
-      --muted: #5b6675;
-      --bg: #fbf9f6;
-      --card: #ffffff;
-      --line: #e8e3db;
-      --primary: #1f6f6b;
-      /* deep teal */
-      --primary-dark: #154f4c;
-      --accent: #e0824f;
-      /* warm terracotta */
-      --soft: #e8f2f0;
-      --sand: #f4ede3;
-      --radius: 18px;
-      --shadow: 0 10px 30px rgba(31, 42, 55, .08);
+      --ink: #1a235c;
+      --ink-soft: #293052;
+      --deep: #171b35;
+
+      --cream: #f8f5ef;
+      --paper: #fffdf9;
+
+      --lavender: #ded9f5;
+      --lavender-soft: #eeebfb;
+
+      --coral: #f25d4d;
+      --coral-dark: #d94c3e;
+      --peach: #f7c2a8;
+
+      --muted: #77788b;
+      --line: rgba(23, 27, 53, .14);
+
+      --shadow: 0 14px 40px rgba(23, 27, 53, .10);
+      --shadow-lg: 0 25px 70px rgba(23, 27, 53, .16);
+
+      --font-body: "DM Sans", sans-serif;
+      --font-heading: "Playfair Display", serif;
     }
 
     * {
-      box-sizing: border-box;
       margin: 0;
-      padding: 0
+      padding: 0;
+      box-sizing: border-box;
     }
 
     html {
-      scroll-behavior: smooth
+      scroll-behavior: smooth;
+      scroll-padding-top: 100px;
     }
 
     body {
-      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      font-family: var(--font-body);
+      background: var(--cream);
       color: var(--ink);
-      background: var(--bg);
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased
-    }
-
-    img {
-      max-width: 100%;
-      display: block
+      overflow-x: hidden;
     }
 
     a {
+      text-decoration: none;
       color: inherit;
-      text-decoration: none
     }
 
-    h1,
-    h2,
-    h3 {
-      font-family: Fraunces, Georgia, serif;
-      line-height: 1.15;
-      color: var(--ink)
+    button {
+      font: inherit;
     }
 
-    .wrap {
-      width: min(1120px, 100% - 40px);
-      margin-inline: auto
-    }
-
-    /* Header */
-    .topbar {
-      background: var(--primary-dark);
-      color: #dcebe9;
-      font-size: .85rem
-    }
-
-    .topbar .wrap {
-      display: flex;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 8px 0;
-      flex-wrap: wrap
-    }
-
-    .topbar a:hover {
-      color: #fff;
-      text-decoration: underline
-    }
-
-
-    /* ---------------------------------------------------------------- */
-
-    header.site {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: rgba(251, 249, 246, .92);
-      backdrop-filter: blur(10px);
-    }
-
-    .nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 14px 0;
-      gap: 20px
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px
-    }
-
-    .brand img {
-      height: 46px;
-      width: auto;
-      border-radius: 8px
-    }
-
-    .brand span {
-      font-family: Fraunces, serif;
-      font-weight: 700;
-      font-size: 1.25rem;
-      letter-spacing: .02em;
-      color: var(--primary-dark)
-    }
-
-    .brand small {
+    img {
       display: block;
-      font-family: Inter, sans-serif;
-      font-weight: 500;
-      font-size: .68rem;
-      letter-spacing: .04em;
-      color: var(--muted);
-      line-height: 1.2
+      max-width: 100%;
     }
 
-    nav ul {
-      list-style: none;
-      display: flex;
-      gap: 6px;
-      align-items: center
+    .container {
+      width: min(1180px, calc(100% - 48px));
+      margin-inline: auto;
     }
 
-    nav a.link {
-      padding: 9px 14px;
-      border-radius: 999px;
-      font-weight: 500;
-      font-size: .95rem;
-      color: var(--ink)
-    }
-
-    nav a.link:hover,
-    nav a.link.active {
-      background: var(--soft);
-      color: var(--primary-dark)
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 13px 24px;
-      border-radius: 999px;
-      font-weight: 600;
-      font-size: .95rem;
-      border: 2px solid transparent;
-      transition: .2s;
-      cursor: pointer
-    }
-
-    .btn-primary {
-      background: var(--primary);
-      color: #fff
-    }
-
-    .btn-primary:hover {
-      background: var(--primary-dark);
-      transform: translateY(-1px)
-    }
-
-    .btn-accent {
-      background: var(--accent);
-      color: #fff
-    }
-
-    .btn-accent:hover {
-      filter: brightness(.93);
-      transform: translateY(-1px)
-    }
-
-    .btn-ghost {
-      border-color: var(--primary);
-      color: var(--primary-dark)
-    }
-
-    .btn-ghost:hover {
-      background: var(--primary);
-      color: #fff
-    }
-
-    .menu-btn {
-      display: none;
-      background: none;
-      border: 1px solid var(--line);
-      border-radius: 10px;
-      padding: 8px 12px;
-      font-size: 1.1rem;
-      cursor: pointer
-    }
-
-
-/* ------------------------------------------------------------ */
-
-    /* Hero */
-    .hero {
-      position: relative;
-      background: linear-gradient(135deg, #17504d 0%, #1f6f6b 55%, #2a8b85 100%);
-      color: #fff;
-      overflow: hidden
-    }
-
-    .hero::before {
-      content: "";
-      position: absolute;
-      right: -120px;
-      top: -120px;
-      width: 420px;
-      height: 420px;
-      border-radius: 50%;
-      background: rgba(224, 130, 79, .22)
-    }
-
-    .hero::after {
-      content: "";
-      position: absolute;
-      left: -80px;
-      bottom: -140px;
-      width: 320px;
-      height: 320px;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, .07)
-    }
-
-    .hero .wrap {
-      position: relative;
-      z-index: 1;
-      display: grid;
-      grid-template-columns: 1.15fr .85fr;
-      gap: 56px;
-      align-items: center;
-      padding: 84px 0 92px
-    }
-
-    .crumbs {
-      font-size: .88rem;
-      opacity: .85;
-      margin-bottom: 18px
-    }
-
-    .crumbs a:hover {
-      text-decoration: underline
-    }
-
-    .eyebrow {
-      display: inline-block;
-      background: rgba(255, 255, 255, .14);
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: .78rem;
-      font-weight: 600;
-      letter-spacing: .08em;
-      text-transform: uppercase;
-      margin-bottom: 20px
-    }
-
-    .hero h1 {
-      color: #fff;
-      font-size: clamp(2.4rem, 5vw, 3.8rem);
-      margin-bottom: 20px;
-      font-weight: 600
-    }
-
-    .hero p.lead {
-      font-size: 1.15rem;
-      color: #e3f0ee;
-      max-width: 56ch;
-      margin-bottom: 32px
-    }
-
-    .hero .actions {
-      display: flex;
-      gap: 14px;
-      flex-wrap: wrap
-    }
-
-    .hero .btn-ghost {
-      border-color: rgba(255, 255, 255, .7);
-      color: #fff
-    }
-
-    .hero .btn-ghost:hover {
-      background: #fff;
-      color: var(--primary-dark)
-    }
-
-    .hero-card {
-      background: rgba(255, 255, 255, .1);
-      border: 1px solid rgba(255, 255, 255, .22);
-      border-radius: var(--radius);
-      padding: 32px;
-      backdrop-filter: blur(6px)
-    }
-
-    .hero-card h3 {
-      color: #fff;
-      font-size: 1.25rem;
-      margin-bottom: 14px;
-      font-family: Inter, sans-serif;
-      font-weight: 600;
-      letter-spacing: .01em
-    }
-
-    .hero-card ul {
-      list-style: none;
-      display: grid;
-      gap: 12px
-    }
-
-    .hero-card li {
-      display: flex;
-      gap: 12px;
-      align-items: flex-start;
-      color: #eaf5f3;
-      font-size: .98rem
-    }
-
-    .tick {
-      flex: none;
-      width: 22px;
-      height: 22px;
-      border-radius: 50%;
-      background: var(--accent);
-      display: grid;
-      place-items: center;
-      font-size: .72rem;
-      color: #fff;
-      margin-top: 2px
-    }
-
-
-
-
-
-
-
-
-    
-    /* Sections */
-    section {
-      padding: 88px 0
-    }
-
-    .section-head {
-      max-width: 680px;
-      margin-bottom: 48px
-    }
-
-    .section-head .tag {
-      color: var(--accent);
-      font-weight: 600;
-      letter-spacing: .1em;
-      text-transform: uppercase;
-      font-size: .78rem;
-      margin-bottom: 10px;
-      display: block
-    }
-
-    .section-head h2 {
-      font-size: clamp(1.9rem, 3.4vw, 2.6rem);
-      margin-bottom: 14px
-    }
-
-    .section-head p {
-      color: var(--muted);
-      font-size: 1.05rem
-    }
-
-    /* Intro */
-    .intro {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 56px;
-      align-items: center
-    }
-
-    .intro .photo {
-      border-radius: var(--radius);
-      overflow: hidden;
-      box-shadow: var(--shadow);
-      background: var(--sand);
-      padding: 28px;
-      display: grid;
-      place-items: center;
-      min-height: 320px
-    }
-
-    .intro .photo img {
-      max-height: 340px;
-      width: auto;
-      object-fit: contain
-    }
-
-    .intro p {
-      color: var(--muted);
-      font-size: 1.08rem;
-      margin-bottom: 16px
-    }
-
-    .intro blockquote {
-      border-left: 4px solid var(--accent);
-      padding: 6px 0 6px 20px;
-      font-family: Fraunces, serif;
-      font-size: 1.25rem;
-      color: var(--ink);
-      margin-top: 22px
-    }
-
-    /* Cards */
-    .topics {
-      background: var(--sand)
-    }
-
-    .grid4 {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 22px
-    }
-
-    .card {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      padding: 30px 26px;
-      box-shadow: var(--shadow);
-      transition: .25s
-    }
-
-    .card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 16px 40px rgba(31, 42, 55, .12)
-    }
-
-    .icon {
-      width: 54px;
-      height: 54px;
-      border-radius: 14px;
-      background: var(--soft);
-      display: grid;
-      place-items: center;
-      margin-bottom: 18px;
-      color: var(--primary)
-    }
-
-    .icon svg {
-      width: 28px;
-      height: 28px
-    }
-
-    .card h3 {
-      font-size: 1.2rem;
-      margin-bottom: 8px
-    }
-
-    .card p {
-      color: var(--muted);
-      font-size: .95rem
-    }
-
-    /* Who */
-    .split {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 24px
-    }
-
-    .panel {
-      border-radius: var(--radius);
-      padding: 40px;
-      border: 1px solid var(--line);
-      background: var(--card);
-      box-shadow: var(--shadow)
-    }
-
-    .panel.dark {
-      background: var(--primary-dark);
-      color: #e3f0ee;
-      border-color: transparent
-    }
-
-    .panel.dark h3 {
-      color: #fff
-    }
-
-    .panel h3 {
-      font-size: 1.5rem;
-      margin-bottom: 12px
-    }
-
-    .panel p {
-      color: var(--muted)
-    }
-
-    .panel.dark p {
-      color: #cfe3e0
-    }
-
-    /* Videos */
-    .videos {
-      background: #fff
-    }
-
-    .vgrid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 28px
-    }
-
-    .vcard {
-      background: var(--bg);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      overflow: hidden;
-      box-shadow: var(--shadow)
-    }
-
-    .frame {
-      position: relative;
-      aspect-ratio: 16/9;
-      background: #0d1b1a
-    }
-
-    .frame iframe {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      border: 0
-    }
-
-    .vcard .meta {
-      padding: 20px 24px
-    }
-
-    .vcard h3 {
-      font-size: 1.15rem;
-      margin-bottom: 4px
-    }
-
-    .vcard p {
-      color: var(--muted);
-      font-size: .92rem
-    }
-
-    /* CTA */
-    .cta {
-      background: linear-gradient(135deg, var(--accent), #c96a39);
-      color: #fff;
-      border-radius: 28px;
-      padding: 64px 48px;
-      text-align: center;
-      box-shadow: var(--shadow)
-    }
-
-    .cta h2 {
-      color: #fff;
-      font-size: clamp(1.8rem, 3.4vw, 2.5rem);
-      margin-bottom: 14px
-    }
-
-    .cta p {
-      max-width: 58ch;
-      margin: 0 auto 30px;
-      color: #fff3ea;
-      font-size: 1.08rem
-    }
-
-    .cta .actions {
-      display: flex;
-      gap: 14px;
-      justify-content: center;
-      flex-wrap: wrap
-    }
-
-    .cta .btn-light {
-      background: #fff;
-      color: #a8501f
-    }
-
-    .cta .btn-light:hover {
-      background: #fff3ea;
-      transform: translateY(-1px)
-    }
-
-    .cta .btn-ghost {
-      border-color: #fff;
-      color: #fff
-    }
-
-    .cta .btn-ghost:hover {
-      background: #fff;
-      color: #a8501f
-    }
-
-    /* Related */
-    .related {
-      padding-top: 0
-    }
-
-    .rel-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px
-    }
-
-    .rel {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 20px 24px;
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      font-weight: 600;
-      transition: .2s
-    }
-
-    .rel:hover {
-      border-color: var(--primary);
-      color: var(--primary-dark);
-      transform: translateX(3px)
-    }
-
-    .rel span {
-      color: var(--accent)
-    }
-
-    /* Footer */
-    footer {
-      background: #13222a;
-      color: #b9c5cc;
-      padding: 64px 0 28px
-    }
-
-    .fgrid {
-      display: grid;
-      grid-template-columns: 1.4fr 1fr 1fr;
-      gap: 40px;
-      padding-bottom: 40px;
-      border-bottom: 1px solid rgba(255, 255, 255, .1)
-    }
-
-    footer h4 {
-      color: #fff;
-      font-size: .95rem;
-      margin-bottom: 14px;
-      font-weight: 600;
-      letter-spacing: .04em
-    }
-
-    footer p {
-      font-size: .93rem;
-      max-width: 42ch
-    }
-
-    footer ul {
-      list-style: none;
-      display: grid;
-      gap: 9px;
-      font-size: .93rem
-    }
-
-    footer a:hover {
-      color: #fff
-    }
-
-    .socials {
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-      margin-top: 18px
-    }
-
-    .socials a {
-      padding: 7px 13px;
-      border: 1px solid rgba(255, 255, 255, .2);
-      border-radius: 999px;
-      font-size: .82rem
-    }
-
-    .socials a:hover {
-      background: #fff;
-      color: #13222a
-    }
-
-    .copy {
-      padding-top: 24px;
-      font-size: .84rem;
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 8px
-    }
-
-    @media(max-width:960px) {
-
-      .hero .wrap,
-      .intro,
-      .split,
-      .vgrid {
-        grid-template-columns: 1fr
-      }
-
-      .grid4 {
-        grid-template-columns: repeat(2, 1fr)
-      }
-
-      .rel-grid {
-        grid-template-columns: 1fr 1fr
-      }
-
-      .fgrid {
-        grid-template-columns: 1fr 1fr
-      }
-
-      .hero .wrap {
-        padding: 60px 0 68px;
-        gap: 36px
-      }
-    }
-
-    @media(max-width:760px) {
-      .menu-btn {
-        display: block
-      }
-
-      nav {
-        position: absolute;
-        left: 0;
-        right: 0;
-        top: 100%;
-        background: var(--bg);
-        border-bottom: 1px solid var(--line);
-        display: none;
-        padding: 12px 20px 20px
-      }
-
-      nav.open {
-        display: block
-      }
-
-      nav ul {
-        flex-direction: column;
-        align-items: stretch
-      }
-
-      nav a.link {
-        display: block
-      }
-
-      .brand small {
-        display: none
-      }
-
-      section {
-        padding: 64px 0
-      }
-
-      .grid4,
-      .rel-grid,
-      .fgrid {
-        grid-template-columns: 1fr
-      }
-
-      .cta {
-        padding: 44px 24px
-      }
-
-      .panel {
-        padding: 28px
-      }
-    }
+    /* =========================
+       SCROLL PROGRESS
+    ========================= */
 
-    /* ===== Animations ===== */
     .progress {
       position: fixed;
       top: 0;
       left: 0;
-      height: 3px;
       width: 100%;
-      transform-origin: 0 50%;
+      height: 3px;
+      background: linear-gradient(90deg, var(--coral), var(--lavender));
       transform: scaleX(0);
-      background: linear-gradient(90deg, var(--accent), var(--primary));
-      z-index: 100
+      transform-origin: left;
+      z-index: 3000;
     }
 
-    header.site {
-      transition: box-shadow .3s, padding .3s
+    /* =========================
+       TOP BAR
+    ========================= */
+
+    .topbar {
+      background: var(--deep);
+      color: rgba(255, 255, 255, .8);
+      padding: 10px 0;
+      font-size: 12px;
     }
 
-    header.site.scrolled {
-      box-shadow: 0 8px 24px rgba(31, 42, 55, .08)
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
     }
 
-    header.site.scrolled .nav {
-      padding: 8px 0
+    .topbar-info,
+    .topbar-social {
+      display: flex;
+      align-items: center;
+      gap: 20px;
     }
 
-    .nav {
-      transition: padding .3s
+    .topbar a {
+      transition: color .3s ease;
     }
 
-    .brand img {
-      transition: height .3s
+    .topbar a:hover {
+      color: var(--peach);
     }
 
-    header.site.scrolled .brand img {
-      height: 38px
+    .topbar i {
+      color: var(--peach);
+      margin-right: 7px;
     }
 
-    /* scroll reveal (only when JS is running) */
-    html.js .reveal {
+    .topbar-social {
+      gap: 15px;
+    }
+
+    /* =========================
+       HEADER / NAVIGATION
+    ========================= */
+
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 2000;
+      background: rgba(255, 253, 249, .94);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(23, 27, 53, .07);
+      transition: box-shadow .3s ease, background .3s ease;
+    }
+
+    .header.scrolled {
+      box-shadow: 0 8px 30px rgba(23, 27, 53, .09);
+      background: rgba(255, 253, 249, .98);
+    }
+
+    .nav-container {
+      min-height: 88px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .logo img {
+      width: 62px;
+      height: 62px;
+      object-fit: contain;
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .logo-text strong {
+      color: var(--ink);
+      font-size: 19px;
+      font-weight: 700;
+      letter-spacing: -.5px;
+    }
+
+    .logo-text span {
+      color: var(--muted);
+      font-size: 9px;
+      letter-spacing: 1.3px;
+      text-transform: uppercase;
+      margin-top: 5px;
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      list-style: none;
+    }
+
+    .nav-menu > li {
+      position: relative;
+    }
+
+    .nav-menu > li > a {
+      color: var(--ink-soft);
+      font-size: 13px;
+      font-weight: 600;
+      transition: color .3s ease;
+      padding: 35px 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .nav-menu > li > a:hover,
+    .nav-menu > li > a.active {
+      color: var(--coral);
+    }
+
+    .nav-menu > li > a i {
+      font-size: 9px;
+    }
+
+    .dropdown {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      width: 245px;
+      padding: 12px;
+      list-style: none;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      box-shadow: var(--shadow-lg);
       opacity: 0;
-      transform: translateY(34px);
-      transition: opacity .8s cubic-bezier(.2, .7, .2, 1), transform .8s cubic-bezier(.2, .7, .2, 1);
-      transition-delay: var(--d, 0s)
+      visibility: hidden;
+      transform: translateY(12px);
+      transition: .3s ease;
     }
 
-    html.js .reveal.left {
-      transform: translateX(-40px)
-    }
-
-    html.js .reveal.right {
-      transform: translateX(40px)
-    }
-
-    html.js .reveal.zoom {
-      transform: scale(.94)
-    }
-
-    html.js .reveal.in {
+    .nav-menu li:hover > .dropdown {
       opacity: 1;
-      transform: none
+      visibility: visible;
+      transform: translateY(0);
     }
 
-    /* hero entrance */
-    @keyframes fadeUp {
-      from {
-        opacity: 0;
-        transform: translateY(28px)
-      }
-
-      to {
-        opacity: 1;
-        transform: none
-      }
+    .dropdown li a {
+      display: block;
+      padding: 11px 13px;
+      color: var(--ink-soft);
+      font-size: 12px;
+      border-radius: 8px;
+      transition: .25s ease;
     }
 
-    @keyframes floatA {
-
-      0%,
-      100% {
-        transform: translate(0, 0)
-      }
-
-      50% {
-        transform: translate(-26px, 30px)
-      }
+    .dropdown li a:hover {
+      background: var(--lavender-soft);
+      color: var(--coral-dark);
+      padding-left: 18px;
     }
 
-    @keyframes floatB {
-
-      0%,
-      100% {
-        transform: translate(0, 0)
-      }
-
-      50% {
-        transform: translate(30px, -24px)
-      }
+    .nav-cta {
+      background: var(--coral);
+      color: #fff !important;
+      padding: 13px 20px !important;
+      border-radius: 30px;
+      transition: .3s ease;
     }
 
-    @keyframes pop {
-      0% {
-        transform: scale(0)
-      }
-
-      70% {
-        transform: scale(1.2)
-      }
-
-      100% {
-        transform: scale(1)
-      }
+    .nav-cta:hover {
+      background: var(--coral-dark);
+      color: #fff !important;
+      transform: translateY(-2px);
     }
 
-    @keyframes shine {
-      0% {
-        left: -60%
-      }
-
-      60%,
-      100% {
-        left: 130%
-      }
+    .menu-toggle {
+      display: none;
+      width: 44px;
+      height: 44px;
+      border: 0;
+      border-radius: 50%;
+      background: var(--lavender-soft);
+      color: var(--ink);
+      font-size: 19px;
+      cursor: pointer;
     }
 
-    @keyframes bob {
+    /* =========================
+       HERO
+    ========================= */
 
-      0%,
-      100% {
-        transform: translateY(0)
-      }
-
-      50% {
-        transform: translateY(-10px)
-      }
+    .hero {
+      position: relative;
+      min-height: 590px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      color: #fff;
+      background: var(--deep);
     }
 
     .hero::before {
-      animation: floatA 14s ease-in-out infinite
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 85% 20%, rgba(222, 217, 245, .2), transparent 30%),
+        radial-gradient(circle at 15% 90%, rgba(242, 93, 77, .18), transparent 35%),
+        linear-gradient(110deg, #171b35 0%, #1a235c 60%, #293052 100%);
     }
 
     .hero::after {
-      animation: floatB 17s ease-in-out infinite
+      content: "";
+      position: absolute;
+      width: 480px;
+      height: 480px;
+      border: 1px solid rgba(255, 255, 255, .12);
+      border-radius: 50%;
+      right: -100px;
+      top: -150px;
+      box-shadow:
+        0 0 0 55px rgba(255, 255, 255, .025),
+        0 0 0 110px rgba(255, 255, 255, .02);
     }
 
-    .hero .crumbs,
-    .hero .eyebrow,
-    .hero h1,
-    .hero p.lead,
-    .hero .actions,
-    .hero-card {
-      opacity: 0;
-      animation: fadeUp .9s cubic-bezier(.2, .7, .2, 1) forwards
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      align-items: center;
+      gap: 60px;
+      padding-top: 85px;
+      padding-bottom: 85px;
     }
 
-    .hero .crumbs {
-      animation-delay: .05s
+    .hero-content {
+      max-width: 680px;
     }
 
-    .hero .eyebrow {
-      animation-delay: .15s
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--peach);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 28px;
+      height: 2px;
+      background: var(--coral);
     }
 
     .hero h1 {
-      animation-delay: .25s
+      font-family: var(--font-heading);
+      font-size: clamp(43px, 5.2vw, 68px);
+      line-height: 1.1;
+      font-weight: 600;
+      letter-spacing: -1.5px;
+      margin-bottom: 25px;
     }
 
-    .hero p.lead {
-      animation-delay: .4s
+    .hero h1 span {
+      color: var(--peach);
     }
 
-    .hero .actions {
-      animation-delay: .55s
+    .hero-description {
+      max-width: 580px;
+      color: rgba(255, 255, 255, .78);
+      font-size: 15px;
+      line-height: 1.9;
+      margin-bottom: 32px;
     }
 
-    .hero-card {
-      animation-delay: .5s
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
     }
 
-    .hero-card li .tick {
-      transform: scale(0);
-      animation: pop .5s cubic-bezier(.3, 1.6, .5, 1) forwards
-    }
-
-    .hero-card li:nth-child(1) .tick {
-      animation-delay: 1s
-    }
-
-    .hero-card li:nth-child(2) .tick {
-      animation-delay: 1.15s
-    }
-
-    .hero-card li:nth-child(3) .tick {
-      animation-delay: 1.3s
-    }
-
-    .hero-card li:nth-child(4) .tick {
-      animation-delay: 1.45s
-    }
-
-    /* buttons: shine sweep */
     .btn {
-      position: relative;
-      overflow: hidden
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      padding: 15px 25px;
+      border-radius: 35px;
+      font-size: 13px;
+      font-weight: 700;
+      transition: .3s ease;
     }
 
-    .btn-accent::after,
-    .btn-light::after {
+    .btn-primary {
+      background: linear-gradient(135deg, var(--coral), var(--coral-dark));
+      color: #fff;
+      box-shadow: 0 10px 25px rgba(242, 93, 77, .2);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 15px 30px rgba(242, 93, 77, .3);
+    }
+
+    .btn-outline {
+      border: 1px solid rgba(255, 255, 255, .3);
+      color: #fff;
+    }
+
+    .btn-outline:hover {
+      background: #fff;
+      color: var(--ink);
+    }
+
+    .hero-visual {
+      position: relative;
+      min-height: 390px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-image-frame {
+      position: relative;
+      width: min(100%, 440px);
+      height: 360px;
+      padding: 14px;
+      border: 1px solid rgba(255, 255, 255, .2);
+      background: rgba(255, 255, 255, .09);
+      backdrop-filter: blur(10px);
+      border-radius: 45% 45% 20px 20px;
+      overflow: hidden;
+      transform: rotate(2deg);
+    }
+
+    .hero-image-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: inherit;
+      transform: rotate(-2deg) scale(1.02);
+    }
+
+    .hero-floating {
+      position: absolute;
+      bottom: 5px;
+      left: -25px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 18px 22px;
+      border-radius: 15px;
+      color: var(--ink);
+      background: var(--paper);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .hero-floating-icon {
+      width: 45px;
+      height: 45px;
+      display: grid;
+      place-items: center;
+      color: var(--coral);
+      background: var(--lavender-soft);
+      border-radius: 12px;
+      font-size: 20px;
+    }
+
+    .hero-floating strong {
+      display: block;
+      font-size: 13px;
+      margin-bottom: 4px;
+    }
+
+    .hero-floating span {
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    .breadcrumb {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 25px;
+      color: rgba(255, 255, 255, .55);
+      font-size: 11px;
+    }
+
+    .breadcrumb a:hover {
+      color: var(--peach);
+    }
+
+    /* =========================
+       EMERGENCY NOTICE
+    ========================= */
+
+    .emergency-section {
+      position: relative;
+      z-index: 5;
+      margin-top: -35px;
+    }
+
+    .emergency-card {
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      align-items: center;
+      gap: 25px;
+      padding: 28px 35px;
+      background: var(--paper);
+      border: 1px solid rgba(242, 93, 77, .25);
+      border-left: 5px solid var(--coral);
+      border-radius: 18px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .emergency-icon {
+      width: 58px;
+      height: 58px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      color: #fff;
+      background: var(--coral);
+      border-radius: 17px;
+      font-size: 23px;
+    }
+
+    .emergency-content h2 {
+      color: var(--ink);
+      font-size: 17px;
+      margin-bottom: 7px;
+    }
+
+    .emergency-content p {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    .emergency-number {
+      min-width: 125px;
+      text-align: center;
+      padding: 15px 22px;
+      color: #fff;
+      background: var(--ink);
+      border-radius: 12px;
+    }
+
+    .emergency-number span {
+      display: block;
+      color: var(--peach);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 4px;
+    }
+
+    .emergency-number strong {
+      font-size: 27px;
+      letter-spacing: 2px;
+    }
+
+    /* =========================
+       SECTION GENERAL
+    ========================= */
+
+    section {
+      position: relative;
+    }
+
+    .section-padding {
+      padding: 110px 0;
+    }
+
+    .section-heading {
+      max-width: 700px;
+      margin-bottom: 45px;
+    }
+
+    .section-heading.center {
+      margin-inline: auto;
+      text-align: center;
+    }
+
+    .section-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--coral-dark);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      margin-bottom: 17px;
+    }
+
+    .section-label::before {
+      content: "";
+      width: 25px;
+      height: 2px;
+      background: var(--coral);
+    }
+
+    .section-heading h2 {
+      color: var(--ink);
+      font-family: var(--font-heading);
+      font-size: clamp(32px, 4vw, 46px);
+      line-height: 1.2;
+      margin-bottom: 18px;
+    }
+
+    .section-heading h2 span {
+      color: var(--coral);
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.9;
+    }
+
+    /* =========================
+       INTRO SECTION
+    ========================= */
+
+    .intro {
+      padding-top: 100px;
+      background: var(--cream);
+    }
+
+    .intro-grid {
+      display: grid;
+      grid-template-columns: .95fr 1.05fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .intro-visual {
+      position: relative;
+      min-height: 450px;
+    }
+
+    .intro-image {
+      position: absolute;
+      inset: 0 35px 35px 0;
+      overflow: hidden;
+      border-radius: 22px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .intro-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .intro-image::after {
       content: "";
       position: absolute;
-      top: 0;
-      left: -60%;
-      width: 40%;
-      height: 100%;
-      background: linear-gradient(100deg, transparent, rgba(255, 255, 255, .45), transparent);
-      transform: skewX(-20deg);
-      animation: shine 4.5s ease-in-out infinite
+      inset: 0;
+      background: linear-gradient(0deg, rgba(26, 35, 92, .22), transparent 60%);
     }
 
-    .btn:active {
-      transform: scale(.97)
+    .intro-decoration {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      width: 170px;
+      height: 170px;
+      border: 12px solid var(--lavender);
+      border-radius: 20px;
+      z-index: -1;
     }
 
-    /* cards */
-    .card {
-      transform-style: preserve-3d;
-      will-change: transform
+    .intro-badge {
+      position: absolute;
+      bottom: 65px;
+      right: -10px;
+      width: 135px;
+      height: 135px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      border-radius: 50%;
+      background: var(--coral);
+      color: #fff;
+      box-shadow: var(--shadow);
     }
 
-    .card .icon {
-      transition: transform .4s cubic-bezier(.3, 1.6, .5, 1), background .3s, color .3s
+    .intro-badge i {
+      font-size: 25px;
+      margin-bottom: 8px;
     }
 
-    .card:hover .icon {
-      transform: rotate(-8deg) scale(1.12);
-      background: var(--primary);
-      color: #fff
+    .intro-badge strong {
+      font-family: var(--font-heading);
+      font-size: 15px;
     }
 
-    .panel {
-      transition: transform .3s, box-shadow .3s
+    .intro-badge span {
+      font-size: 10px;
+      margin-top: 3px;
+      opacity: .85;
     }
 
-    .panel:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 18px 44px rgba(31, 42, 55, .14)
+    .intro-content h2 {
+      color: var(--ink);
+      font-family: var(--font-heading);
+      font-size: clamp(32px, 4vw, 45px);
+      line-height: 1.2;
+      margin-bottom: 22px;
     }
 
-    .intro .photo img {
-      animation: bob 6s ease-in-out infinite
+    .intro-content h2 span {
+      color: var(--coral);
     }
 
-    .vcard {
-      transition: transform .3s, box-shadow .3s
+    .intro-content p {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.95;
+      margin-bottom: 18px;
     }
 
-    .vcard:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 18px 44px rgba(31, 42, 55, .14)
+    .intro-points {
+      display: grid;
+      gap: 13px;
+      margin-top: 25px;
     }
 
-    .rel span {
-      display: inline-block;
-      transition: transform .25s
+    .intro-point {
+      display: flex;
+      align-items: flex-start;
+      gap: 13px;
+      color: var(--ink-soft);
+      font-size: 13px;
+      font-weight: 600;
     }
 
-    .rel:hover span {
-      transform: translateX(6px)
+    .intro-point i {
+      color: var(--coral);
+      margin-top: 3px;
     }
 
-    .socials a {
-      transition: .25s
+    /* =========================
+       HOW WE HELP
+    ========================= */
+
+    .help-section {
+      background: var(--paper);
     }
 
-    .socials a:hover {
-      transform: translateY(-3px)
+    .help-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
     }
 
-    .section-head .tag::before {
+    .help-card {
+      position: relative;
+      padding: 35px 30px;
+      min-height: 260px;
+      background: var(--cream);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      overflow: hidden;
+      transition: transform .4s ease, box-shadow .4s ease, border-color .4s ease;
+    }
+
+    .help-card::after {
       content: "";
-      display: inline-block;
-      width: 0;
-      height: 2px;
-      background: var(--accent);
-      vertical-align: middle;
-      margin-right: 0;
-      transition: width .6s .3s, margin .6s .3s
+      position: absolute;
+      width: 120px;
+      height: 120px;
+      right: -55px;
+      bottom: -55px;
+      border-radius: 50%;
+      background: var(--lavender);
+      opacity: .65;
+      transition: transform .4s ease;
     }
 
-    .section-head.in .tag::before,
-    .reveal.in .tag::before {
-      width: 28px;
-      margin-right: 10px
+    .help-card:hover {
+      transform: translateY(-9px);
+      border-color: rgba(242, 93, 77, .35);
+      box-shadow: var(--shadow);
     }
 
-    @media(max-width:760px) {
-      nav {
-        display: block;
-        opacity: 0;
-        transform: translateY(-8px);
-        pointer-events: none
+    .help-card:hover::after {
+      transform: scale(1.5);
+    }
+
+    .help-icon {
+      width: 55px;
+      height: 55px;
+      display: grid;
+      place-items: center;
+      color: var(--coral);
+      background: var(--lavender-soft);
+      border-radius: 15px;
+      font-size: 22px;
+      margin-bottom: 24px;
+    }
+
+    .help-card h3 {
+      color: var(--ink);
+      font-size: 17px;
+      margin-bottom: 12px;
+    }
+
+    .help-card p {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.85;
+    }
+
+    /* =========================
+       PROCESS SECTION
+    ========================= */
+
+    .process-section {
+      background: var(--lavender-soft);
+      overflow: hidden;
+    }
+
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+      position: relative;
+    }
+
+    .process-grid::before {
+      content: "";
+      position: absolute;
+      top: 35px;
+      left: 16%;
+      right: 16%;
+      border-top: 1px dashed rgba(26, 35, 92, .3);
+    }
+
+    .process-card {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      padding: 10px 20px;
+    }
+
+    .process-number {
+      width: 70px;
+      height: 70px;
+      display: grid;
+      place-items: center;
+      margin: 0 auto 25px;
+      color: #fff;
+      background: var(--ink);
+      border: 8px solid var(--lavender-soft);
+      border-radius: 50%;
+      font-family: var(--font-heading);
+      font-size: 20px;
+      box-shadow: 0 0 0 1px rgba(26, 35, 92, .2);
+    }
+
+    .process-card h3 {
+      color: var(--ink);
+      font-size: 17px;
+      margin-bottom: 12px;
+    }
+
+    .process-card p {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.85;
+    }
+
+    /* =========================
+       SUPPORT MESSAGE
+    ========================= */
+
+    .support-section {
+      background: var(--paper);
+    }
+
+    .support-card {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: 40px;
+      padding: 55px 60px;
+      overflow: hidden;
+      border-radius: 25px;
+      color: #fff;
+      background: linear-gradient(120deg, var(--deep), var(--ink));
+    }
+
+    .support-card::before {
+      content: "";
+      position: absolute;
+      width: 350px;
+      height: 350px;
+      right: 10%;
+      top: -220px;
+      border: 1px solid rgba(255, 255, 255, .12);
+      border-radius: 50%;
+      box-shadow: 0 0 0 40px rgba(255, 255, 255, .025);
+    }
+
+    .support-content {
+      position: relative;
+      z-index: 1;
+      max-width: 700px;
+    }
+
+    .support-content .section-label {
+      color: var(--peach);
+    }
+
+    .support-content h2 {
+      font-family: var(--font-heading);
+      font-size: clamp(30px, 4vw, 43px);
+      line-height: 1.2;
+      margin-bottom: 17px;
+    }
+
+    .support-content p {
+      color: rgba(255, 255, 255, .72);
+      font-size: 14px;
+      line-height: 1.9;
+    }
+
+    .support-icon {
+      position: relative;
+      z-index: 1;
+      width: 120px;
+      height: 120px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      color: var(--peach);
+      border: 1px solid rgba(255, 255, 255, .25);
+      border-radius: 50%;
+      font-size: 45px;
+    }
+
+    /* =========================
+       TESTIMONIAL
+    ========================= */
+
+    .testimonial-section {
+      background: var(--cream);
+    }
+
+    .testimonial-card {
+      max-width: 850px;
+      margin: 0 auto;
+      padding: 55px;
+      text-align: center;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 25px;
+      box-shadow: var(--shadow);
+    }
+
+    .quote-icon {
+      color: var(--coral);
+      font-size: 42px;
+      margin-bottom: 22px;
+    }
+
+    .testimonial-card blockquote {
+      color: var(--ink-soft);
+      font-family: var(--font-heading);
+      font-size: clamp(20px, 3vw, 27px);
+      line-height: 1.6;
+      margin-bottom: 25px;
+    }
+
+    .testimonial-author {
+      color: var(--coral-dark);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .testimonial-caption {
+      color: var(--muted);
+      font-size: 11px;
+      margin-top: 7px;
+    }
+
+    /* =========================
+       VIDEO SECTION
+    ========================= */
+
+    .video-section {
+      background: var(--paper);
+    }
+
+    .video-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+    }
+
+    .video-card {
+      padding: 15px;
+      background: var(--cream);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      transition: transform .35s ease, box-shadow .35s ease;
+    }
+
+    .video-card:hover {
+      transform: translateY(-7px);
+      box-shadow: var(--shadow);
+    }
+
+    .video-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      background: var(--deep);
+      border-radius: 12px;
+    }
+
+    .video-frame iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .video-card h3 {
+      color: var(--ink);
+      font-size: 15px;
+      margin: 18px 8px 5px;
+    }
+
+    .video-card p {
+      color: var(--muted);
+      font-size: 12px;
+      margin: 0 8px 10px;
+    }
+
+    /* =========================
+       RELATED SERVICES
+    ========================= */
+
+    .related-section {
+      background: var(--lavender-soft);
+    }
+
+    .related-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .related-card {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 23px;
+      background: var(--paper);
+      border: 1px solid rgba(26, 35, 92, .08);
+      border-radius: 15px;
+      transition: .3s ease;
+    }
+
+    .related-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow);
+      border-color: rgba(242, 93, 77, .35);
+    }
+
+    .related-icon {
+      width: 48px;
+      height: 48px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      color: var(--coral);
+      background: var(--lavender-soft);
+      border-radius: 13px;
+      font-size: 18px;
+    }
+
+    .related-card h3 {
+      color: var(--ink);
+      font-size: 13px;
+      margin-bottom: 5px;
+    }
+
+    .related-card span {
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    .related-arrow {
+      margin-left: auto;
+      color: var(--coral);
+      transition: transform .3s ease;
+    }
+
+    .related-card:hover .related-arrow {
+      transform: translateX(5px);
+    }
+
+    /* =========================
+       CTA
+    ========================= */
+
+    .cta-section {
+      padding: 90px 0;
+      background: var(--cream);
+    }
+
+    .cta-card {
+      position: relative;
+      overflow: hidden;
+      padding: 65px 30px;
+      text-align: center;
+      border-radius: 25px;
+      color: #fff;
+      background: linear-gradient(115deg, #171b35, #293052);
+    }
+
+    .cta-card::before,
+    .cta-card::after {
+      content: "";
+      position: absolute;
+      width: 230px;
+      height: 230px;
+      border: 1px solid rgba(255, 255, 255, .13);
+      border-radius: 50%;
+    }
+
+    .cta-card::before {
+      top: -130px;
+      left: -60px;
+    }
+
+    .cta-card::after {
+      bottom: -150px;
+      right: -60px;
+    }
+
+    .cta-card h2 {
+      position: relative;
+      z-index: 1;
+      font-family: var(--font-heading);
+      font-size: clamp(30px, 4vw, 44px);
+      margin-bottom: 15px;
+    }
+
+    .cta-card p {
+      position: relative;
+      z-index: 1;
+      max-width: 620px;
+      margin: 0 auto 28px;
+      color: rgba(255, 255, 255, .72);
+      font-size: 14px;
+      line-height: 1.8;
+    }
+
+    .cta-card .btn {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* =========================
+       FOOTER
+    ========================= */
+
+    .footer {
+      background: var(--deep);
+      color: rgba(255, 255, 255, .72);
+      padding: 75px 0 25px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1fr;
+      gap: 45px;
+      padding-bottom: 55px;
+    }
+
+    .footer-brand img {
+      width: 75px;
+      height: 75px;
+      object-fit: contain;
+      margin-bottom: 18px;
+      background: #fff;
+      border-radius: 12px;
+    }
+
+    .footer-brand p {
+      max-width: 280px;
+      color: rgba(255, 255, 255, .6);
+      font-size: 12px;
+      line-height: 1.9;
+      margin-bottom: 20px;
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 10px;
+    }
+
+    .footer-social a {
+      width: 36px;
+      height: 36px;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(255, 255, 255, .17);
+      border-radius: 50%;
+      color: #fff;
+      font-size: 13px;
+      transition: .3s ease;
+    }
+
+    .footer-social a:hover {
+      background: var(--coral);
+      border-color: var(--coral);
+      transform: translateY(-3px);
+    }
+
+    .footer-column h3 {
+      color: #fff;
+      font-size: 14px;
+      margin-bottom: 23px;
+    }
+
+    .footer-column ul {
+      list-style: none;
+      display: grid;
+      gap: 13px;
+    }
+
+    .footer-column a {
+      color: rgba(255, 255, 255, .6);
+      font-size: 12px;
+      transition: .3s ease;
+    }
+
+    .footer-column a:hover {
+      color: var(--peach);
+      padding-left: 4px;
+    }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      padding-top: 23px;
+      border-top: 1px solid rgba(255, 255, 255, .12);
+      color: rgba(255, 255, 255, .45);
+      font-size: 11px;
+    }
+
+    .footer-bottom a {
+      color: var(--peach);
+    }
+
+    /* =========================
+       REVEAL ANIMATIONS
+    ========================= */
+
+    [data-reveal] {
+      opacity: 0;
+      transform: translateY(35px);
+      transition: opacity .8s ease, transform .8s ease;
+    }
+
+    [data-reveal].revealed {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    [data-reveal="left"] {
+      transform: translateX(-40px);
+    }
+
+    [data-reveal="right"] {
+      transform: translateX(40px);
+    }
+
+    [data-reveal="left"].revealed,
+    [data-reveal="right"].revealed {
+      transform: translateX(0);
+    }
+
+    /* =========================
+       RESPONSIVE
+    ========================= */
+
+    @media (max-width: 1100px) {
+      .nav-menu {
+        gap: 15px;
       }
 
-      nav.open {
+      .nav-menu > li > a {
+        font-size: 12px;
+      }
+
+      .intro-grid {
+        gap: 45px;
+      }
+
+      .footer-grid {
+        gap: 25px;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .menu-toggle {
+        display: grid;
+        place-items: center;
+      }
+
+      .nav-menu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        max-height: 0;
+        overflow: hidden;
+        padding: 0 24px;
+        background: var(--paper);
+        box-shadow: 0 15px 25px rgba(23, 27, 53, .08);
+        transition: max-height .45s ease, padding .35s ease;
+      }
+
+      .nav-menu.open {
+        max-height: 85vh;
+        overflow-y: auto;
+        padding: 15px 24px 25px;
+      }
+
+      .nav-menu > li > a {
+        width: 100%;
+        padding: 14px 5px;
+        border-bottom: 1px solid var(--line);
+      }
+
+      .nav-menu > li > a.nav-cta {
+        width: fit-content;
+        margin-top: 12px;
+        padding: 13px 20px !important;
+        border-bottom: 0;
+      }
+
+      .dropdown {
+        position: static;
+        width: 100%;
+        display: none;
         opacity: 1;
+        visibility: visible;
         transform: none;
-        pointer-events: auto
+        box-shadow: none;
+        border: 0;
+        border-radius: 0;
+        padding: 0 0 10px 15px;
+        background: var(--cream);
+      }
+
+      .nav-menu li.dropdown-open > .dropdown {
+        display: block;
+      }
+
+      .hero-inner {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+      }
+
+      .hero-image-frame {
+        height: 300px;
+      }
+
+      .intro-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .intro-visual {
+        max-width: 550px;
+        width: 100%;
+      }
+
+      .help-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .related-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
       }
     }
 
-    @media(prefers-reduced-motion:reduce) {
+    @media (max-width: 650px) {
+      .container {
+        width: min(100% - 34px, 1180px);
+      }
 
+      .topbar {
+        display: none;
+      }
+
+      .nav-container {
+        min-height: 75px;
+      }
+
+      .logo img {
+        width: 50px;
+        height: 50px;
+      }
+
+      .logo-text strong {
+        font-size: 16px;
+      }
+
+      .logo-text span {
+        font-size: 8px;
+      }
+
+      .hero {
+        min-height: auto;
+      }
+
+      .hero-inner {
+        grid-template-columns: 1fr;
+        padding-top: 75px;
+        padding-bottom: 80px;
+      }
+
+      .hero h1 {
+        font-size: clamp(39px, 11vw, 55px);
+      }
+
+      .hero-description {
+        font-size: 13px;
+      }
+
+      .hero-visual {
+        min-height: 300px;
+        margin-top: 5px;
+      }
+
+      .hero-image-frame {
+        width: 90%;
+        height: 280px;
+      }
+
+      .hero-floating {
+        left: 0;
+        bottom: -5px;
+        padding: 13px 16px;
+      }
+
+      .emergency-section {
+        margin-top: -20px;
+      }
+
+      .emergency-card {
+        grid-template-columns: auto 1fr;
+        gap: 15px;
+        padding: 22px 18px;
+      }
+
+      .emergency-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 19px;
+      }
+
+      .emergency-content h2 {
+        font-size: 14px;
+      }
+
+      .emergency-content p {
+        font-size: 11px;
+      }
+
+      .emergency-number {
+        grid-column: 1 / -1;
+        width: 100%;
+      }
+
+      .section-padding {
+        padding: 75px 0;
+      }
+
+      .intro {
+        padding-top: 75px;
+      }
+
+      .intro-visual {
+        min-height: 340px;
+      }
+
+      .intro-image {
+        inset: 0 20px 25px 0;
+      }
+
+      .intro-badge {
+        width: 105px;
+        height: 105px;
+        right: 0;
+        bottom: 45px;
+      }
+
+      .intro-badge i {
+        font-size: 20px;
+      }
+
+      .intro-badge strong {
+        font-size: 12px;
+      }
+
+      .intro-badge span {
+        font-size: 9px;
+      }
+
+      .help-grid,
+      .process-grid,
+      .video-grid,
+      .related-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .process-grid {
+        gap: 35px;
+      }
+
+      .process-grid::before {
+        display: none;
+      }
+
+      .help-card {
+        min-height: auto;
+      }
+
+      .support-card {
+        grid-template-columns: 1fr;
+        padding: 38px 25px;
+        gap: 25px;
+      }
+
+      .support-icon {
+        width: 75px;
+        height: 75px;
+        font-size: 28px;
+      }
+
+      .testimonial-card {
+        padding: 35px 22px;
+      }
+
+      .cta-section {
+        padding: 65px 0;
+      }
+
+      .cta-card {
+        padding: 50px 20px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
       *,
       *::before,
       *::after {
-        transition: none !important;
-        animation: none !important
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
       }
 
-      html {
-        scroll-behavior: auto
-      }
-
-      html.js .reveal,
-      .hero .crumbs,
-      .hero .eyebrow,
-      .hero h1,
-      .hero p.lead,
-      .hero .actions,
-      .hero-card {
-        opacity: 1 !important;
-        transform: none !important
-      }
-
-      .hero-card li .tick {
-        transform: none
+      [data-reveal] {
+        opacity: 1;
+        transform: none;
       }
     }
   </style>
-  <script>document.documentElement.classList.add('js');</script>
 </head>
 
 <body>
 
-  <div class="progress" id="progress" aria-hidden="true"></div>
+  <div class="progress" id="progress"></div>
 
+  <!-- TOP BAR -->
   <div class="topbar">
-    <div class="wrap">
-      <span>Women and Family Ascending Association</span>
-      <span><a href="https://www.wafaaorganization.org/client-intake-application/">Client Intake Application</a>
-        &nbsp;·&nbsp; <a href="https://www.wafaaorganization.org/contact/">Contact</a></span>
+    <div class="container topbar-inner">
+      <div class="topbar-info">
+        <a href="mailto:info@wafaaorganization.org">
+          <i class="fa-regular fa-envelope"></i>
+          info@wafaaorganization.org
+        </a>
+      </div>
+
+      <div class="topbar-social">
+        <a href="https://www.facebook.com/" aria-label="Facebook">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+        <a href="https://www.instagram.com/" aria-label="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://www.youtube.com/" aria-label="YouTube">
+          <i class="fa-brands fa-youtube"></i>
+        </a>
+      </div>
     </div>
   </div>
 
-  <header class="site">
-    <div class="wrap nav">
-      <a class="brand" href="https://www.wafaaorganization.org/" aria-label="WAFAA home">
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+
+      <a href="https://www.wafaaorganization.org/" class="logo">
         <img
-          src="./logo.png"
-          alt="WAFAA logo">
-        <span>WAFAA<small>Women &amp; Family Ascending Association</small></span>
+          src="https://www.wafaaorganization.org/wp-content/uploads/2020/07/logo.png"
+          alt="WAFAA Organization Logo"
+          onerror="this.style.display='none'">
+
+        <div class="logo-text">
+          <strong>WAFAA</strong>
+          <span>Women and Family Ascending Association</span>
+        </div>
       </a>
-      <button class="menu-btn" aria-label="Toggle menu"
-        onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
-      <nav id="nav" aria-label="Main">
-        <ul>
-          <li><a class="link" href="../../index.html">Home</a></li>
-          <li><a class="link active" href="https://www.wafaaorganization.org/our-services/">Our Services</a></li>
-          <li><a class="link" href="https://www.wafaaorganization.org/about-the-founder/">About Us</a></li>
-          <li><a class="link" href="https://www.wafaaorganization.org/volunteer/">Contribute</a></li>
-          <li><a class="link" href="https://www.wafaaorganization.org/contact/">Contact</a></li>
-          <li><a class="btn btn-accent" href="https://www.wafaaorganization.org/donate/">Donate</a></li>
-        </ul>
-      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu"
+        aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+
+        <li>
+          <a href="https://www.wafaaorganization.org/">Home</a>
+        </li>
+
+        <li>
+          <a href="#" class="dropdown-toggle">
+            Our Services <i class="fa-solid fa-chevron-down"></i>
+          </a>
+
+          <ul class="dropdown">
+            <li><a href="https://www.wafaaorganization.org/parenting-classes/">Parenting Classes</a></li>
+            <li><a href="https://www.wafaaorganization.org/bill-insurance-assistance/">Bill & Insurance Assistance</a></li>
+            <li><a href="https://www.wafaaorganization.org/counseling-sessions/">Counseling Sessions</a></li>
+            <li><a href="https://www.wafaaorganization.org/crisis-intervention-therapy/">Crisis Intervention Therapy</a></li>
+            <li><a href="https://www.wafaaorganization.org/emergency-housing/">Emergency Housing</a></li>
+            <li><a href="https://www.wafaaorganization.org/food-pantry-shelter/">Food Pantry & Shelter</a></li>
+            <li><a href="https://www.wafaaorganization.org/immigration-services/">Immigration Services</a></li>
+            <li><a href="https://www.wafaaorganization.org/legal-assistance/">Legal Assistance</a></li>
+          </ul>
+        </li>
+
+        <li>
+          <a href="https://www.wafaaorganization.org/about-us/">About Us</a>
+        </li>
+
+        <li>
+          <a href="https://www.wafaaorganization.org/contribute/">Contribute</a>
+        </li>
+
+        <li>
+          <a href="https://www.wafaaorganization.org/contact/" class="nav-cta">
+            Contact Us
+          </a>
+        </li>
+
+      </ul>
     </div>
   </header>
 
   <main>
+
     <!-- HERO -->
-    <div class="hero">
-      <div class="wrap">
-        <div>
-          <div class="crumbs"><a href="https://www.wafaaorganization.org/">Home</a> &nbsp;/&nbsp; <a
-              href="https://www.wafaaorganization.org/our-services/">Our Services </a> &nbsp;/&nbsp; Parenting Classes
+    <section class="hero">
+      <div class="container hero-inner">
+
+        <div class="hero-content" data-reveal="left">
+
+          <div class="eyebrow">Support when it matters most</div>
+
+          <h1>
+            Crisis Intervention
+            <span>Therapy</span>
+          </h1>
+
+          <p class="hero-description">
+            Difficult moments can happen unexpectedly. WAFAA offers support,
+            guidance, and resources to help individuals and families navigate
+            challenging situations and find a path forward.
+          </p>
+
+          <div class="hero-actions">
+            <a href="https://www.wafaaorganization.org/contact/" class="btn btn-primary">
+              Reach Out to WAFAA
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+            <a href="#our-approach" class="btn btn-outline">
+              Discover Our Approach
+            </a>
           </div>
-          <span class="eyebrow">Parenting Classes</span>
-          <h1>Confident parents build stronger families.</h1>
-          <p class="lead">At WAFAA, we understand the pressure that comes with parenthood, especially during times of
-            emotional and financial stress. We are here to guide you as you enter parenthood, or when you run into bumps
-            in the road as a current parent.</p>
-          <div class="actions">
-            <a class="btn btn-accent" href="https://www.wafaaorganization.org/client-intake-application/">Apply for
-              Support</a>
-            <a class="btn btn-ghost" href="https://www.wafaaorganization.org/contact/">Ask a Question</a>
+
+          <div class="breadcrumb">
+            <a href="https://www.wafaaorganization.org/">Home</a>
+            <i class="fa-solid fa-chevron-right"></i>
+            <span>Crisis Intervention Therapy</span>
           </div>
+
         </div>
-        <aside class="hero-card" aria-label="What you will learn">
-          <h3>What our classes cover</h3>
-          <ul>
-            <li><span class="tick">✓</span>Developing proper discipline and reward responses</li>
-            <li><span class="tick">✓</span>Maintaining cleanliness and hygiene</li>
-            <li><span class="tick">✓</span>Balancing work and childcare</li>
-            <li><span class="tick">✓</span>Addressing the physical and emotional stress of parenting</li>
-          </ul>
-        </aside>
+
+        <div class="hero-visual" data-reveal="right">
+
+          <div class="hero-image-frame">
+            <img
+              src="https://wafa38260515.files.wordpress.com/2020/07/clipart674477.png?w=415"
+              alt="Illustration representing a supportive counseling conversation">
+          </div>
+
+          <div class="hero-floating">
+            <div class="hero-floating-icon">
+              <i class="fa-solid fa-hand-holding-heart"></i>
+            </div>
+
+            <div>
+              <strong>You are not alone</strong>
+              <span>Support and guidance</span>
+            </div>
+          </div>
+
+        </div>
+
       </div>
-    </div>
+    </section>
+
+    <!-- EMERGENCY NOTICE -->
+    <section class="emergency-section">
+      <div class="container">
+
+        <div class="emergency-card" data-reveal>
+
+          <div class="emergency-icon">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+          </div>
+
+          <div class="emergency-content">
+            <h2>Are you facing an immediate emergency?</h2>
+            <p>
+              If authorities need to be involved, including police, fire services,
+              or an ambulance, call emergency services immediately.
+              WAFAA is not a replacement for emergency responders.
+            </p>
+          </div>
+
+          <a href="tel:911" class="emergency-number" aria-label="Call 911">
+            <span>Emergency</span>
+            <strong>911</strong>
+          </a>
+
+        </div>
+
+      </div>
+    </section>
 
     <!-- INTRO -->
-    <section>
-      <div class="wrap intro">
-        <div class="photo">
-          <img src="https://wafa38260515.files.wordpress.com/2020/07/clipart102186.png?w=480"
-            alt="Illustration of a parent and child">
-        </div>
-        <div>
-          <div class="section-head" style="margin-bottom:20px">
-            <span class="tag">Our approach</span>
-            <h2>Support rooted in real family life</h2>
+    <section class="intro section-padding">
+      <div class="container intro-grid">
+
+        <div class="intro-visual" data-reveal="left">
+
+          <div class="intro-image">
+            <img
+              src="https://wafa38260515.files.wordpress.com/2020/07/clipart674477.png?w=415"
+              alt="Supportive conversation between two people">
           </div>
-          <p>Our shelters often see parents and their children come and go. While they are with us, we help them build
-            the everyday skills that make home a calmer, healthier place for the whole family.</p>
-          <p>Our parenting classes cover those same topics, so every parent in our community can benefit from the
-            guidance we offer in our shelters.</p>
-          <blockquote>Strengthening families through education, to reduce isolation and build connections.</blockquote>
+
+          <div class="intro-decoration"></div>
+
+          <div class="intro-badge">
+            <i class="fa-solid fa-heart"></i>
+            <strong>Compassionate</strong>
+            <span>Community support</span>
+          </div>
+
         </div>
+
+        <div class="intro-content" data-reveal="right">
+
+          <div class="section-label">Understanding the situation</div>
+
+          <h2>
+            Helping You Navigate
+            <span>Difficult Moments</span>
+          </h2>
+
+          <p>
+            If there is an imminent crisis in your life, or the life of a loved
+            one, that you believe needs an intervention, please reach out to us.
+          </p>
+
+          <p>
+            At WAFAA, we prioritize the safety and wellbeing of the people in
+            our community. We provide assistance and resources intended to
+            help de-escalate difficult situations and identify practical next steps.
+          </p>
+
+          <p>
+            Sometimes stressful situations can escalate and lead to unwanted
+            effects. Understanding what is happening is an important part of
+            finding a way forward.
+          </p>
+
+          <div class="intro-points">
+
+            <div class="intro-point">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Private and supportive conversations</span>
+            </div>
+
+            <div class="intro-point">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Understanding immediate stressors</span>
+            </div>
+
+            <div class="intro-point">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Identifying immediate and long-term solutions</span>
+            </div>
+
+          </div>
+
+        </div>
+
       </div>
     </section>
 
-    <!-- TOPICS -->
-    <section class="topics" id="topics">
-      <div class="wrap">
-        <div class="section-head">
-          <span class="tag">Topics</span>
-          <h2>Four areas where parents tell us they need support</h2>
-          <p>Each topic is practical and focused on what families face day to day.</p>
+    <!-- HOW WE HELP -->
+    <section class="help-section section-padding">
+      <div class="container">
+
+        <div class="section-heading center" data-reveal>
+          <div class="section-label">Our support</div>
+
+          <h2>
+            How We Can <span>Help</span>
+          </h2>
+
+          <p>
+            Every situation is different. We take time to understand the
+            circumstances and work with the person seeking assistance to
+            identify appropriate next steps.
+          </p>
         </div>
-        <div class="grid4">
-          <article class="card">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.3 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z" />
-              </svg></div>
-            <h3>Discipline &amp; Rewards</h3>
-            <p>Develop proper discipline and reward responses that guide children with care and consistency.</p>
+
+        <div class="help-grid">
+
+          <article class="help-card" data-reveal>
+            <div class="help-icon">
+              <i class="fa-solid fa-ear-listen"></i>
+            </div>
+
+            <h3>Listening and Understanding</h3>
+
+            <p>
+              We begin by listening and gathering relevant background
+              information to better understand the situation and the factors
+              contributing to it.
+            </p>
           </article>
-          <article class="card">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 3c3 4 6 6.5 6 10a6 6 0 0 1-12 0c0-3.500 3-6 6-10z" />
-              </svg></div>
-            <h3>Cleanliness &amp; Hygiene</h3>
-            <p>Maintain cleanliness and hygiene habits that keep your home and your children healthy.</p>
+
+          <article class="help-card" data-reveal>
+            <div class="help-icon">
+              <i class="fa-solid fa-hand-holding-heart"></i>
+            </div>
+
+            <h3>Immediate Support</h3>
+
+            <p>
+              We work to identify immediate stressors and discuss practical
+              ways to help reduce tension and address the situation.
+            </p>
           </article>
-          <article class="card">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="12" r="9" />
-                <path d="M12 7v5l3 2" />
-              </svg></div>
-            <h3>Work &amp; Childcare</h3>
-            <p>Find a workable balance between your job and the care your children need.</p>
+
+          <article class="help-card" data-reveal>
+            <div class="help-icon">
+              <i class="fa-solid fa-route"></i>
+            </div>
+
+            <h3>Planning Next Steps</h3>
+
+            <p>
+              Together, we identify possible immediate and long-term solutions
+              that the client can consider implementing after the session.
+            </p>
           </article>
-          <article class="card">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
-                stroke-linecap="round" stroke-linejoin="round">
-                <path
-                  d="M20.8 5.6a5.200 5.200 0 0 0-7.400 0L12 7l-1.400-1.400a5.200 5.200 0 0 0-7.400 7.400L12 21.800l8.800-8.800a5.200 5.200 0 0 0 0-7.400z" />
-              </svg></div>
-            <h3>Parenting Stress</h3>
-            <p>Address the physical and emotional stress of parenting, so you can care for yourself too.</p>
-          </article>
+
         </div>
+
       </div>
     </section>
 
-    <!-- WHO -->
-    <section>
-      <div class="wrap">
-        <div class="section-head">
-          <span class="tag">Who it's for</span>
-          <h2>Whether you are just starting out or already in the thick of it</h2>
+    <!-- OUR APPROACH -->
+    <section class="process-section section-padding" id="our-approach">
+      <div class="container">
+
+        <div class="section-heading center" data-reveal>
+          <div class="section-label">Our approach</div>
+
+          <h2>
+            A Thoughtful Path
+            <span>Forward</span>
+          </h2>
+
+          <p>
+            Our approach focuses on understanding the circumstances,
+            addressing immediate concerns, and identifying solutions.
+          </p>
         </div>
-        <div class="split">
-          <div class="panel">
-            <h3>Entering parenthood</h3>
-            <p>Expecting or new to parenting? We guide you as you enter this new chapter, so you feel prepared rather
-              than overwhelmed.</p>
-          </div>
-          <div class="panel dark">
-            <h3>Hitting bumps in the road</h3>
-            <p>Already a parent and facing a difficult season, perhaps with added emotional or financial pressure? You
-              do not have to handle it alone.</p>
-          </div>
+
+        <div class="process-grid">
+
+          <article class="process-card" data-reveal>
+            <div class="process-number">01</div>
+
+            <h3>Share Your Situation</h3>
+
+            <p>
+              We gather background information and a timeline of relevant
+              events and factors to understand the situation.
+            </p>
+          </article>
+
+          <article class="process-card" data-reveal>
+            <div class="process-number">02</div>
+
+            <h3>Private Session</h3>
+
+            <p>
+              A private session may take place in person or through
+              available remote technology with the person requiring assistance.
+            </p>
+          </article>
+
+          <article class="process-card" data-reveal>
+            <div class="process-number">03</div>
+
+            <h3>Identify Solutions</h3>
+
+            <p>
+              Together, we explore ways to lessen immediate stressors
+              and identify possible short-term and long-term solutions.
+            </p>
+          </article>
+
         </div>
+
+      </div>
+    </section>
+
+    <!-- SUPPORT MESSAGE -->
+    <section class="support-section section-padding">
+      <div class="container">
+
+        <div class="support-card" data-reveal>
+
+          <div class="support-content">
+            <div class="section-label">You deserve support</div>
+
+            <h2>
+              Taking the First Step Can Make a Difference
+            </h2>
+
+            <p>
+              Reaching out can be difficult, especially during stressful
+              circumstances. You do not have to figure out every next step
+              alone. Contact WAFAA to discuss your situation and learn
+              about available support.
+            </p>
+          </div>
+
+          <div class="support-icon">
+            <i class="fa-solid fa-hands-holding-circle"></i>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- TESTIMONIAL -->
+    <section class="testimonial-section section-padding">
+      <div class="container">
+
+        <div class="section-heading center" data-reveal>
+          <div class="section-label">Community voices</div>
+          <h2>Client <span>Testimony</span></h2>
+          <p>
+            Hear from members of our community and learn more about their experiences.
+          </p>
+        </div>
+
+        <div class="testimonial-card" data-reveal>
+
+          <div class="quote-icon">
+            <i class="fa-solid fa-quote-left"></i>
+          </div>
+
+          <blockquote>
+            Watch Donna Ivery share her experience and testimony.
+          </blockquote>
+
+          <div class="testimonial-author">— Donna I.</div>
+          <div class="testimonial-caption">WAFAA Client Testimony</div>
+
+          <div style="margin-top: 28px;">
+            <a
+              href="https://www.youtube.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary">
+              <i class="fa-brands fa-youtube"></i>
+              Watch Testimony
+            </a>
+          </div>
+
+        </div>
+
       </div>
     </section>
 
     <!-- VIDEOS -->
-    <section class="videos" id="stories">
-      <div class="wrap">
-        <div class="section-head">
-          <span class="tag">Watch</span>
-          <h2>Hear from our community</h2>
-          <p>A client testimony and a recording from The Bridge ART, a community broadcast.</p>
+    <section class="video-section section-padding">
+      <div class="container">
+
+        <div class="section-heading center" data-reveal>
+          <div class="section-label">Watch and learn</div>
+          <h2>Explore Our <span>Work</span></h2>
+          <p>
+            Discover more about WAFAA, our community initiatives, and the work
+            we do to strengthen families.
+          </p>
         </div>
-        <div class="vgrid">
-          <div class="vcard">
-            <div class="frame"><iframe src="https://www.youtube.com/embed/DUsn83Ddixo" title="WAFAA client testimony"
-                loading="lazy" allowfullscreen></iframe></div>
-            <div class="meta">
-              <h3>Client Testimony</h3>
-              <p>In their own words, a client shares their experience with WAFAA.</p>
+
+        <div class="video-grid">
+
+          <article class="video-card" data-reveal>
+            <div class="video-frame">
+              <iframe
+                src="https://www.youtube.com/embed?listType=user_uploads&list=WAFAAOrganization"
+                title="WAFAA video"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+              </iframe>
             </div>
-          </div>
-          <div class="vcard">
-            <div class="frame"><iframe src="https://www.youtube.com/embed/XIu4vSv2uBw" title="The Bridge ART"
-                loading="lazy" allowfullscreen></iframe></div>
-            <div class="meta">
-              <h3>The Bridge ART</h3>
-              <p>Broadcast recording from March 20 at 9pm EST.</p>
+
+            <h3>WAFAA Community Stories</h3>
+            <p>Discover more about our organization's work.</p>
+          </article>
+
+          <article class="video-card" data-reveal>
+            <div class="video-frame">
+              <iframe
+                src="https://www.youtube.com/embed?listType=user_uploads&list=WAFAAOrganization"
+                title="The Bridge ART"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+              </iframe>
             </div>
-          </div>
+
+            <h3>Community Initiatives</h3>
+            <p>Learn about programs and activities in our community.</p>
+          </article>
+
         </div>
+
+      </div>
+    </section>
+
+    <!-- RELATED SERVICES -->
+    <section class="related-section section-padding">
+      <div class="container">
+
+        <div class="section-heading center" data-reveal>
+          <div class="section-label">More from WAFAA</div>
+          <h2>Explore Our <span>Services</span></h2>
+          <p>
+            Discover additional programs designed to support individuals,
+            families, and the wider community.
+          </p>
+        </div>
+
+        <div class="related-grid">
+
+          <a href="https://www.wafaaorganization.org/counseling-sessions/"
+            class="related-card" data-reveal>
+            <div class="related-icon">
+              <i class="fa-solid fa-comments"></i>
+            </div>
+            <div>
+              <h3>Counseling Sessions</h3>
+              <span>Guidance and support</span>
+            </div>
+            <i class="fa-solid fa-arrow-right related-arrow"></i>
+          </a>
+
+          <a href="https://www.wafaaorganization.org/parenting-classes/"
+            class="related-card" data-reveal>
+            <div class="related-icon">
+              <i class="fa-solid fa-people-roof"></i>
+            </div>
+            <div>
+              <h3>Parenting Classes</h3>
+              <span>Support for parents</span>
+            </div>
+            <i class="fa-solid fa-arrow-right related-arrow"></i>
+          </a>
+
+          <a href="https://www.wafaaorganization.org/emergency-housing/"
+            class="related-card" data-reveal>
+            <div class="related-icon">
+              <i class="fa-solid fa-house"></i>
+            </div>
+            <div>
+              <h3>Emergency Housing</h3>
+              <span>Housing assistance</span>
+            </div>
+            <i class="fa-solid fa-arrow-right related-arrow"></i>
+          </a>
+
+          <a href="https://www.wafaaorganization.org/food-pantry-shelter/"
+            class="related-card" data-reveal>
+            <div class="related-icon">
+              <i class="fa-solid fa-bowl-food"></i>
+            </div>
+            <div>
+              <h3>Food Pantry & Shelter</h3>
+              <span>Essential resources</span>
+            </div>
+            <i class="fa-solid fa-arrow-right related-arrow"></i>
+          </a>
+
+          <a href="https://www.wafaaorganization.org/legal-assistance/"
+            class="related-card" data-reveal>
+            <div class="related-icon">
+              <i class="fa-solid fa-scale-balanced"></i>
+            </div>
+            <div>
+              <h3>Legal Assistance</h3>
+              <span>Information and referrals</span>
+            </div>
+            <i class="fa-solid fa-arrow-right related-arrow"></i>
+          </a>
+
+          <a href="https://www.wafaaorganization.org/immigration-services/"
+            class="related-card" data-reveal>
+            <div class="related-icon">
+              <i class="fa-solid fa-passport"></i>
+            </div>
+            <div>
+              <h3>Immigration Services</h3>
+              <span>Immigration-related support</span>
+            </div>
+            <i class="fa-solid fa-arrow-right related-arrow"></i>
+          </a>
+
+        </div>
+
       </div>
     </section>
 
     <!-- CTA -->
-    <section>
-      <div class="wrap">
-        <div class="cta">
-          <h2>Ready to take the next step?</h2>
-          <p>Complete our client intake application or get in touch with the team to learn how WAFAA can support your
-            family.</p>
-          <div class="actions">
-            <a class="btn btn-light" href="https://www.wafaaorganization.org/client-intake-application/">Client Intake
-              Application</a>
-            <a class="btn btn-ghost" href="https://www.wafaaorganization.org/contact/">Contact Us</a>
-          </div>
+    <section class="cta-section">
+      <div class="container">
+
+        <div class="cta-card" data-reveal>
+
+          <h2>You Don't Have to Face It Alone</h2>
+
+          <p>
+            If you or someone you care about is experiencing a difficult
+            situation, reach out to WAFAA to discuss available support and resources.
+          </p>
+
+          <a href="https://www.wafaaorganization.org/contact/"
+            class="btn btn-primary">
+            Contact WAFAA
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+
         </div>
+
       </div>
     </section>
 
-    <!-- RELATED -->
-    <section class="related">
-      <div class="wrap">
-        <div class="section-head" style="margin-bottom:28px">
-          <span class="tag">Explore more</span>
-          <h2>Other WAFAA services</h2>
-        </div>
-        <div class="rel-grid">
-          <a class="rel" href="https://www.wafaaorganization.org/counseling-sessions/">Counseling Sessions
-            <span>→</span></a>
-          <a class="rel" href="https://www.wafaaorganization.org/crisis-intervention-therapy/">Crisis Intervention
-            Therapy <span>→</span></a>
-          <a class="rel" href="https://www.wafaaorganization.org/housing/">Emergency Housing <span>→</span></a>
-          <a class="rel" href="https://www.wafaaorganization.org/food-pantry-shelter/">Food Pantry &amp; Shelter
-            <span>→</span></a>
-          <a class="rel" href="https://www.wafaaorganization.org/legal-assistance/">Legal Assistance <span>→</span></a>
-          <a class="rel" href="https://www.wafaaorganization.org/workshops/">More Services &amp; Workshops
-            <span>→</span></a>
-        </div>
-      </div>
-    </section>
   </main>
 
-  <footer>
-    <div class="wrap">
-      <div class="fgrid">
-        <div>
-          <h4>WAFAA</h4>
-          <p>Our mission is to strengthen families and the community through education in order to reduce isolation,
-            build connections within and between families, and throughout the community.</p>
-          <div class="socials">
-            <a href="https://www.facebook.com/WomenandFamilyAscendingAssociation/">Facebook</a>
-            <a href="https://www.instagram.com/wafaaorganization/">Instagram</a>
-            <a href="https://twitter.com/WafaaSaad3">Twitter</a>
-            <a href="https://www.linkedin.com/in/wafaasaad/">LinkedIn</a>
-            <a href="https://www.youtube.com/watch?v=XIu4vSv2uBw">YouTube</a>
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+
+          <img
+            src="https://www.wafaaorganization.org/wp-content/uploads/2020/07/logo.png"
+            alt="WAFAA Logo"
+            onerror="this.style.display='none'">
+
+          <p>
+            Our mission is to strengthen families and the community through
+            education in order to reduce isolation, build connections within
+            and between families, and throughout the community.
+          </p>
+
+          <div class="footer-social">
+            <a href="https://www.facebook.com/" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+            <a href="https://www.instagram.com/" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://www.youtube.com/" aria-label="YouTube">
+              <i class="fa-brands fa-youtube"></i>
+            </a>
           </div>
+
         </div>
-        <div>
-          <h4>Our Services</h4>
+
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+
+          <ul>
+            <li><a href="https://www.wafaaorganization.org/">Home</a></li>
+            <li><a href="https://www.wafaaorganization.org/about-us/">About Us</a></li>
+            <li><a href="https://www.wafaaorganization.org/our-history/">Our History</a></li>
+            <li><a href="https://www.wafaaorganization.org/contact/">Contact</a></li>
+            <li><a href="https://www.wafaaorganization.org/contribute/">Contribute</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3>Our Services</h3>
+
           <ul>
             <li><a href="https://www.wafaaorganization.org/parenting-classes/">Parenting Classes</a></li>
-            <li><a href="https://www.wafaaorganization.org/bill-insurance-assistance/">Bill &amp; Insurance
-                Assistance</a></li>
-            <li><a href="https://www.wafaaorganization.org/immigration-paper-work/">Immigration Services</a></li>
-            <li><a href="https://www.wafaaorganization.org/notary-public/">Notary Public</a></li>
-            <li><a href="https://www.wafaaorganization.org/in-home-care/">Senior Care Services</a></li>
+            <li><a href="https://www.wafaaorganization.org/counseling-sessions/">Counseling Sessions</a></li>
+            <li><a href="https://www.wafaaorganization.org/crisis-intervention-therapy/">Crisis Intervention</a></li>
+            <li><a href="https://www.wafaaorganization.org/emergency-housing/">Emergency Housing</a></li>
+            <li><a href="https://www.wafaaorganization.org/legal-assistance/">Legal Assistance</a></li>
           </ul>
         </div>
-        <div>
-          <h4>Get involved</h4>
+
+        <div class="footer-column">
+          <h3>Get in Touch</h3>
+
           <ul>
-            <li><a href="https://www.wafaaorganization.org/donate/">Donate via PayPal</a></li>
-            <li><a href="https://www.wafaaorganization.org/volunteer/">Volunteer</a></li>
-            <li><a href="https://www.wafaaorganization.org/membership-application/">Membership Application</a></li>
-            <li><a href="https://www.wafaaorganization.org/our-history/">Our History</a></li>
-            <li><a href="https://www.wafaaorganization.org/partnerships/">Partnerships</a></li>
+            <li>
+              <a href="mailto:info@wafaaorganization.org">
+                <i class="fa-regular fa-envelope"></i>
+                info@wafaaorganization.org
+              </a>
+            </li>
+            <li>
+              <a href="https://www.wafaaorganization.org/contact/">
+                <i class="fa-solid fa-location-dot"></i>
+                Contact WAFAA
+              </a>
+            </li>
+            <li>
+              <a href="https://www.wafaaorganization.org/client-intake-application/">
+                Client Intake Application
+              </a>
+            </li>
           </ul>
         </div>
+
       </div>
-      <div class="copy">
-        <span>© Women and Family Ascending Association. All rights reserved.</span>
-        <span>Redesign concept</span>
+
+      <div class="footer-bottom">
+        <p>
+          © <span id="currentYear"></span> WAFAA – Women and Family Ascending Association.
+          All rights reserved.
+        </p>
+
+        <p>Built with care for our community.</p>
       </div>
+
     </div>
   </footer>
 
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
   <script>
-    (function () {
-      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    document.addEventListener("DOMContentLoaded", () => {
 
-      /* 1. Tag elements for scroll reveal (with staggered delays) */
-      function add(sel, cls, step) {
-        document.querySelectorAll(sel).forEach(function (el, i) {
-          el.classList.add('reveal');
-          if (cls) el.classList.add(cls);
-          if (step) el.style.setProperty('--d', (i * step) + 's');
+      const header = document.getElementById("header");
+      const progress = document.getElementById("progress");
+      const menuToggle = document.getElementById("menuToggle");
+      const navMenu = document.getElementById("navMenu");
+
+      /* =========================
+         MOBILE NAVIGATION
+      ========================= */
+
+      menuToggle.addEventListener("click", () => {
+        const isOpen = navMenu.classList.toggle("open");
+
+        menuToggle.setAttribute("aria-expanded", isOpen);
+        menuToggle.innerHTML = isOpen
+          ? '<i class="fa-solid fa-xmark"></i>'
+          : '<i class="fa-solid fa-bars"></i>';
+      });
+
+      document.querySelectorAll(".dropdown-toggle").forEach(link => {
+        link.addEventListener("click", event => {
+          if (window.innerWidth <= 900) {
+            event.preventDefault();
+
+            const parent = link.closest("li");
+            parent.classList.toggle("dropdown-open");
+          }
         });
-      }
-      add('.intro .photo', 'left');
-      add('.intro > div:last-child', 'right');
-      add('.section-head');
-      add('.grid4 .card', 'zoom', 0.12);
-      add('.split .panel', null, 0.15);
-      add('.vcard', 'zoom', 0.15);
-      add('.cta', 'zoom');
-      add('.rel', null, 0.08);
-      add('.fgrid > div', null, 0.12);
+      });
 
-      /* 2. Reveal on scroll */
-      var items = document.querySelectorAll('.reveal');
-      if ('IntersectionObserver' in window && !reduce) {
-        var io = new IntersectionObserver(function (entries) {
-          entries.forEach(function (e) {
-            if (e.isIntersecting) {
-              var el = e.target;
-              el.classList.add('in');
-              io.unobserve(el);
-              // once revealed, hand back the element's own hover transitions
-              el.addEventListener('transitionend', function done(ev) {
-                if (ev.target !== el || ev.propertyName !== 'opacity') return;
-                el.removeEventListener('transitionend', done);
-                el.classList.remove('reveal', 'left', 'right', 'zoom');
-                el.style.removeProperty('--d');
-              });
-            }
-          });
-        }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
-        items.forEach(function (el) { io.observe(el); });
-      } else {
-        items.forEach(function (el) { el.classList.add('in'); });
-      }
+      document.querySelectorAll(".nav-menu a:not(.dropdown-toggle)").forEach(link => {
+        link.addEventListener("click", () => {
+          if (window.innerWidth <= 900) {
+            navMenu.classList.remove("open");
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
+          }
+        });
+      });
 
-      /* 3. Scroll progress bar + sticky header state + hero parallax */
-      var bar = document.getElementById('progress');
-      var header = document.querySelector('header.site');
-      var hero = document.querySelector('.hero');
-      var ticking = false;
-      function onScroll() {
-        var y = window.scrollY || document.documentElement.scrollTop;
-        var h = document.documentElement.scrollHeight - window.innerHeight;
-        bar.style.transform = 'scaleX(' + (h > 0 ? y / h : 0) + ')';
-        header.classList.toggle('scrolled', y > 30);
-        if (!reduce && hero && y < hero.offsetHeight + 200) {
-          var inner = hero.querySelector('.wrap');
-          inner.style.transform = 'translateY(' + (y * 0.06) + 'px)';
+      window.addEventListener("resize", () => {
+        if (window.innerWidth > 900) {
+          navMenu.classList.remove("open");
+          menuToggle.setAttribute("aria-expanded", "false");
+          menuToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
         }
-        ticking = false;
-      }
-      window.addEventListener('scroll', function () {
-        if (!ticking) { requestAnimationFrame(onScroll); ticking = true; }
-      }, { passive: true });
-      onScroll();
-
-      /* 4. 3D tilt on topic cards (desktop pointers only) */
-      if (!reduce && window.matchMedia('(hover: hover)').matches) {
-        document.querySelectorAll('.grid4 .card').forEach(function (card) {
-          card.addEventListener('mousemove', function (e) {
-            var r = card.getBoundingClientRect();
-            var x = (e.clientX - r.left) / r.width - 0.5;
-            var y = (e.clientY - r.top) / r.height - 0.5;
-            card.style.transition = 'box-shadow .25s';
-            card.style.transform = 'perspective(700px) rotateX(' + (-y * 8) + 'deg) rotateY(' + (x * 8) + 'deg) translateY(-4px)';
-          });
-          card.addEventListener('mouseleave', function () {
-            card.style.transition = 'transform .5s cubic-bezier(.2,.7,.2,1), box-shadow .25s';
-            card.style.transform = '';
-          });
-        });
-      }
-
-      /* 5. Mobile menu: close after choosing a link or tapping outside */
-      var nav = document.getElementById('nav');
-      nav.addEventListener('click', function (e) { if (e.target.closest('a')) nav.classList.remove('open'); });
-      document.addEventListener('click', function (e) {
-        if (!e.target.closest('header.site')) nav.classList.remove('open');
       });
 
-      /* 6. Smooth in-page anchor scrolling with header offset */
-      document.querySelectorAll('a[href^="#"]').forEach(function (a) {
-        a.addEventListener('click', function (e) {
-          var t = document.querySelector(a.getAttribute('href'));
-          if (!t) return;
-          e.preventDefault();
-          var top = t.getBoundingClientRect().top + window.scrollY - header.offsetHeight - 10;
-          window.scrollTo({ top: top, behavior: reduce ? 'auto' : 'smooth' });
+      /* =========================
+         HEADER + PROGRESS
+      ========================= */
+
+      function updateScroll() {
+        const scrollTop = window.scrollY;
+        const scrollHeight =
+          document.documentElement.scrollHeight - window.innerHeight;
+
+        const percentage = scrollHeight > 0
+          ? scrollTop / scrollHeight
+          : 0;
+
+        progress.style.transform = `scaleX(${percentage})`;
+
+        header.classList.toggle("scrolled", scrollTop > 30);
+      }
+
+      window.addEventListener("scroll", updateScroll, { passive: true });
+      updateScroll();
+
+      /* =========================
+         REVEAL ON SCROLL
+      ========================= */
+
+      const revealElements = document.querySelectorAll("[data-reveal]");
+
+      if ("IntersectionObserver" in window) {
+
+        const observer = new IntersectionObserver((entries, observer) => {
+
+          entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+              entry.target.classList.add("revealed");
+              observer.unobserve(entry.target);
+            }
+
+          });
+
+        }, {
+          threshold: 0.12,
+          rootMargin: "0px 0px -40px 0px"
         });
+
+        revealElements.forEach(element => observer.observe(element));
+
+      } else {
+        revealElements.forEach(element => element.classList.add("revealed"));
+      }
+
+      /* =========================
+         GSAP ANIMATIONS
+      ========================= */
+
+      if (window.gsap && window.ScrollTrigger) {
+
+        gsap.registerPlugin(ScrollTrigger);
+
+        gsap.from(".hero-content > *", {
+          opacity: 0,
+          y: 35,
+          duration: 1,
+          stagger: .13,
+          ease: "power3.out",
+          delay: .15
+        });
+
+        gsap.from(".hero-image-frame", {
+          opacity: 0,
+          scale: .88,
+          rotate: 8,
+          duration: 1.2,
+          ease: "power3.out",
+          delay: .3
+        });
+
+        gsap.from(".hero-floating", {
+          opacity: 0,
+          y: 25,
+          duration: .8,
+          ease: "back.out(1.5)",
+          delay: .8
+        });
+
+        gsap.utils.toArray(".help-card").forEach((card, index) => {
+
+          gsap.from(card, {
+            scrollTrigger: {
+              trigger: card,
+              start: "top 88%"
+            },
+            opacity: 0,
+            y: 45,
+            duration: .8,
+            delay: index * .12,
+            ease: "power3.out"
+          });
+
+        });
+
+        gsap.utils.toArray(".process-card").forEach((card, index) => {
+
+          gsap.from(card, {
+            scrollTrigger: {
+              trigger: card,
+              start: "top 85%"
+            },
+            opacity: 0,
+            y: 40,
+            duration: .8,
+            delay: index * .15,
+            ease: "power3.out"
+          });
+
+        });
+
+        gsap.from(".intro-badge", {
+          scrollTrigger: {
+            trigger: ".intro-visual",
+            start: "top 75%"
+          },
+          scale: .5,
+          opacity: 0,
+          duration: .9,
+          ease: "back.out(1.7)"
+        });
+
+        gsap.utils.toArray(".related-card").forEach((card, index) => {
+
+          gsap.from(card, {
+            scrollTrigger: {
+              trigger: card,
+              start: "top 90%"
+            },
+            opacity: 0,
+            y: 25,
+            duration: .65,
+            delay: (index % 3) * .1,
+            ease: "power2.out"
+          });
+
+        });
+
+      }
+
+      /* =========================
+         SMOOTH ANCHORS
+      ========================= */
+
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+
+        anchor.addEventListener("click", event => {
+
+          const targetId = anchor.getAttribute("href");
+
+          if (!targetId || targetId === "#") return;
+
+          const target = document.querySelector(targetId);
+
+          if (target) {
+            event.preventDefault();
+
+            target.scrollIntoView({
+              behavior: "smooth",
+              block: "start"
+            });
+          }
+
+        });
+
       });
-    })();
+
+      /* =========================
+         FOOTER YEAR
+      ========================= */
+
+      document.getElementById("currentYear").textContent =
+        new Date().getFullYear();
+
+    });
   </script>
 
 </body>
-
 </html>

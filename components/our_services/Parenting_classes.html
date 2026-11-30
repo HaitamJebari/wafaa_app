@@ -2002,10 +2002,52 @@ html.js .reveal.in {
     min-height: 260px;
   }
 }
+
+
+/* =========================================
+   INTRO SCROLL ANIMATION - FIX
+========================================= */
+
+html.js .intro .reveal {
+  opacity: 0;
+  transform: translate3d(0, 35px, 0);
+  transition:
+    opacity .9s cubic-bezier(.22, 1, .36, 1),
+    transform .9s cubic-bezier(.22, 1, .36, 1);
+  will-change: opacity, transform;
+}
+
+html.js .intro .reveal.left {
+  transform: translate3d(-55px, 0, 0);
+}
+
+html.js .intro .reveal.right {
+  transform: translate3d(55px, 0, 0);
+}
+
+html.js .intro .reveal.is-visible {
+  opacity: 1 !important;
+  transform: translate3d(0, 0, 0) !important;
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+  html.js .intro .reveal,
+  html.js .intro .reveal.left,
+  html.js .intro .reveal.right {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+
 </style>
 </head>
 <body>
 <div class="progress" id="progress" aria-hidden="true"></div>
+
+
 <div class="topline">
   <div class="site-container topline__inner">
     <span>
@@ -2015,6 +2057,8 @@ html.js .reveal.in {
     <a href="tel:9737662406">Call for immediate support <i class="fa-solid fa-phone"></i></a>
   </div>
 </div>
+
+
 <header class="site">
   <div class="wrap nav">
 
@@ -2512,47 +2556,76 @@ html.js .reveal.in {
       });
     });
 
-    /* One scroll-reveal system */
-    function addReveal(selector, direction, delayStep) {
-      document.querySelectorAll(selector).forEach(function (element, index) {
-        element.classList.add('reveal');
-        if (direction) element.classList.add(direction);
-        if (delayStep) element.style.transitionDelay = (index * delayStep) + 's';
-      });
+
+/* ================= INTRO + SECTION SCROLL REVEAL ================= */
+
+function addReveal(selector, direction, delayStep = 0) {
+  document.querySelectorAll(selector).forEach(function (element, index) {
+    element.classList.add('reveal');
+
+    if (direction) {
+      element.classList.add(direction);
     }
 
-    addReveal('.hero [data-reveal]', null, .1);
-    addReveal('.intro .photo', 'left');
-    addReveal('.intro > div:last-child', 'right');
-    addReveal('.section-head');
-    addReveal('.grid4 .card', 'zoom', .12);
-    addReveal('.split .panel', null, .15);
-    addReveal('.vcard', 'zoom', .15);
-    addReveal('.cta', 'zoom');
-    addReveal('.rel', null, .08);
-    addReveal('.fgrid > div', null, .12);
-
-    const revealElements = document.querySelectorAll('.reveal');
-    if (reduceMotion || !('IntersectionObserver' in window)) {
-      revealElements.forEach(function (element) {
-        element.classList.add('is-visible');
-      });
-    } else {
-      const observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (!entry.isIntersecting) return;
-          const element = entry.target;
-          element.classList.add('is-visible');
-          observer.unobserve(element);
-          element.addEventListener('transitionend', function removeReveal(event) {
-            if (event.target !== element || event.propertyName !== 'opacity') return;
-            element.classList.remove('reveal', 'left', 'right', 'zoom');
-            element.style.removeProperty('transition-delay');
-          }, { once: true });
-        });
-      }, { threshold: .12, rootMargin: '0px 0px -48px 0px' });
-      revealElements.forEach(function (element) { observer.observe(element); });
+    if (delayStep) {
+      element.style.transitionDelay = (index * delayStep) + 's';
     }
+  });
+}
+
+// Intro: animate image and text independently
+addReveal('.intro .photo', 'left');
+addReveal('.intro > div:last-child', 'right');
+
+// Other sections (exclude the nested intro heading)
+addReveal('.section-head:not(.intro .section-head)');
+addReveal('.grid4 .card', 'zoom', .12);
+addReveal('.split .panel', null, .15);
+addReveal('.vcard', 'zoom', .15);
+addReveal('.cta', 'zoom');
+addReveal('.rel', null, .08);
+addReveal('.fgrid > div', null, .12);
+
+// Hero elements
+addReveal('.hero [data-reveal]', null, .1);
+
+const revealElements = document.querySelectorAll('.reveal');
+
+if (reduceMotion || !('IntersectionObserver' in window)) {
+
+  revealElements.forEach(function (element) {
+    element.classList.add('is-visible');
+  });
+
+} else {
+
+  const observer = new IntersectionObserver(function (entries) {
+
+    entries.forEach(function (entry) {
+
+      if (!entry.isIntersecting) return;
+
+      entry.target.classList.add('is-visible');
+
+      // No transitionend cleanup needed.
+      // Keep the visible state stable.
+      observer.unobserve(entry.target);
+
+    });
+
+  }, {
+    threshold: 0.15,
+    rootMargin: '0px 0px -60px 0px'
+  });
+
+  revealElements.forEach(function (element) {
+    observer.observe(element);
+  });
+
+}
+
+/* ================= END SCROLL REVEAL ================= */
+
 
     /* Card tilt */
     if (!reduceMotion && window.matchMedia('(hover: hover)').matches) {

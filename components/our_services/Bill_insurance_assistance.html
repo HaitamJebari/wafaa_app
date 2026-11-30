@@ -827,37 +827,43 @@
     z-index: 2000;
   }
 
-  .hero {
-    position: relative;
-    background: linear-gradient(135deg, #171b35 0%, #1d2142 55%, #282c52 100%);
-    color: #fff;
-    overflow: hidden;
-    min-height: 0;
-  }
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(
+        135deg,
+        #171b35 0%,
+        #1a235c 55%,
+        #293052 100%
+      );
+      color: white;
+    }
 
-  .hero::before {
-    content: "";
-    position: absolute;
-    right: -120px;
-    top: -120px;
-    width: 420px;
-    height: 420px;
-    border-radius: 50%;
-    background: rgba(242, 93, 77, .13);
-    animation: test2-float-a 14s ease-in-out infinite;
-  }
+    .hero::before,
+    .hero::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+    }
 
-  .hero::after {
-    content: "";
-    position: absolute;
-    left: -80px;
-    bottom: -140px;
-    width: 320px;
-    height: 320px;
-    border-radius: 50%;
-    background: rgba(222, 217, 245, .10);
-    animation: test2-float-b 17s ease-in-out infinite;
-  }
+    .hero::before {
+      width: 430px;
+      height: 430px;
+      top: -160px;
+      right: -100px;
+      background: rgba(242, 93, 77, .18);
+      animation: floatA 14s ease-in-out infinite;
+    }
+
+    .hero::after {
+      width: 340px;
+      height: 340px;
+      bottom: -180px;
+      left: -90px;
+      background: rgba(222, 217, 245, .12);
+      animation: floatB 17s ease-in-out infinite;
+    }
 
   .hero .wrap {
     position: relative;
@@ -878,18 +884,28 @@
 
   .hero .crumbs a:hover { text-decoration: underline; }
 
-  .hero .eyebrow {
-    display: inline-block;
-    background: rgba(222, 217, 245, .12);
-    padding: 6px 14px;
-    border-radius: 999px;
-    color: var(--cream);
-    font-size: .78rem;
-    font-weight: 600;
-    letter-spacing: .08em;
-    text-transform: uppercase;
-    margin-bottom: 20px;
-  }
+  .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,.14);
+      border: 1px solid rgba(255,255,255,.2);
+      padding: 7px 15px;
+      border-radius: 999px;
+      font-size: .77rem;
+      font-weight: 600;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+  .eyebrow::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #f25d4d;
+    }
 
   .hero h1 {
     color: #fff;
