@@ -13,6 +13,7 @@
     href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <style>
   /* =========================== VARIABLES ============================== */
@@ -1403,6 +1404,151 @@
       transform: none !important;
     }
   }
+
+
+  /* =========================== CRISIS PAGE SECTIONS ============================== */
+  section { position: relative; }
+  .section-padding { padding: 110px 0; }
+  .section-heading { max-width: 700px; margin-bottom: 45px; }
+  .section-heading.center { margin-inline: auto; text-align: center; }
+  .section-label {
+    display: inline-flex; align-items: center; gap: 9px; margin-bottom: 17px;
+    color: var(--coral-dark); font-size: 11px; font-weight: 700;
+    letter-spacing: 1.8px; text-transform: uppercase;
+  }
+  .section-label::before { content: ""; width: 25px; height: 2px; background: var(--coral); }
+  .section-heading h2 {
+    color: var(--ink); font-family: Fraunces, Georgia, serif;
+    font-size: clamp(32px, 4vw, 46px); line-height: 1.2; margin-bottom: 18px;
+  }
+  .section-heading h2 span { color: var(--coral); }
+  .section-heading p { color: var(--muted); font-size: 14px; line-height: 1.9; }
+
+  .emergency-section { position: relative; z-index: 5; margin-top: -35px; }
+  .emergency-card {
+    display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 25px;
+    padding: 28px 35px; background: var(--paper);
+    border: 1px solid rgba(242, 93, 77, .25); border-left: 5px solid var(--coral);
+    border-radius: 18px; box-shadow: var(--shadow);
+  }
+  .emergency-icon {
+    display: grid; place-items: center; width: 58px; height: 58px; flex-shrink: 0;
+    color: #fff; background: var(--coral); border-radius: 17px; font-size: 23px;
+  }
+  .emergency-content h2 { color: var(--ink); font-size: 17px; margin-bottom: 7px; }
+  .emergency-content p { color: var(--muted); font-size: 13px; line-height: 1.7; }
+  .emergency-number {
+    min-width: 125px; padding: 15px 22px; color: #fff; background: var(--ink);
+    border-radius: 12px; text-align: center;
+  }
+  .emergency-number span { display: block; color: var(--peach); font-size: 10px; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 4px; }
+  .emergency-number strong { font-size: 27px; letter-spacing: 2px; }
+
+  .intro { padding-top: 100px; background: var(--cream); }
+  .intro-grid { display: grid; grid-template-columns: .95fr 1.05fr; gap: 80px; align-items: center; }
+  .intro-visual { position: relative; min-height: 450px; }
+  .intro-image { position: absolute; inset: 0 35px 35px 0; overflow: hidden; border-radius: 22px; box-shadow: var(--shadow); }
+  .intro-image img { width: 100%; height: 100%; object-fit: cover; }
+  .intro-image::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(26, 35, 92, .22), transparent 60%); }
+  .intro-decoration { position: absolute; right: 0; bottom: 0; width: 170px; height: 170px; border: 12px solid var(--lavender); border-radius: 20px; z-index: -1; }
+  .intro-badge {
+    position: absolute; right: -10px; bottom: 65px; display: flex; width: 135px; height: 135px;
+    flex-direction: column; align-items: center; justify-content: center; border-radius: 50%;
+    background: var(--coral); color: #fff; text-align: center; box-shadow: var(--shadow);
+  }
+  .intro-badge i { margin-bottom: 8px; font-size: 25px; }
+  .intro-badge strong { font-family: Fraunces, Georgia, serif; font-size: 15px; }
+  .intro-badge span { margin-top: 3px; font-size: 10px; opacity: .85; }
+  .intro-content h2 { color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: clamp(32px, 4vw, 45px); line-height: 1.2; margin-bottom: 22px; }
+  .intro-content h2 span { color: var(--coral); }
+  .intro-content p { color: var(--muted); font-size: 14px; line-height: 1.95; margin-bottom: 18px; }
+  .intro-points { display: grid; gap: 13px; margin-top: 25px; }
+  .intro-point { display: flex; align-items: flex-start; gap: 13px; color: var(--ink-soft); font-size: 13px; font-weight: 600; }
+  .intro-point i { margin-top: 3px; color: var(--coral); }
+
+  .help-section { background: var(--paper); }
+  .help-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .help-card {
+    position: relative; min-height: 260px; padding: 35px 30px; overflow: hidden;
+    background: var(--cream); border: 1px solid var(--line); border-radius: 18px;
+    transition: transform .4s ease, box-shadow .4s ease, border-color .4s ease;
+  }
+  .help-card::after { content: ""; position: absolute; right: -55px; bottom: -55px; width: 120px; height: 120px; border-radius: 50%; background: var(--lavender); opacity: .65; transition: transform .4s ease; }
+  .help-card:hover { transform: translateY(-9px); border-color: rgba(242, 93, 77, .35); box-shadow: var(--shadow); }
+  .help-card:hover::after { transform: scale(1.5); }
+  .help-icon { display: grid; place-items: center; width: 55px; height: 55px; margin-bottom: 24px; border-radius: 15px; background: var(--lavender-soft); color: var(--coral); font-size: 22px; }
+  .help-card h3 { color: var(--ink); font-size: 17px; margin-bottom: 12px; }
+  .help-card p { color: var(--muted); font-size: 13px; line-height: 1.85; }
+
+  .video-section { background: var(--lavender-soft); }
+  .video-card {
+    max-width: 820px; margin: 0 auto; padding: 18px; background: var(--paper);
+    border: 1px solid var(--line); border-radius: 20px; box-shadow: var(--shadow);
+    transition: transform .4s ease, box-shadow .4s ease;
+  }
+  .video-card:hover { transform: translateY(-7px); box-shadow: 0 20px 45px rgba(23, 27, 53, .14); }
+  .video-frame { position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; background: var(--ink); border-radius: 13px; }
+  .video-frame iframe { width: 100%; height: 100%; border: 0; }
+  .video-card h3 { color: var(--ink); font-size: 18px; margin: 20px 8px 7px; }
+  .video-card p { color: var(--muted); font-size: 13px; line-height: 1.75; margin: 0 8px 5px; }
+  .video-card .video-link { display: inline-flex; margin: 10px 8px 3px; color: var(--coral-dark); font-size: 13px; font-weight: 700; }
+  .video-card .video-link:hover { text-decoration: underline; }
+
+  .cta-section { padding: 88px 0; background: var(--cream); }
+  .cta { position: relative; overflow: hidden; padding: 70px 45px; border-radius: 28px; background: linear-gradient(135deg, var(--coral), var(--coral-dark)); text-align: center; box-shadow: var(--shadow); }
+  .cta::before, .cta::after { content: ""; position: absolute; border-radius: 50%; background: rgba(255,255,255,.1); pointer-events: none; }
+  .cta::before { width: 300px; height: 300px; top: -180px; left: -70px; }
+  .cta::after { width: 250px; height: 250px; right: -60px; bottom: -170px; }
+  .cta-content { position: relative; z-index: 1; }
+  .cta .section-kicker { display: block; margin-bottom: 12px; color: #fff3ea; font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+  .cta h2 { margin-bottom: 15px; color: #fff; font-size: clamp(2rem, 4vw, 2.8rem); }
+  .cta p { max-width: 60ch; margin: 0 auto 30px; color: #fff3ea; font-size: 1.06rem; line-height: 1.7; }
+  .cta .actions { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+  .cta .btn-light { background: #fff; color: var(--coral-dark); }
+  .cta .btn-light:hover { background: #fff3ea; transform: translateY(-3px); }
+  .cta .btn-ghost { border-color: #fff; color: #fff; }
+  .cta .btn-ghost:hover { background: #fff; color: var(--ink); }
+
+  /* Related — matches Parenting Classes */
+  .related { padding-top: 0; padding-bottom: 88px; }
+  .section-head { max-width: 680px; margin-bottom: 48px; }
+  .section-head .tag {
+    color: #e0824f; font-weight: 600; letter-spacing: .1em;
+    text-transform: uppercase; font-size: .78rem; margin-bottom: 10px; display: block;
+  }
+  .section-head h2 { font-size: clamp(1.9rem, 3.4vw, 2.6rem); margin-bottom: 14px; }
+  .section-head p { color: #5b6675; font-size: 1.05rem; }
+  .rel-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .rel {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 20px 24px; background: #fff; border: 1px solid #e8e3db;
+    border-radius: 14px; font-weight: 600; transition: .2s;
+  }
+  .rel:hover { border-color: #1f6f6b; color: #154f4c; transform: translateX(3px); }
+  .rel span { color: #e0824f; }
+
+  @media (max-width: 960px) {
+    .intro-grid { grid-template-columns: 1fr; gap: 45px; }
+    .intro-visual { min-height: 400px; }
+    .help-grid, .rel-grid { grid-template-columns: 1fr 1fr; }
+    .emergency-card { grid-template-columns: auto 1fr; }
+    .emergency-number { grid-column: 2; justify-self: start; }
+  }
+  @media (max-width: 760px) {
+    .section-padding { padding: 72px 0; }
+    .intro { padding-top: 72px; }
+    .help-grid, .rel-grid { grid-template-columns: 1fr; }
+    .related { padding-top: 0; padding-bottom: 64px; }
+    .emergency-card { grid-template-columns: 1fr; gap: 16px; padding: 24px; }
+    .emergency-number { grid-column: auto; justify-self: stretch; }
+    .intro-visual { min-height: 330px; }
+    .intro-badge { right: 0; bottom: 35px; width: 110px; height: 110px; }
+    .cta { padding: 44px 24px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .help-card, .intro-badge { transition: none; }
+  }
+
 </style>
 <body>
 <!-- <div class="progress" id="progress" aria-hidden="true"></div> -->
@@ -1410,7 +1556,7 @@
   <div class="site-container topline__inner">
     <span>
       <span class="topline__pulse"></span>
-      </i> Available 24 hours
+      Available 24 hours
       / 7 days a week</span>
     <a href="tel:9737662406">Call for immediate support <i class="fa-solid fa-phone"></i></a>
   </div>
@@ -1604,38 +1750,149 @@
   </div>
 </header>
 <main>
-    <!-- HERO -->
-    <div class="hero">
-      <div class="wrap">
-        <div>
-          <div class="crumbs"><a
-              href="https://www.wafaaorganization.org/our-services/">Our Services </a> &nbsp;/&nbsp; Crisis Intervention Therapy
-          </div>
-          <span class="eyebrow">Crisis Intervention Therapy</span>
-          <h1>Support that makes room for a steadier next step.</h1>
-          <p class="lead">WAFAA offers confidential counseling support for individuals and families navigating stress, uncertainty, and difficult transitions. Our team listens without judgment and helps you find practical resources and a path forward.</p>
-          <div class="actions">
-            <a class="btn btn-accent" href="https://www.wafaaorganization.org/client-intake-application/">Apply for
-              Support</a>
-            <a class="btn btn-ghost" href="https://www.wafaaorganization.org/contact/">Ask a Question</a>
-          </div>
+  <section class="hero" aria-labelledby="page-title">
+    <div class="wrap">
+      <div>
+        <div class="crumbs"><a href="/">Home</a> &nbsp;/&nbsp; Crisis Intervention Therapy</div>
+        <span class="eyebrow">Crisis Intervention Therapy</span>
+        <h1 id="page-title">Support when a difficult moment needs care.</h1>
+        <p class="lead">WAFAA provides immediate support and resources for people and families facing an imminent crisis, stressful situation or difficult transition.</p>
+        <div class="actions">
+          <a class="btn btn-accent" href="/components/contact/Client_intake.html">Reach Out for Support</a>
+          <a class="btn btn-ghost" href="/components/contact/Contact_us.html">Contact WAFAA</a>
         </div>
-        <aside class="hero-card" aria-label="What you will learn">
-          <h3>What counseling can support</h3>
-          <ul>
-            <li><span class="tick">✓</span>Managing stress and difficult emotions</li>
-            <li><span class="tick">✓</span>Building healthy coping strategies</li>
-            <li><span class="tick">✓</span>Supporting family communication</li>
-            <li><span class="tick">✓</span>Finding practical next steps and trusted referrals</li>
-          </ul>
-        </aside>
+      </div>
+      <aside class="hero-card" aria-label="Crisis intervention support">
+        <h3>We help you focus on the next step</h3>
+        <ul>
+          <li><span class="tick">✓</span>Understand what is happening</li>
+          <li><span class="tick">✓</span>Reduce immediate stressors</li>
+          <li><span class="tick">✓</span>Access practical support and resources</li>
+          <li><span class="tick">✓</span>Identify immediate and long-term solutions</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="emergency-section" aria-labelledby="emergency-title">
+    <div class="wrap">
+      <div class="emergency-card reveal">
+        <div class="emergency-icon" aria-hidden="true"><i class="fa-solid fa-triangle-exclamation"></i></div>
+        <div class="emergency-content">
+          <h2 id="emergency-title">Are you facing an immediate emergency?</h2>
+          <p>If authorities need to be involved, including police, fire services or an ambulance, call emergency services immediately. WAFAA is not a replacement for emergency responders.</p>
+        </div>
+        <a class="emergency-number" href="tel:911" aria-label="Call 911"><span>Emergency</span><strong>911</strong></a>
       </div>
     </div>
+  </section>
 
+  <section class="intro section-padding" aria-labelledby="intro-title">
+    <div class="wrap intro-grid">
+      <div class="intro-visual reveal left">
+        <div class="intro-image"><img src="../../assets/crisis-intervention-illustration.png" alt="Supportive conversation between two people" loading="lazy"></div>
+        <div class="intro-decoration" aria-hidden="true"></div>
+        <div class="intro-badge"><i class="fa-solid fa-heart" aria-hidden="true"></i><strong>Compassionate</strong><span>Community support</span></div>
+      </div>
+      <div class="intro-content reveal right">
+        <div class="section-label">Understanding the situation</div>
+        <h2 id="intro-title">Helping you navigate <span>difficult moments</span></h2>
+        <p>If there is an imminent crisis in your life, or the life of a loved one, that you believe needs an intervention, please reach out to us.</p>
+        <p>At WAFAA, we prioritize the safety and wellbeing of the people in our community. We provide assistance and resources intended to help de-escalate difficult situations and identify practical next steps.</p>
+        <p>Sometimes stressful situations can escalate and lead to unwanted effects. Our team gathers relevant background information and a timeline of factors, then provides a private session in person or remotely with the person requiring assistance.</p>
+        <div class="intro-points">
+          <div class="intro-point"><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span>Private and supportive conversations</span></div>
+          <div class="intro-point"><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span>Understanding immediate stressors</span></div>
+          <div class="intro-point"><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span>Identifying immediate and long-term solutions</span></div>
+        </div>
+        <p class="service-note"><strong>Community testimony shared by Donna I.</strong></p>
+      </div>
+    </div>
+  </section>
 
+  <section class="help-section section-padding" id="support" aria-labelledby="help-title">
+    <div class="wrap">
+      <div class="section-heading center reveal">
+        <div class="section-label">Our support</div>
+        <h2 id="help-title">How we can <span>help</span></h2>
+        <p>Every situation is different. We take time to understand the circumstances and work with the person seeking assistance to identify appropriate next steps.</p>
+      </div>
+      <div class="help-grid">
+        <article class="help-card reveal zoom" style="--d:.05s">
+          <div class="help-icon" aria-hidden="true"><i class="fa-solid fa-ear-listen"></i></div>
+          <h3>Listening and understanding</h3>
+          <p>We begin by listening and gathering relevant background information to understand the situation and the factors contributing to it.</p>
+        </article>
+        <article class="help-card reveal zoom" style="--d:.15s">
+          <div class="help-icon" aria-hidden="true"><i class="fa-solid fa-hand-holding-heart"></i></div>
+          <h3>Immediate support</h3>
+          <p>We work to identify immediate stressors and discuss practical ways to help reduce tension and address the situation.</p>
+        </article>
+        <article class="help-card reveal zoom" style="--d:.25s">
+          <div class="help-icon" aria-hidden="true"><i class="fa-solid fa-route"></i></div>
+          <h3>Planning next steps</h3>
+          <p>Together, we identify possible immediate and long-term solutions that the client can consider implementing after the session.</p>
+        </article>
+      </div>
+    </div>
+  </section>
 
+  <section class="video-section section-padding" aria-labelledby="video-title">
+    <div class="wrap">
+      <div class="section-heading center reveal">
+        <div class="section-label">Community voices</div>
+        <h2 id="video-title">Hear from the <span>WAFAA community</span></h2>
+        <p>Watch client testimonies and community stories on WAFAA’s official YouTube channel.</p>
+      </div>
+      <article class="video-card reveal zoom">
+        <div class="video-frame">
+          <iframe
+            src="https://www.youtube.com/embed?listType=user_uploads&amp;list=UC9WFdoC3tIL47e3VbVWIMNw"
+            title="WAFAA community testimonies"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen></iframe>
+        </div>
+        <h3>WAFAA Client Testimonies</h3>
+        <p>Learn more about the experiences of people who have connected with WAFAA for support.</p>
+        <a class="video-link" href="https://www.youtube.com/channel/UC9WFdoC3tIL47e3VbVWIMNw" target="_blank" rel="noopener">Visit the official WAFAA YouTube channel &nbsp; →</a>
+      </article>
+    </div>
+  </section>
 
+  <section class="cta-section" id="contact" aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta reveal zoom">
+        <div class="cta-content">
+          <span class="section-kicker">Ready when you are</span>
+          <h2 id="cta-title">Taking the first step can make a difference.</h2>
+          <p>If you or someone you love needs crisis intervention support, contact WAFAA or complete the client intake application. Our team is here to provide further information about the support available.</p>
+          <div class="actions">
+            <a class="btn btn-light" href="/components/contact/Client_intake.html">Client Intake Application &nbsp; →</a>
+            <a class="btn btn-ghost" href="/components/contact/Contact_us.html">Contact WAFAA</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
+  <section class="related" aria-labelledby="related-title">
+    <div class="wrap">
+      <div class="section-head" style="margin-bottom:28px">
+        <span class="tag">Explore more</span>
+        <h2 id="related-title">Other WAFAA services</h2>
+      </div>
+      <div class="rel-grid">
+        <a class="rel" href="/components/our_services/Counseling_sessions.html">Counseling Sessions <span>→</span></a>
+        <a class="rel" href="/components/our_services/Crisis_intervention_therapy.html">Crisis Intervention Therapy <span>→</span></a>
+        <a class="rel" href="/components/our_services/Emergency_housing.html">Emergency Housing <span>→</span></a>
+        <a class="rel" href="/components/our_services/Food_pantry_shelter.html">Food Pantry &amp; Shelter <span>→</span></a>
+        <a class="rel" href="/components/our_services/Legal_assistance.html">Legal Assistance <span>→</span></a>
+        <a class="rel" href="/components/our_services/more_services/More_services.html">More Services &amp; Workshops <span>→</span></a>
+      </div>
+    </div>
+  </section>
 </main>
 <footer class="site-footer">
   <div class="site-container site-footer__top">
@@ -2053,12 +2310,18 @@ document.addEventListener('DOMContentLoaded', function () {
 
   addReveal('.intro .photo', 'left');
   addReveal('.intro > div:last-child', 'right');
-  addReveal('.section-head');
+  addReveal('.section-head:not(.intro .section-head)');
+  addReveal('.emergency-card');
+  addReveal('.intro-visual', 'left');
+  addReveal('.intro-content', 'right');
+  addReveal('.section-heading');
+  addReveal('.help-card', 'zoom', 0.12);
+  addReveal('.video-card', 'zoom');
+  addReveal('.rel', null, 0.08);
   addReveal('.grid4 .card', 'zoom', 0.12);
   addReveal('.split .panel', null, 0.15);
   addReveal('.vcard', 'zoom', 0.15);
   addReveal('.cta', 'zoom');
-  addReveal('.rel', null, 0.08);
   addReveal('.fgrid > div', null, 0.12);
 
   // Combine both reveal systems
