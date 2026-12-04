@@ -685,7 +685,7 @@
   }
 
 
-   
+
 
 
 
@@ -812,7 +812,7 @@
   /* =========================== END FOOTER============================== */
   /* =========================== HERO SECTION ============================== */
 
-  
+
 .progress {
     position: fixed;
     top: 0;
@@ -1357,10 +1357,10 @@ html.js .reveal.in {
     transition: none;
   }
 }
-  
+
   /* =========================== END HERO SECTION ============================== */
 
- 
+
 
   @keyframes test2-fade-up {
     from { opacity: 0; transform: translateY(28px); }
@@ -1619,54 +1619,99 @@ html.js .reveal.in {
       font-size: .92rem
     }
 
-    /* CTA */
+    /* CTA — matched to Counseling Sessions */
+    .cta-section {
+      padding: 88px 0;
+      background: var(--cream);
+    }
+
     .cta {
-      background: linear-gradient(135deg, #e0824f, #c96a39);
-      color: #fff;
+      position: relative;
+      overflow: hidden;
+      padding: 70px 45px;
       border-radius: 28px;
-      padding: 64px 48px;
+      background: linear-gradient(135deg, var(--coral), var(--coral-dark));
       text-align: center;
-      box-shadow: 0 10px 30px rgba(31, 42, 55, .08)
+      box-shadow: var(--shadow);
+    }
+
+    .cta::before,
+    .cta::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, .1);
+      pointer-events: none;
+    }
+
+    .cta::before {
+      width: 300px;
+      height: 300px;
+      top: -180px;
+      left: -70px;
+    }
+
+    .cta::after {
+      width: 250px;
+      height: 250px;
+      right: -60px;
+      bottom: -170px;
+    }
+
+    .cta-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .cta .section-kicker {
+      display: block;
+      margin-bottom: 12px;
+      color: #fff3ea;
+      font-size: .78rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
     }
 
     .cta h2 {
+      margin-bottom: 15px;
       color: #fff;
-      font-size: clamp(1.8rem, 3.4vw, 2.5rem);
-      margin-bottom: 14px
+      font-size: clamp(2rem, 4vw, 2.8rem);
     }
 
     .cta p {
-      max-width: 58ch;
+      max-width: 60ch;
       margin: 0 auto 30px;
       color: #fff3ea;
-      font-size: 1.08rem
+      font-size: 1.06rem;
+      line-height: 1.7;
     }
 
     .cta .actions {
       display: flex;
-      gap: 14px;
       justify-content: center;
-      flex-wrap: wrap
+      gap: 14px;
+      flex-wrap: wrap;
     }
 
     .cta .btn-light {
       background: #fff;
-      color: #a8501f
+      color: var(--coral-dark);
     }
 
     .cta .btn-light:hover {
       background: #fff3ea;
-      transform: translateY(-1px)
+      transform: translateY(-3px);
     }
 
     .cta .btn-ghost {
       border-color: #fff;
-      color: #fff
+      color: #fff;
     }
 
     .cta .btn-ghost:hover {
       background: #fff;
-      color: #a8501f
+      color: var(--ink);
     }
 
     /* Related */
@@ -1902,7 +1947,7 @@ html.js .reveal.in {
         scroll-behavior: auto
       }
 
-      
+
     }
     /* =========================== END INTRO SECTION ============================== */
 
@@ -2045,7 +2090,7 @@ html.js .intro .reveal.is-visible {
 </style>
 </head>
 <body>
-<div class="progress" id="progress" aria-hidden="true"></div>
+<!-- <div class="progress" id="progress" aria-hidden="true"></div> --> 
 
 
 <div class="topline">
@@ -2393,16 +2438,17 @@ html.js .intro .reveal.is-visible {
       </div>
     </section>
 
-    <section>
+    <section class="cta-section" id="contact">
       <div class="wrap">
-        <div class="cta">
-          <h2>Ready to take the next step?</h2>
-          <p>Complete our client intake application or get in touch with the team to learn how WAFAA can support your
-            family.</p>
-          <div class="actions">
-            <a class="btn btn-light" href="https://www.wafaaorganization.org/client-intake-application/">Client Intake
-              Application</a>
-            <a class="btn btn-ghost" href="https://www.wafaaorganization.org/contact/">Contact Us</a>
+        <div class="cta reveal zoom">
+          <div class="cta-content">
+            <span class="section-kicker">Ready when you are</span>
+            <h2>Taking the first step can make a difference.</h2>
+            <p>Complete our client intake application or get in touch with the team to learn how WAFAA can support your family.</p>
+            <div class="actions">
+              <a class="btn btn-light" href="https://www.wafaaorganization.org/client-intake-application/">Client Intake Application &nbsp; →</a>
+              <a class="btn btn-ghost" href="https://www.wafaaorganization.org/contact/">Contact WAFAA</a>
+            </div>
           </div>
         </div>
       </div>
@@ -2532,7 +2578,7 @@ html.js .intro .reveal.is-visible {
       if (header && !header.contains(event.target)) closeMenu();
     });
 
-   
+
 
 /* ================= DROPDOWNS ================= */
 

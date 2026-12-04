@@ -862,124 +862,52 @@
       font-size: .92rem;
     }
 
-    /* CTA */
-
-    .cta-section {
-      padding: 88px 0;
-    }
-
+    /* CTA — matched to Bill & Insurance Assistance */
+    .cta-section { padding: 88px 0; background: var(--bg); }
     .cta {
-      position: relative;
-      overflow: hidden;
-      text-align: center;
-      padding: 70px 45px;
-      border-radius: 28px;
-      background: linear-gradient(
-        135deg,
-        var(--accent),
-        #d94c3e
-      );
-      box-shadow: var(--shadow);
+      position: relative; overflow: hidden; padding: 70px 45px; border-radius: 28px;
+      background: linear-gradient(135deg, var(--accent), #d94c3e);
+      text-align: center; box-shadow: var(--shadow);
     }
-
-    .cta::before {
-      content: "";
-      position: absolute;
-      width: 300px;
-      height: 300px;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, .1);
-      top: -180px;
-      left: -70px;
+    .cta::before, .cta::after {
+      content: ""; position: absolute; border-radius: 50%;
+      background: rgba(255, 255, 255, .1); pointer-events: none;
     }
-
-    .cta::after {
-      content: "";
-      position: absolute;
-      width: 250px;
-      height: 250px;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, .1);
-      bottom: -170px;
-      right: -60px;
+    .cta::before { width: 300px; height: 300px; top: -180px; left: -70px; }
+    .cta::after { width: 250px; height: 250px; right: -60px; bottom: -170px; }
+    .cta-content { position: relative; z-index: 1; }
+    .cta .section-kicker {
+      display: block; margin-bottom: 12px; color: #fff3ea; font-size: .78rem;
+      font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
     }
+    .cta h2 { margin-bottom: 15px; color: #fff; font-size: clamp(2rem, 4vw, 2.8rem); }
+    .cta p { max-width: 60ch; margin: 0 auto 30px; color: #fff3ea; font-size: 1.06rem; line-height: 1.7; }
+    .cta .actions { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+    .cta .btn-light { background: #fff; color: #d94c3e; }
+    .cta .btn-light:hover { background: #fff3ea; transform: translateY(-3px); }
+    .cta .btn-ghost { border-color: #fff; color: #fff; }
+    .cta .btn-ghost:hover { background: #fff; color: var(--primary-dark); }
 
-    .cta-content {
-      position: relative;
-      z-index: 1;
+    /* RELATED SERVICES — matched to Bill & Insurance Assistance */
+    .related { padding: 0 0 88px; }
+    .section-head { max-width: 680px; margin-bottom: 48px; }
+    .section-head .tag {
+      display: block; margin-bottom: 10px; color: #e0824f; font-size: .78rem;
+      font-weight: 600; letter-spacing: .1em; text-transform: uppercase;
     }
-
-    .cta h2 {
-      color: white;
-      font-size: clamp(2rem, 4vw, 2.8rem);
-      margin-bottom: 15px;
+    .section-head h2 { margin-bottom: 14px; font-size: clamp(1.9rem, 3.4vw, 2.6rem); }
+    .section-head p { color: #5b6675; font-size: 1.05rem; }
+    .rel-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .rel {
+      display: flex; align-items: center; justify-content: space-between; padding: 20px 24px;
+      border: 1px solid #e8e3db; border-radius: 14px; background: #fff;
+      font-weight: 600; transition: .2s;
     }
-
-    .cta p {
-      color: #fff3ea;
-      font-size: 1.06rem;
-      max-width: 60ch;
-      margin: 0 auto 30px;
-    }
-
-    .cta .actions {
-      display: flex;
-      justify-content: center;
-      gap: 14px;
-      flex-wrap: wrap;
-    }
-
-    .cta .btn-ghost {
-      border-color: white;
-      color: white;
-    }
-
-    .cta .btn-ghost:hover {
-      background: white;
-      color: var(--primary-dark);
-    }
-
-    /* RELATED SERVICES */
-
-    .related {
-      padding-top: 0;
-    }
-
-    .related-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-    }
-
-    .related-link {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 21px 24px;
-      border: 1px solid var(--line);
-      border-radius: 14px;
-      background: var(--card);
-      font-weight: 600;
-      transition: .3s;
-    }
-
-    .related-link:hover {
-      border-color: var(--primary);
-      color: var(--primary-dark);
-      transform: translateX(4px);
-      box-shadow: var(--shadow);
-    }
-
-    .related-link span {
-      color: var(--accent);
-      font-size: 1.2rem;
-      transition: transform .3s;
-    }
-
-    .related-link:hover span {
-      transform: translateX(5px);
-    }
+    .rel:hover { border-color: #1f6f6b; color: #154f4c; transform: translateX(3px); }
+    .rel span { color: #e0824f; transition: transform .25s; }
+    .rel:hover span { transform: translateX(5px); }
+    @media (max-width: 960px) { .rel-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 760px) { .cta { padding: 44px 24px; } .rel-grid { grid-template-columns: 1fr; } }
 
     /* FOOTER */
 
@@ -4530,7 +4458,7 @@
       font-size: .92rem
     }
 
-   
+
     @media(max-width:960px) {
 
       .intro,
@@ -5975,22 +5903,12 @@
       <div class="wrap">
         <div class="cta reveal zoom">
           <div class="cta-content">
-            <h2>
-              Taking the first step can make a difference.
-            </h2>
-            <p>
-              If you would like to learn more about our counseling
-              sessions, contact WAFAA or complete the client intake
-              application. Our team is here to provide further information
-              about the support available.
-            </p>
+            <span class="section-kicker">Ready when you are</span>
+            <h2>Taking the first step can make a difference.</h2>
+            <p>If you would like to learn more about our counseling sessions, contact WAFAA or complete the client intake application. Our team is here to provide further information about the support available.</p>
             <div class="actions">
-              <a class="btn btn-light" href="https://www.wafaaorganization.org/client-intake-application/">
-                Client Intake Application   →
-              </a>
-              <a class="btn btn-ghost" href="https://www.wafaaorganization.org/contact/">
-                Contact WAFAA
-              </a>
+              <a class="btn btn-light" href="https://www.wafaaorganization.org/client-intake-application/">Client Intake Application &nbsp; →</a>
+              <a class="btn btn-ghost" href="https://www.wafaaorganization.org/contact/">Contact WAFAA</a>
             </div>
           </div>
         </div>
@@ -5999,29 +5917,17 @@
     <!-- RELATED SERVICES -->
     <section class="related">
       <div class="wrap">
-        <div class="section-head reveal">
+        <div class="section-head reveal" style="margin-bottom:28px">
           <span class="tag">Explore more</span>
-          <h2>Discover other WAFAA services</h2>
+          <h2>Other WAFAA services</h2>
         </div>
-        <div class="related-grid">
-          <a class="related-link reveal" href="https://www.wafaaorganization.org/parenting-classes/">
-            Parenting Classes <span>→</span>
-          </a>
-          <a class="related-link reveal" href="https://www.wafaaorganization.org/crisis-intervention-therapy/">
-            Crisis Intervention Therapy <span>→</span>
-          </a>
-          <a class="related-link reveal" href="https://www.wafaaorganization.org/housing/">
-            Emergency Housing <span>→</span>
-          </a>
-          <a class="related-link reveal" href="https://www.wafaaorganization.org/food-pantry-shelter/">
-            Food Pantry &amp; Shelter <span>→</span>
-          </a>
-          <a class="related-link reveal" href="https://www.wafaaorganization.org/legal-assistance/">
-            Legal Assistance <span>→</span>
-          </a>
-          <a class="related-link reveal" href="https://www.wafaaorganization.org/workshops/">
-            More Services &amp; Workshops <span>→</span>
-          </a>
+        <div class="rel-grid">
+          <a class="rel reveal" href="/components/our_services/Parenting_classes.html">Parenting Classes <span>→</span></a>
+          <a class="rel reveal" href="/components/our_services/Crisis_intervention_therapy.html">Crisis Intervention Therapy <span>→</span></a>
+          <a class="rel reveal" href="/components/our_services/Emergency_housing.html">Emergency Housing <span>→</span></a>
+          <a class="rel reveal" href="/components/our_services/Food_pantry_shelter.html">Food Pantry &amp; Shelter <span>→</span></a>
+          <a class="rel reveal" href="/components/our_services/Legal_assistance.html">Legal Assistance <span>→</span></a>
+          <a class="rel reveal" href="/components/our_services/more_services/More_services.html">More Services &amp; Workshops <span>→</span></a>
         </div>
       </div>
     </section>
