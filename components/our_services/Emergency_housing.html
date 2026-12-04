@@ -4,15 +4,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Parenting Classes | WAFAA – Women and Family Ascending Association</title>
+  <title>Emergency Housing | WAFAA – Women and Family Ascending Association</title>
   <meta name="description"
-    content="WAFAA parenting classes: guidance for new and current parents on discipline, hygiene, work–childcare balance and the stress of parenting.">
+    content="WAFAA emergency housing services for eligible people who are homeless, at immediate risk of homelessness or affected by a substantial loss after a disaster.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
     href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <style>
   /* =========================== VARIABLES ============================== */
@@ -1365,239 +1366,1043 @@
   }
 
   /* =========================== END HERO SECTION ============================== */
+
+  /* =========================== EMERGENCY HOUSING PAGE ============================== */
+  .housing-page section {
+    position: relative;
+  }
+
+  .housing-page .section-padding {
+    padding: 100px 0;
+  }
+
+  .housing-page .section-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 17px;
+    color: var(--coral-dark);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+  }
+
+  .housing-page .section-label::before {
+    content: "";
+    width: 25px;
+    height: 2px;
+    background: var(--coral);
+  }
+
+  .housing-page .section-heading {
+    max-width: 700px;
+    margin-bottom: 42px;
+  }
+
+  .housing-page .section-heading.center {
+    margin-inline: auto;
+    text-align: center;
+  }
+
+  .housing-page .section-heading h2 {
+    color: var(--ink);
+    font-family: Fraunces, Georgia, serif;
+    font-size: clamp(32px, 4vw, 46px);
+    line-height: 1.2;
+    margin-bottom: 18px;
+  }
+
+  .housing-page .section-heading h2 span,
+  .housing-page .intro-content h2 span {
+    color: var(--coral);
+  }
+
+  .housing-page .section-heading p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+  }
+
+  .housing-hero {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, #171b35, #1a235c 55%, #293052);
+    color: #fff;
+  }
+
+  .housing-hero::before,
+  .housing-hero::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+  }
+
+  .housing-hero::before {
+    width: 430px;
+    height: 430px;
+    top: -160px;
+    right: -100px;
+    background: rgba(242, 93, 77, .18);
+    animation: housing-float-a 14s ease-in-out infinite;
+  }
+
+  .housing-hero::after {
+    width: 340px;
+    height: 340px;
+    bottom: -180px;
+    left: -90px;
+    background: rgba(222, 217, 245, .12);
+    animation: housing-float-b 17s ease-in-out infinite;
+  }
+
+  .housing-hero .wrap {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    gap: 56px;
+    align-items: center;
+    padding: 84px 0 92px;
+  }
+
+  .housing-crumbs {
+    margin-bottom: 18px;
+    color: rgba(255, 255, 255, .82);
+    font-size: .88rem;
+  }
+
+  .housing-crumbs a:hover {
+    text-decoration: underline;
+  }
+
+  .housing-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 15px;
+    margin-bottom: 22px;
+    border: 1px solid rgba(255, 255, 255, .2);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, .14);
+    font-size: .77rem;
+    font-weight: 600;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+  }
+
+  .housing-eyebrow::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--coral);
+  }
+
+  .housing-hero h1 {
+    max-width: 700px;
+    color: #fff;
+    font-family: Fraunces, Georgia, serif;
+    font-size: clamp(2.5rem, 5vw, 4.2rem);
+    line-height: 1.08;
+    margin-bottom: 20px;
+  }
+
+  .housing-hero h1 span {
+    color: var(--peach);
+  }
+
+  .housing-hero .lead {
+    max-width: 58ch;
+    color: rgba(255, 255, 255, .74);
+    font-size: 1.1rem;
+    line-height: 1.7;
+    margin-bottom: 30px;
+  }
+
+  .housing-actions {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+
+  .housing-hero .btn-ghost {
+    border: 2px solid rgba(255, 255, 255, .7);
+    color: #fff;
+    background: transparent;
+  }
+
+  .housing-hero .btn-ghost:hover {
+    background: #fff;
+    color: var(--ink);
+  }
+
+  .housing-hero-card {
+    padding: 32px;
+    border: 1px solid rgba(222, 217, 245, .18);
+    border-radius: 18px;
+    background: rgba(255, 255, 255, .07);
+    backdrop-filter: blur(6px);
+  }
+
+  .housing-hero-card h2 {
+    color: #fff;
+    font-family: Inter, sans-serif;
+    font-size: 1.3rem;
+    margin-bottom: 18px;
+  }
+
+  .housing-hero-card ul {
+    display: grid;
+    gap: 14px;
+    list-style: none;
+  }
+
+  .housing-hero-card li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    color: rgba(255, 255, 255, .82);
+    font-size: .95rem;
+    line-height: 1.55;
+  }
+
+  .housing-hero-card i {
+    flex: none;
+    margin-top: 3px;
+    color: var(--peach);
+  }
+
+  .housing-intro {
+    background: var(--cream);
+  }
+
+  .housing-intro-grid {
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+    gap: 80px;
+    align-items: center;
+  }
+
+  .housing-visual {
+    min-height: 380px;
+    position: relative;
+    display: grid;
+    place-items: center;
+  }
+
+  .housing-visual::before {
+    content: "";
+    position: absolute;
+    inset: 25px 18px 0 0;
+    border-radius: 24px;
+    background: var(--lavender);
+    transform: rotate(-4deg);
+  }
+
+  .housing-visual-card {
+    position: relative;
+    z-index: 1;
+    width: min(100%, 350px);
+    padding: 42px 30px;
+    border-radius: 22px;
+    background: var(--paper);
+    box-shadow: var(--shadow);
+    text-align: center;
+  }
+
+  .housing-visual-icon {
+    display: grid;
+    place-items: center;
+    width: 84px;
+    height: 84px;
+    margin: 0 auto 22px;
+    border-radius: 24px;
+    background: var(--coral);
+    color: #fff;
+    font-size: 34px;
+  }
+
+  .housing-visual-card strong {
+    display: block;
+    color: var(--ink);
+    font-family: Fraunces, Georgia, serif;
+    font-size: 1.7rem;
+  }
+
+  .housing-visual-card span {
+    display: block;
+    margin-top: 8px;
+    color: var(--muted);
+    font-size: .86rem;
+    line-height: 1.6;
+  }
+
+  .intro-content h2 {
+    color: var(--ink);
+    font-family: Fraunces, Georgia, serif;
+    font-size: clamp(32px, 4vw, 45px);
+    line-height: 1.2;
+    margin-bottom: 22px;
+  }
+
+  .intro-content p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.95;
+    margin-bottom: 18px;
+  }
+
+  .housing-facts-section {
+    background: var(--paper);
+  }
+
+  .housing-facts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+
+  .housing-fact {
+    padding: 30px 25px;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    background: var(--cream);
+    transition: transform .3s ease, box-shadow .3s ease;
+  }
+
+  .housing-fact:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--shadow);
+  }
+
+  .housing-fact i {
+    display: grid;
+    place-items: center;
+    width: 52px;
+    height: 52px;
+    margin-bottom: 20px;
+    border-radius: 14px;
+    background: var(--lavender-soft);
+    color: var(--coral);
+    font-size: 21px;
+  }
+
+  .housing-fact h3 {
+    color: var(--ink);
+    font-size: 17px;
+    margin-bottom: 10px;
+  }
+
+  .housing-fact p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .housing-locations {
+    background: var(--lavender-soft);
+  }
+
+  .location-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+  }
+
+  .location-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 30px;
+    border: 1px solid rgba(26, 35, 92, .08);
+    border-radius: 18px;
+    background: var(--paper);
+    box-shadow: 0 8px 22px rgba(23, 27, 53, .05);
+    transition: transform .3s ease, box-shadow .3s ease;
+  }
+
+  .location-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow);
+  }
+
+  .location-card i {
+    display: grid;
+    place-items: center;
+    width: 52px;
+    height: 52px;
+    flex: none;
+    border-radius: 14px;
+    background: var(--lavender);
+    color: var(--ink);
+    font-size: 21px;
+  }
+
+  .location-card h3 {
+    color: var(--ink);
+    font-family: Fraunces, Georgia, serif;
+    font-size: 1.45rem;
+    margin-bottom: 8px;
+  }
+
+  .location-card p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .housing-cta {
+    padding: 88px 0;
+    background: var(--cream);
+  }
+
+  .housing-cta-card {
+    position: relative;
+    overflow: hidden;
+    padding: 70px 45px;
+    border-radius: 28px;
+    background: linear-gradient(135deg, var(--coral), var(--coral-dark));
+    color: #fff;
+    text-align: center;
+    box-shadow: var(--shadow);
+  }
+
+  .housing-cta-card::before,
+  .housing-cta-card::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, .1);
+    pointer-events: none;
+  }
+
+  .housing-cta-card::before {
+    width: 300px;
+    height: 300px;
+    top: -180px;
+    left: -70px;
+  }
+
+  .housing-cta-card::after {
+    width: 250px;
+    height: 250px;
+    right: -60px;
+    bottom: -170px;
+  }
+
+  .housing-cta-content {
+    position: relative;
+    z-index: 1;
+  }
+
+  .housing-cta-card h2 {
+    color: #fff;
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    margin-bottom: 15px;
+  }
+
+  .housing-cta-card p {
+    max-width: 60ch;
+    margin: 0 auto 30px;
+    color: #fff3ea;
+    font-size: 1.05rem;
+    line-height: 1.7;
+  }
+
+  .housing-cta-card .btn-light {
+    background: #fff;
+    color: var(--coral-dark);
+  }
+
+  .housing-cta-card .btn-light:hover {
+    background: #fff3ea;
+    transform: translateY(-3px);
+  }
+
+  .housing-cta-card .btn-ghost {
+    border: 2px solid #fff;
+    color: #fff;
+    background: transparent;
+  }
+
+  .housing-cta-card .btn-ghost:hover {
+    background: #fff;
+    color: var(--ink);
+  }
+
+  .housing-related {
+    padding-top: 0;
+    padding-bottom: 88px;
+  }
+
+  .housing-related .section-head {
+    max-width: 680px;
+    margin-bottom: 28px;
+  }
+
+  .housing-related .section-head .tag {
+    display: block;
+    color: #e0824f;
+    font-size: .78rem;
+    font-weight: 600;
+    letter-spacing: .1em;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+  }
+
+  .housing-related .section-head h2 {
+    color: var(--ink);
+    font-size: clamp(1.9rem, 3.4vw, 2.6rem);
+    margin-bottom: 14px;
+  }
+
+  .housing-rel-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+
+  .housing-rel {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 24px;
+    border: 1px solid #e8e3db;
+    border-radius: 14px;
+    background: #fff;
+    font-weight: 600;
+    transition: .2s;
+  }
+
+  .housing-rel:hover {
+    border-color: #1f6f6b;
+    color: #154f4c;
+    transform: translateX(3px);
+  }
+
+  .housing-rel span {
+    color: #e0824f;
+  }
+
+  html.js .housing-reveal {
+    opacity: 0;
+    transform: translateY(34px);
+    transition: opacity .8s cubic-bezier(.2, .7, .2, 1), transform .8s cubic-bezier(.2, .7, .2, 1);
+    transition-delay: var(--d, 0s);
+  }
+
+  html.js .housing-reveal.left {
+    transform: translateX(-40px);
+  }
+
+  html.js .housing-reveal.right {
+    transform: translateX(40px);
+  }
+
+  html.js .housing-reveal.zoom {
+    transform: scale(.94);
+  }
+
+  html.js .housing-reveal.in {
+    opacity: 1;
+    transform: none;
+  }
+
+  @keyframes housing-float-a {
+
+    0%,
+    100% {
+      transform: translate(0, 0);
+    }
+
+    50% {
+      transform: translate(-26px, 30px);
+    }
+  }
+
+  @keyframes housing-float-b {
+
+    0%,
+    100% {
+      transform: translate(0, 0);
+    }
+
+    50% {
+      transform: translate(30px, -24px);
+    }
+  }
+
+  @media (max-width: 960px) {
+
+    .housing-hero .wrap,
+    .housing-intro-grid {
+      grid-template-columns: 1fr;
+      gap: 45px;
+    }
+
+    .housing-hero .wrap {
+      padding: 60px 0 68px;
+    }
+
+    .housing-facts {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .housing-rel-grid {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  @media (max-width: 760px) {
+    .housing-page .section-padding {
+      padding: 72px 0;
+    }
+
+    .housing-hero h1 {
+      font-size: clamp(2.25rem, 12vw, 3.2rem);
+    }
+
+    .housing-facts,
+    .location-grid,
+    .housing-rel-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .housing-visual {
+      min-height: 320px;
+    }
+
+    .housing-cta-card {
+      padding: 44px 24px;
+    }
+
+    .housing-related {
+      padding-top: 0;
+      padding-bottom: 64px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+
+    .housing-hero::before,
+    .housing-hero::after,
+    html.js .housing-reveal {
+      animation: none !important;
+      opacity: 1 !important;
+      transform: none !important;
+      transition: none !important;
+    }
+  }
+
+  .video-section { background: var(--lavender-soft); }
+  .video-card {
+    max-width: 820px; margin: 0 auto; padding: 18px; background: var(--paper);
+    border: 1px solid var(--line); border-radius: 20px; box-shadow: var(--shadow);
+    transition: transform .4s ease, box-shadow .4s ease;
+  }
+  .video-card:hover { transform: translateY(-7px); box-shadow: 0 20px 45px rgba(23, 27, 53, .14); }
+  .video-frame { position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; background: var(--ink); border-radius: 13px; }
+  .video-frame iframe { width: 100%; height: 100%; border: 0; }
+  .video-card h3 { color: var(--ink); font-size: 18px; margin: 20px 8px 7px; }
+  .video-card p { color: var(--muted); font-size: 13px; line-height: 1.75; margin: 0 8px 5px; }
+  .video-card .video-link { display: inline-flex; margin: 10px 8px 3px; color: var(--coral-dark); font-size: 13px; font-weight: 700; }
+  .video-card .video-link:hover { text-decoration: underline; }
+
 </style>
+
 <body>
-<div class="topline">
-  <div class="site-container topline__inner">
-    <span>
-      <span class="topline__pulse"></span>
-      </i> Available 24 hours
-      / 7 days a week</span>
-    <a href="tel:9737662406">Call for immediate support <i class="fa-solid fa-phone"></i></a>
+  <div class="topline">
+    <div class="site-container topline__inner">
+      <span>
+        <span class="topline__pulse"></span>
+        Available 24 hours
+        / 7 days a week</span>
+      <a href="tel:9737662406">Call for immediate support <i class="fa-solid fa-phone"></i></a>
+    </div>
   </div>
-</div>
-<header class="site">
-  <div class="wrap nav">
+  <header class="site">
+    <div class="wrap nav">
 
-    <!-- WAFAA Logo -->
-    <a class="brand" href="https://www.wafaaorganization.org/" aria-label="WAFAA home">
-      <img src="../../logo.png" alt="WAFAA logo">
-    </a>
+      <!-- WAFAA Logo -->
+      <a class="brand" href="https://www.wafaaorganization.org/" aria-label="WAFAA home">
+        <img src="../../logo.png" alt="WAFAA logo">
+      </a>
 
-    <!-- Mobile Menu Button -->
-    <button class="menu-btn" id="menu-btn" type="button" aria-label="Open navigation menu" aria-controls="nav"
-      aria-expanded="false">
-      <i class="fa-solid fa-bars"></i>
-    </button>
+      <!-- Mobile Menu Button -->
+      <button class="menu-btn" id="menu-btn" type="button" aria-label="Open navigation menu" aria-controls="nav"
+        aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
 
-    <!-- Main Navigation -->
-    <nav id="nav" aria-label="Main navigation">
-      <ul>
-        <!-- Home -->
-        <li>
-          <a class="link" href="/">
-            Home
-          </a>
-        </li>
-
-        <!-- Our Services Dropdown -->
-        <li class="nav-dropdown">
-          <button class="nav-dropdown__toggle" type="button" aria-expanded="false">
-            Our Services
-            <i class="fa-solid fa-angle-down"></i>
-          </button>
-
-          <div class="nav-dropdown__menu">
-
-            <a href="/components/our_services/Parenting_classes.html">
-              Parenting Classes
+      <!-- Main Navigation -->
+      <nav id="nav" aria-label="Main navigation">
+        <ul>
+          <!-- Home -->
+          <li>
+            <a class="link" href="/">
+              Home
             </a>
-            <a href="/components/our_services/Bill_insurance_assistance.html">
-              Bill &amp; Insurance Assistance
-            </a>
-            <a href="/components/our_services/Counseling_sessions.html">
-              Counseling Sessions
-            </a>
-            <a href="/components/our_services/Crisis_intervention_therapy.html">
-              Crisis Intervention Therapy
-            </a>
-            <a href="/components/our_services/Emergency_housing.html">
-              Emergency Housing
-            </a>
-            <a href="/components/our_services/Food_pantry_shelter.html">
-              Food Pantry &amp; Shelter
-            </a>
-            <a href="/components/our_services/Immigration_services.html">
-              Immigration Services
-            </a>
-            <a href="/components/our_services/Legal_assistance.html">
-              Legal Assistance
-            </a>
-            <a href="/components/our_services/Notary_public.html">
-              Notary Public
-            </a>
-            <!-- Nested More Services -->
-            <div class="submenu">
+          </li>
 
-              <button class="submenu__toggle" type="button" aria-expanded="false">
-                More Services
-                <i class="fa-solid fa-angle-right"></i>
-              </button>
+          <!-- Our Services Dropdown -->
+          <li class="nav-dropdown">
+            <button class="nav-dropdown__toggle" type="button" aria-expanded="false">
+              Our Services
+              <i class="fa-solid fa-angle-down"></i>
+            </button>
 
-              <div class="submenu__menu">
+            <div class="nav-dropdown__menu">
 
-                <a href="/components/our_services/more_services/Senior_care_services.html">
-                  Senior Care Services
-                </a>
-                <a href="/components/our_services/more_services/Anger_management.html">
-                  Anger Management
-                </a>
-                <a href="/components/our_services/more_services/Referrals_for_assistance.html">
-                  Referrals for Assistance
-                </a>
-                <a href="/components/our_services/more_services/Community_service.html">
-                  Community Service
-                </a>
+              <a href="/components/our_services/Parenting_classes.html">
+                Parenting Classes
+              </a>
+              <a href="/components/our_services/Bill_insurance_assistance.html">
+                Bill &amp; Insurance Assistance
+              </a>
+              <a href="/components/our_services/Counseling_sessions.html">
+                Counseling Sessions
+              </a>
+              <a href="/components/our_services/Crisis_intervention_therapy.html">
+                Crisis Intervention Therapy
+              </a>
+              <a href="/components/our_services/Emergency_housing.html">
+                Emergency Housing
+              </a>
+              <a href="/components/our_services/Food_pantry_shelter.html">
+                Food Pantry &amp; Shelter
+              </a>
+              <a href="/components/our_services/Immigration_services.html">
+                Immigration Services
+              </a>
+              <a href="/components/our_services/Legal_assistance.html">
+                Legal Assistance
+              </a>
+              <a href="/components/our_services/Notary_public.html">
+                Notary Public
+              </a>
+              <!-- Nested More Services -->
+              <div class="submenu">
 
-                <a href="/components/our_services/more_services/More_services.html">
-                  More Services &amp; Workshops
-                </a>
+                <button class="submenu__toggle" type="button" aria-expanded="false">
+                  More Services
+                  <i class="fa-solid fa-angle-right"></i>
+                </button>
 
+                <div class="submenu__menu">
+
+                  <a href="/components/our_services/more_services/Senior_care_services.html">
+                    Senior Care Services
+                  </a>
+                  <a href="/components/our_services/more_services/Anger_management.html">
+                    Anger Management
+                  </a>
+                  <a href="/components/our_services/more_services/Referrals_for_assistance.html">
+                    Referrals for Assistance
+                  </a>
+                  <a href="/components/our_services/more_services/Community_service.html">
+                    Community Service
+                  </a>
+
+                  <a href="/components/our_services/more_services/More_services.html">
+                    More Services &amp; Workshops
+                  </a>
+
+                </div>
               </div>
+
             </div>
+          </li>
 
-          </div>
-        </li>
+          <!-- About Us Dropdown -->
+          <li class="nav-dropdown">
 
-        <!-- About Us Dropdown -->
-        <li class="nav-dropdown">
+            <button class="nav-dropdown__toggle" type="button" aria-expanded="false">
+              About Us
+              <i class="fa-solid fa-angle-down"></i>
+            </button>
 
-          <button class="nav-dropdown__toggle" type="button" aria-expanded="false">
-            About Us
-            <i class="fa-solid fa-angle-down"></i>
-          </button>
+            <div class="nav-dropdown__menu">
 
-          <div class="nav-dropdown__menu">
+              <a href="/components/about%20us/Our_history.html">
+                Our History
+              </a>
 
-            <a href="/components/about%20us/Our_history.html">
-              Our History
+              <a href="/components/about%20us/About_the_founder.html">
+                About The Founder
+              </a>
+
+              <a href="/components/about%20us/Our_supporters.html">
+                Our Supporters
+              </a>
+
+              <a href="/components/about%20us/Partnerships.html">
+                Partnerships
+              </a>
+
+              <a href="/components/about%20us/Client_testimory.html">
+                Client Testimony
+              </a>
+
+              <a href="/components/about%20us/Our_work.html">
+                Our Work
+              </a>
+
+            </div>
+          </li>
+
+          <!-- Contribute Dropdown -->
+          <li class="nav-dropdown">
+
+            <button class="nav-dropdown__toggle" type="button" aria-expanded="false">
+              Contribute
+              <i class="fa-solid fa-angle-down"></i>
+            </button>
+
+            <div class="nav-dropdown__menu">
+
+              <a href="/components/contribute/Visit_paypal.html">
+                Visit PayPal
+              </a>
+
+              <a href="/components/contribute/Volunteer.html">
+                Volunteer
+              </a>
+
+            </div>
+          </li>
+
+          <!-- Contact Dropdown -->
+          <li class="nav-dropdown">
+
+            <button class="nav-dropdown__toggle" type="button" aria-expanded="false">
+              Contact
+              <i class="fa-solid fa-angle-down"></i>
+            </button>
+
+            <div class="nav-dropdown__menu">
+
+              <a href="/components/contact/Contact_us.html">
+                Contact Us
+              </a>
+
+              <a href="/components/contact/Client_intake.html">
+                Client Intake Application
+              </a>
+
+              <a href="/components/contact/Membership_application.html">
+                Membership Application
+              </a>
+
+            </div>
+          </li>
+
+          <!-- Support -->
+          <li>
+            <a class="btn btn-accent" href="#support">
+              Donate
             </a>
+          </li>
 
-            <a href="/components/about%20us/About_the_founder.html">
-              About The Founder
-            </a>
+        </ul>
+      </nav>
 
-            <a href="/components/about%20us/Our_supporters.html">
-              Our Supporters
-            </a>
-
-            <a href="/components/about%20us/Partnerships.html">
-              Partnerships
-            </a>
-
-            <a href="/components/about%20us/Client_testimory.html">
-              Client Testimony
-            </a>
-
-            <a href="/components/about%20us/Our_work.html">
-              Our Work
-            </a>
-
-          </div>
-        </li>
-
-        <!-- Contribute Dropdown -->
-        <li class="nav-dropdown">
-
-          <button class="nav-dropdown__toggle" type="button" aria-expanded="false">
-            Contribute
-            <i class="fa-solid fa-angle-down"></i>
-          </button>
-
-          <div class="nav-dropdown__menu">
-
-            <a href="/components/contribute/Visit_paypal.html">
-              Visit PayPal
-            </a>
-
-            <a href="/components/contribute/Volunteer.html">
-              Volunteer
-            </a>
-
-          </div>
-        </li>
-
-        <!-- Contact Dropdown -->
-        <li class="nav-dropdown">
-
-          <button class="nav-dropdown__toggle" type="button" aria-expanded="false">
-            Contact
-            <i class="fa-solid fa-angle-down"></i>
-          </button>
-
-          <div class="nav-dropdown__menu">
-
-            <a href="/components/contact/Contact_us.html">
-              Contact Us
-            </a>
-
-            <a href="/components/contact/Client_intake.html">
-              Client Intake Application
-            </a>
-
-            <a href="/components/contact/Membership_application.html">
-              Membership Application
-            </a>
-
-          </div>
-        </li>
-
-        <!-- Support -->
-        <li>
-          <a class="btn btn-accent" href="#support">
-            Donate
-          </a>
-        </li>
-
-      </ul>
-    </nav>
-
-  </div>
-</header>
-<main>
-  <h1>Emergency_housing </h1>
-</main>
-<footer class="site-footer">
-  <div class="site-container site-footer__top">
-    <div class="footer-brand"><a class="brand brand--footer" href="#top"><span class="brand__mark"><img
-            src="../../logo2.png" alt="" /></span><span class="brand__text"><strong>WAFAA</strong><small>Women &amp;
-            Families<br />Ascending
-            Association</small></span></a>
-      <p>Strengthening families. Building connection. Making room for the next right step.</p>
     </div>
-    <div class="footer-links">
-      <div>
-        <span>Explore</span><a href="#work">Our work</a><a href="#about">Who we are</a><a href="#programs">Programs</a>
+  </header>
+  <main class="housing-page">
+    <section class="housing-hero" aria-labelledby="housing-title">
+      <div class="wrap">
+        <div class="housing-reveal">
+          <div class="housing-crumbs"><a href="/">Home</a> &nbsp;/&nbsp; Emergency Housing</div>
+          <span class="housing-eyebrow">Emergency Housing</span>
+          <h1 id="housing-title">A safer place to find your <span>next step.</span></h1>
+          <p class="lead">WAFAA offers emergency housing services for eligible people who are homeless, at immediate
+            risk of becoming homeless or affected by a substantial loss after a disaster.</p>
+          <div class="housing-actions"><a class="btn btn-accent" href="/components/contact/Client_intake.html">Reach Out
+              for Support</a><a class="btn btn-ghost" href="/components/contact/Contact_us.html">Contact WAFAA</a></div>
+        </div>
+        <aside class="housing-hero-card housing-reveal right" aria-label="Emergency housing eligibility">
+          <h2>Emergency housing may help when you are:</h2>
+          <ul>
+            <li><i class="fa-solid fa-house-circle-exclamation" aria-hidden="true"></i><span>Homeless or at immediate
+                risk of becoming homeless</span></li>
+            <li><i class="fa-solid fa-fire-flame-curved" aria-hidden="true"></i><span>Recovering from a fire, flood or
+                similar disaster</span></li>
+            <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Seeking support in Paterson or Wayne,
+                New Jersey</span></li>
+          </ul>
+        </aside>
       </div>
-      <div>
-        <span>Get involved</span><a href="#support">Donate</a><a href="#contact"
-          data-form-kind="volunteer">Volunteer</a><a href="https://www.wafaaorganization.org/pdf/brochure.pdf"
-          target="_blank">Brochure ↗</a>
+    </section>
+
+    <section class="housing-intro section-padding" aria-labelledby="housing-intro-title">
+      <div class="wrap housing-intro-grid">
+        <div class="housing-visual housing-reveal left">
+          <div class="housing-visual-card">
+            <div class="housing-visual-icon"><i class="fa-solid fa-house-chimney" aria-hidden="true"></i></div>
+            <strong>Emergency Housing</strong><span>Support for eligible people and families facing a housing
+              crisis.</span>
+          </div>
+        </div>
+        <div class="intro-content housing-reveal right">
+          <div class="section-label">Support in a housing crisis</div>
+          <h2 id="housing-intro-title">You deserve a place to <span>feel secure.</span></h2>
+          <p>WAFAA offers emergency housing services for eligible persons who are homeless or at immediate risk of
+            becoming homeless.</p>
+          <p>Support may also be available to people who have experienced a substantial loss of housing, food, clothing
+            or household furnishings due to fire, flood or a similar disaster.</p>
+          <p>Our emergency housing services are available in Paterson and Wayne, New Jersey.</p>
+        </div>
       </div>
-      <div>
-        <span>Contact</span><a href="tel:9737662406">973 – 766 – 2406</a><a
-          href="mailto:wafaa@wafaaorganization.org">wafaa@wafaaorganization.org</a><span>Paterson &amp; Wayne,
-          NJ</span>
+    </section>
+
+    <section class="housing-facts-section section-padding" aria-labelledby="facts-title">
+      <div class="wrap">
+        <div class="section-heading center housing-reveal">
+          <div class="section-label">What to know</div>
+          <h2 id="facts-title">Clear information for a <span>difficult moment</span></h2>
+          <p>Emergency assistance has specific eligibility and duration guidelines. Contact WAFAA to discuss your
+            circumstances and available support.</p>
+        </div>
+        <div class="housing-facts">
+          <article class="housing-fact housing-reveal zoom" style="--d:.05s"><i class="fa-solid fa-user-shield"
+              aria-hidden="true"></i>
+            <h3>Eligible people</h3>
+            <p>Services are intended for eligible persons who are homeless or at immediate risk of homelessness.</p>
+          </article>
+          <article class="housing-fact housing-reveal zoom" style="--d:.15s"><i class="fa-solid fa-house-crack"
+              aria-hidden="true"></i>
+            <h3>Substantial loss</h3>
+            <p>Support may apply after a fire, flood or similar disaster causes a substantial loss of housing, food,
+              clothing or household furnishings.</p>
+          </article>
+          <article class="housing-fact housing-reveal zoom" style="--d:.25s"><i class="fa-solid fa-calendar-days"
+              aria-hidden="true"></i>
+            <h3>Time-limited assistance</h3>
+            <p>According to the New Jersey Division of Family Development, emergency assistance is limited to 12 months.
+              Extensions may be granted under certain hardship conditions and limitations.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="housing-locations section-padding" aria-labelledby="locations-title">
+      <div class="wrap">
+        <div class="section-heading housing-reveal">
+          <div class="section-label">Where support is available</div>
+          <h2 id="locations-title">Serving families in <span>Paterson and Wayne</span></h2>
+          <p>WAFAA’s emergency housing services are located in Paterson and Wayne, New Jersey.</p>
+        </div>
+        <div class="location-grid">
+          <article class="location-card housing-reveal left"><i class="fa-solid fa-building" aria-hidden="true"></i>
+            <div>
+              <h3>Paterson, NJ</h3>
+              <p>Emergency housing support in the Paterson community.</p>
+            </div>
+          </article>
+          <article class="location-card housing-reveal right"><i class="fa-solid fa-map-location-dot"
+              aria-hidden="true"></i>
+            <div>
+              <h3>Wayne, NJ</h3>
+              <p>Emergency housing support in the Wayne community.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="video-section section-padding" aria-labelledby="video-title">
+    <div class="wrap">
+      <div class="section-heading center reveal">
+        <div class="section-label">Community voices</div>
+        <h2 id="video-title">Hear from the <span>WAFAA community</span></h2>
+        <p>Watch client testimonies and community stories on WAFAA’s official YouTube channel.</p>
+      </div>
+      <article class="video-card reveal zoom">
+        <div class="video-frame">
+          <iframe
+            src="https://www.youtube.com/embed?listType=user_uploads&amp;list=UC9WFdoC3tIL47e3VbVWIMNw"
+            title="WAFAA community testimonies"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen></iframe>
+        </div>
+        <h3>WAFAA Client Testimonies</h3>
+        <p>Learn more about the experiences of people who have connected with WAFAA for support.</p>
+        <a class="video-link" href="https://www.youtube.com/channel/UC9WFdoC3tIL47e3VbVWIMNw" target="_blank" rel="noopener">Visit the official WAFAA YouTube channel &nbsp; →</a>
+      </article>
+    </div>
+  </section>
+
+    <section class="housing-cta" id="contact" aria-labelledby="housing-cta-title">
+      <div class="wrap">
+        <div class="housing-cta-card housing-reveal zoom">
+          <div class="housing-cta-content"><span class="section-label" style="color:#fff3ea;justify-content:center">You
+              do not have to navigate this alone</span>
+            <h2 id="housing-cta-title">Reach out to WAFAA.</h2>
+            <p>Contact WAFAA to share your situation and learn more about emergency housing support and available
+              resources.</p>
+            <div class="housing-actions" style="justify-content:center"><a class="btn btn-light"
+                href="/components/contact/Client_intake.html">Client Intake Application &nbsp; →</a><a
+                class="btn btn-ghost" href="/components/contact/Contact_us.html">Contact WAFAA</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="housing-related" aria-labelledby="related-title">
+      <div class="wrap">
+        <div class="section-head"><span class="tag">Explore more</span>
+          <h2 id="related-title">Other WAFAA services</h2>
+        </div>
+        <div class="housing-rel-grid"><a class="housing-rel housing-reveal"
+            href="/components/our_services/Counseling_sessions.html">Counseling Sessions <span>→</span></a><a
+            class="housing-rel housing-reveal" href="/components/our_services/Crisis_intervention_therapy.html">Crisis
+            Intervention Therapy <span>→</span></a><a class="housing-rel housing-reveal"
+            href="/components/our_services/Parenting_classes.html">Parenting Classes <span>→</span></a><a
+            class="housing-rel housing-reveal" href="/components/our_services/Food_pantry_shelter.html">Food Pantry
+            &amp; Shelter <span>→</span></a><a class="housing-rel housing-reveal"
+            href="/components/our_services/Legal_assistance.html">Legal Assistance <span>→</span></a><a
+            class="housing-rel housing-reveal" href="/components/our_services/more_services/More_services.html">More
+            Services &amp; Workshops <span>→</span></a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-container site-footer__top">
+      <div class="footer-brand"><a class="brand brand--footer" href="#top"><span class="brand__mark"><img
+              src="../../logo2.png" alt="" /></span><span class="brand__text"><strong>WAFAA</strong><small>Women &amp;
+              Families<br />Ascending
+              Association</small></span></a>
+        <p>Strengthening families. Building connection. Making room for the next right step.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <span>Explore</span><a href="#work">Our work</a><a href="#about">Who we are</a><a
+            href="#programs">Programs</a>
+        </div>
+        <div>
+          <span>Get involved</span><a href="#support">Donate</a><a href="#contact"
+            data-form-kind="volunteer">Volunteer</a><a href="https://www.wafaaorganization.org/pdf/brochure.pdf"
+            target="_blank">Brochure ↗</a>
+        </div>
+        <div>
+          <span>Contact</span><a href="tel:9737662406">973 – 766 – 2406</a><a
+            href="mailto:wafaa@wafaaorganization.org">wafaa@wafaaorganization.org</a><span>Paterson &amp; Wayne,
+            NJ</span>
+        </div>
       </div>
     </div>
-  </div>
-  <div class="site-container site-footer__bottom"><span>© <span id="current-year"></span> Women And Families Ascending
-      Association</span><span>Content adapted from WAFAA’s published information</span><a href="#top">Back to top
-      ↗</a>
-  </div>
-</footer>
+    <div class="site-container site-footer__bottom"><span>© <span id="current-year"></span> Women And Families Ascending
+        Association</span><span>Content adapted from WAFAA’s published information</span><a href="#top">Back to top
+        ↗</a>
+    </div>
+  </footer>
 
-<script>
+  <script>
     document.getElementById('current-year').textContent = new Date().getFullYear();
 
 
@@ -1804,6 +2609,44 @@
         });
     });
 
+  
+      // Add reveal classes to other elements
+  function addReveal(selector, direction, step) {
+
+    document.querySelectorAll(selector).forEach(function (element, index) {
+
+      element.classList.add('reveal');
+
+      if (direction) {
+        element.classList.add(direction);
+      }
+
+      if (step) {
+        element.style.setProperty('--d', (index * step) + 's');
+      }
+
+    });
+
+  }
+
+  addReveal('.video-card', 'zoom');
+  
+  
+
+
+    // -------- Emergency Housing scroll reveal --------
+    const housingReduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const housingRevealElements = document.querySelectorAll('.housing-reveal');
+    if (housingReduceMotion || !('IntersectionObserver' in window)) {
+      housingRevealElements.forEach(element => element.classList.add('in'));
+    } else {
+      const housingRevealObserver = new IntersectionObserver(entries => entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('in');
+        housingRevealObserver.unobserve(entry.target);
+      }), { threshold: .12, rootMargin: '0px 0px -48px 0px' });
+      housingRevealElements.forEach(element => housingRevealObserver.observe(element));
+    }
 
     // -------- Hero Animation --------
     const revealObserver = new IntersectionObserver(entries => entries.forEach(entry => {

@@ -4339,15 +4339,16 @@
 
 .footer-links {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 26px;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 50px;
 }
+
 
 .footer-links>div {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 10px;
+  gap: 20px;
 }
 
 .footer-links span:first-child {
@@ -4392,6 +4393,17 @@
   gap: 5px;
   color: var(--peach);
   font-weight: 700;
+}
+
+.site-footer .links{
+  display: block; 
+  width: 100%; 
+  height: 100%;
+}
+
+.links a {
+  font-size: 20px;
+  gap: 10px;
 }
 
 /* ------------- Responsive Footer ----------------- */
@@ -5159,7 +5171,7 @@
   </div>
 </section>
 
-    <section class="urgent-banner" id="urgent-help">
+<section class="urgent-banner" id="urgent-help">
   <div class="site-container urgent-banner__inner">
 
     <div class="urgent-banner__icon" aria-hidden="true">
@@ -5331,6 +5343,53 @@
   </div>
 </section>
 
+<!-- <section class="contact section-pad section-pad--cream" id="contact">
+      <div class="site-container contact__grid">
+        <div class="contact__intro" data-reveal="left">
+          <div class="section-kicker"><span>04</span><span class="section-kicker__rule"></span><span>Start a
+              conversation</span></div>
+          <h2>Let’s find the<br /><em>next right step.</em></h2>
+          <p>Fill out a short note and our team can help you find the right starting point. For urgent needs, call us
+            directly — support is available 24/7.</p>
+          <div class="contact-details"><a href="tel:9737662406"><span>☎</span>
+              <div><small>Call any time</small><strong>973 – 766 – 2406</strong></div>
+            </a><a href="mailto:wafaa@wafaaorganization.org"><span>✉</span>
+              <div><small>Email the team</small><strong>wafaa@wafaaorganization.org</strong></div>
+            </a>
+            <div><span>⌖</span>
+              <div><small>Based in</small><strong>Paterson &amp; Wayne, NJ</strong><small>Serving northern New
+                  Jersey</small></div>
+            </div>
+          </div>
+          <div class="contact__numbers"><span>Also: <a href="tel:2019251299">201 – 925 – 1299</a></span><span><a
+                href="tel:9737663765">973 – 766 – 3765</a></span></div>
+        </div>
+        <div class="contact-form-wrap" data-reveal="right">
+          <div class="form-tabs"><button class="is-active" data-kind="support">I need support</button><button
+              data-kind="volunteer">I want to volunteer</button><button data-kind="contact">General message</button>
+          </div>
+          <div id="form-message"></div>
+          <form class="contact-form" id="contact-form">
+            <div class="contact-form__header"><span class="eyebrow"><span class="eyebrow__line"></span> <span
+                  id="form-label">Client intake</span></span>
+              <h3 id="form-title">Tell us what you need.</h3>
+              <p id="form-description">A few details help us guide you faster.</p>
+            </div>
+            <div class="form-grid"><label><span>Your name</span><input required name="name"
+                  placeholder="Full name" /></label><label><span>Email address</span><input required type="email"
+                  name="email" placeholder="you@example.com" /></label></div><label><span>Phone number
+                <small>(optional)</small></span><input name="phone"
+                placeholder="973 – 000 – 0000" /></label><label><span>How can we help?</span><textarea required
+                name="message" rows="4" placeholder="Share a little about what you’re looking for…"></textarea></label>
+            <div class="form-footer"><span>◉ Your message is treated with care.</span><button
+                class="button button--dark" type="submit">Send message ↗</button></div>
+            <p class="form-alert-note">Your message is sent through a secure project notification channel for WAFAA
+              follow-up. For immediate support, call us directly.</p>
+          </form>
+        </div>
+      </div>
+</section> -->
+
   </main>
 
     <footer class="site-footer">
@@ -5356,10 +5415,15 @@
               href="mailto:wafaa@wafaaorganization.org">wafaa@wafaaorganization.org</a><span>Paterson &amp; Wayne,
               NJ</span>
           </div>
-          <!-- <div>
+          <div>
             <span>Link with us</span>
-            <a href="#support"><i class="fa-brands fa-facebook"></i></a><a href="#support"><i class="fa-brands fa-instagram"></i></a><a href="#support"><i class="fa-brands fa-youtube"></i></a>
-          </div> -->
+            <div class="links">
+              <a href="https://www.facebook.com/WomenandFamilyAscendingAssociation"><i class="fa-brands fa-facebook"></i></a>
+              <a href="https://www.instagram.com/wafaaorganization/"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://www.youtube.com/@wafaasaad5965"><i class="fa-brands fa-youtube"></i></a>
+              <a href="#support"><i class="fa-brands fa-snapchat"></i></a>    
+            </div>
+          </div>
         </div>
       </div>
       <div class="site-container site-footer__bottom"><span>© <span id="current-year"></span> Women And Families Ascending

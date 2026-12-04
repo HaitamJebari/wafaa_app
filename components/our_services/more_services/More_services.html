@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Parenting Classes | WAFAA – Women and Family Ascending Association</title>
+  <title> More Services | WAFAA – Women and Family Ascending Association</title>
   <meta name="description"
     content="WAFAA parenting classes: guidance for new and current parents on discipline, hygiene, work–childcare balance and the stress of parenting.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -981,6 +981,90 @@
 
 
   /* =========================== END HERO SECTION ============================== */
+  /* =========================== GALLERY SECTION ============================== */
+  .filter {
+	text-align: center;
+	width: 100%;
+}
+.switcher {
+  display: flex;
+  justify-content: center;
+	flex-wrap: wrap;
+  list-style: none;
+  gap: 5px;
+	margin-bottom: 20px;
+}
+@media (max-width: 576px) {
+    .switcher {
+        gap: 8px;
+    }
+}
+.switcher li {
+  padding: 10px 15px;
+  cursor: pointer;
+  background-color: #eee;
+  min-width: 105px;
+  text-align: center;
+	border-radius: 5px;
+	transition: .3s;
+}
+.switcher li.active,
+.switcher li:hover {
+  background: #2196f3;
+	color: #fff;
+}
+@media (max-width: 576px) {
+    .switcher li {
+        min-width: calc(50% - 4px);
+    }
+}
+.gallery {
+  display: grid;
+	grid-template-columns: repeat(auto-fit,minmax(350px, 1fr));
+	gap: 15px;
+	padding: 20px;
+	margin-top:20px;
+}
+@media (max-width: 480px) {
+    .gallery {
+        grid-template-columns: 1fr;
+        padding: 10px;
+    }
+}
+.item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 180px;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+@media (max-width: 480px) {
+    .item {
+        min-height: 150px;
+        font-size: 18px;
+    }
+}
+.item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgb(0 0 0 / 15%);
+}
+.web {
+    background: #60a5fa;
+    background: linear-gradient(135deg, #60a5fa, #3b82f6);
+}
+.gfx {
+    background: #c084fc;
+    background: linear-gradient(135deg, #c084fc, #a855f7);
+}
+.marketing {
+    background: #34d399;
+    background: linear-gradient(135deg, #34d399, #10b981);
+}
+  /* =========================== END GALLERY SECTION ============================== */
 
 
 
@@ -1565,7 +1649,28 @@
   </div>
 </header>
 <main>
-  <h1>more services</h1>
+  <div class="filter">
+	<ul class="switcher">
+		<li class="active" data-cat="all">All Work</li>
+		<li data-cat="web">Law Day Workshop</li>
+		<li data-cat="gfx">Anti-Discrimination Housing Workshop</li>
+		<li data-cat="marketing">Health Fair</li>
+	</ul>
+	<div class="gallery">
+		<div class="item all web">Law Day Workshop</div>
+		<div class="item all web">Law Day Workshop</div>
+		<div class="item all gfx">Anti-Discrimination Housing Workshop</div>
+		<div class="item all gfx">Anti-Discrimination Housing Workshop</div>
+		<div class="item all marketing">Health Fair</div>
+		<div class="item all web">Law Day Workshop</div>
+		<div class="item all marketing">Health Fair</div>
+		<div class="item all gfx">Anti-Discrimination Housing Workshop</div>
+		<div class="item all gfx">Anti-Discrimination Housing Workshop</div>
+		<div class="item all web">Law Day Workshop</div>
+		<div class="item all web">Law Day Workshop</div>
+		<div class="item all marketing">Health Fair</div>
+	</div>
+</div>
 </main>
 <footer class="site-footer">
   <div class="site-container site-footer__top">
@@ -1814,6 +1919,26 @@
     }), { threshold: .12, rootMargin: '0px 0px -48px 0px' });
     document.querySelectorAll('[data-reveal]').forEach(element => revealObserver.observe(element));
 
+
+    // -------- Gallery --------
+    const switcherList = document.querySelectorAll(".switcher li");
+    const items = document.querySelectorAll(".gallery .item");
+
+    switcherList.forEach(li => {
+      li.addEventListener("click", () => {
+        switcherList.forEach(li => li.classList.remove("active"));
+        li.classList.add("active");
+
+        const category = li.dataset.cat;
+
+        items.forEach(item => {
+          item.style.display =
+            category === "all" || item.classList.contains(category)
+              ? "flex"
+              : "none";
+        });
+      });
+    });
   </script>
 </body>
 
