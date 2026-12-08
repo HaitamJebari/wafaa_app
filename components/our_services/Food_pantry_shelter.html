@@ -4,15 +4,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Food Pantry Shelter | WAFAA – Women and Family Ascending Association</title>
+  <title>Food Pantry &amp; Shelter | WAFAA – Women and Family Ascending Association</title>
   <meta name="description"
-    content="WAFAA parenting classes: guidance for new and current parents on discipline, hygiene, work–childcare balance and the stress of parenting.">
+    content="WAFAA Food Pantry &amp; Shelter collects and stores food for free distribution to low-income families and individuals, with about three to seven days of balanced food support.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
     href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <style>
   /* =========================== VARIABLES ============================== */
@@ -1365,6 +1366,117 @@
   }
 
   /* =========================== END HERO SECTION ============================== */
+
+  /* =========================== FOOD PANTRY PAGE ============================== */
+  .food-page { background: var(--cream); }
+  .food-page section { position: relative; }
+  .food-page .section-padding { padding: 96px 0; }
+  .food-hero { position: relative; overflow: hidden; color: #fff; background: linear-gradient(135deg, #171b35, #1a235c 55%, #293052); }
+  .food-hero::before, .food-hero::after { content: ""; position: absolute; border-radius: 50%; pointer-events: none; }
+  .food-hero::before { width: 470px; height: 470px; right: -160px; top: -210px; border: 1px solid rgba(222,217,245,.2); box-shadow: 0 0 0 32px rgba(222,217,245,.04), 0 0 0 80px rgba(222,217,245,.025); animation: food-drift 14s ease-in-out infinite; }
+  .food-hero::after { width: 270px; height: 270px; left: 42%; bottom: -180px; background: rgba(242,93,77,.15); animation: food-drift 17s ease-in-out infinite reverse; }
+  .food-hero .wrap { position: relative; z-index: 1; display: grid; grid-template-columns: 1.1fr .9fr; gap: 56px; align-items: center; padding: 84px 0 92px; }
+  .food-crumbs { margin-bottom: 18px; color: rgba(255,255,255,.82); font-size: .88rem; }
+  .food-crumbs a:hover { text-decoration: underline; }
+  .food-eyebrow { display: inline-flex; align-items: center; gap: 8px; padding: 7px 15px; margin-bottom: 22px; border: 1px solid rgba(255,255,255,.2); border-radius: 999px; background: rgba(255,255,255,.14); color: rgba(255,255,255,.9); font-size: .77rem; font-weight: 600; letter-spacing: .1em; line-height: 1.2; text-transform: uppercase; }
+  .food-eyebrow::before { content: ""; width: 7px; height: 7px; flex: none; border-radius: 50%; background: var(--coral); }
+  .food-hero h1 { max-width: 700px; margin: 0 0 20px; color: #fff; font-family: Fraunces, Georgia, serif; font-size: clamp(2.5rem, 5vw, 4.2rem); font-weight: 500; line-height: 1.08; letter-spacing: -.02em; }
+  .food-hero h1 span { color: var(--coral); }
+  .food-hero .lead { max-width: 58ch; margin-bottom: 30px; color: rgba(255,255,255,.74); font-size: 1.1rem; line-height: 1.7; }
+  .food-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 0; }
+  .food-hero .btn-ghost { border: 2px solid rgba(255,255,255,.68); color: #fff; background: transparent; }
+  .food-hero .btn-ghost:hover { background: #fff; color: var(--ink); }
+  .food-hero-card { padding: 32px; border: 1px solid rgba(222,217,245,.18); border-radius: 18px; background: rgba(255,255,255,.07); backdrop-filter: blur(6px); }
+  .food-hero-card .card-icon { display: grid; place-items: center; width: 62px; height: 62px; margin-bottom: 22px; border-radius: 18px; background: var(--coral); color: #fff; font-size: 25px; }
+  .food-hero-card h2 { margin-bottom: 18px; color: #fff; font-family: Inter, sans-serif; font-size: 1.3rem; }
+  .food-hero-card p { color: rgba(255,255,255,.82); font-size: .95rem; line-height: 1.55; }
+  .food-hero-card ul { display: grid; gap: 14px; list-style: none; }
+  .food-hero-card li { display: flex; align-items: flex-start; gap: 12px; color: rgba(255,255,255,.82); font-size: .95rem; line-height: 1.55; }
+  .food-hero-card li i { flex: none; margin-top: 3px; color: var(--peach); }
+  .food-intro { background: var(--paper); }
+  .food-intro-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 78px; align-items: center; }
+  .food-stat { position: relative; padding: 40px 30px; border-radius: 22px; background: var(--lavender); text-align: center; transform: rotate(-2deg); }
+  .food-stat::after { content: ""; position: absolute; inset: 12px -12px -12px 12px; z-index: -1; border: 1px solid var(--coral); border-radius: 22px; }
+  .food-stat i { display: grid; place-items: center; width: 70px; height: 70px; margin: 0 auto 18px; border-radius: 50%; background: var(--coral); color: #fff; font-size: 28px; }
+  .food-stat strong { display: block; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: clamp(2.7rem, 6vw, 4.5rem); font-weight: 500; line-height: 1; }
+  .food-stat span { display: block; margin-top: 10px; color: var(--ink-soft); font-size: .88rem; line-height: 1.5; }
+  .food-copy .section-label, .food-page .section-label { display: inline-flex; align-items: center; gap: 9px; margin-bottom: 16px; color: var(--coral-dark); font-size: .72rem; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
+  .food-copy .section-label::before, .food-page .section-label::before { content: ""; width: 26px; height: 2px; background: var(--coral); }
+  .food-copy h2, .food-heading h2 { margin-bottom: 18px; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 500; line-height: 1.1; }
+  .food-copy h2 span, .food-heading h2 span { color: var(--coral); }
+  .food-copy p, .food-heading p { color: var(--muted); font-size: .95rem; line-height: 1.9; }
+  .food-gallery-section { background: var(--cream); }
+  .food-heading { max-width: 690px; margin-bottom: 34px; }
+  .food-filter { display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 25px; list-style: none; }
+  .food-filter button { padding: 10px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); color: var(--ink); font: inherit; font-size: .78rem; font-weight: 700; cursor: pointer; transition: .2s ease; }
+  .food-filter button:hover, .food-filter button.active { border-color: var(--coral); background: var(--coral); color: #fff; }
+  .food-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .food-item { min-height: 220px; display: flex; flex-direction: column; justify-content: space-between; padding: 26px; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); box-shadow: 0 7px 20px rgba(23,27,53,.04); transition: transform .28s ease, box-shadow .28s ease, opacity .2s ease; }
+  .food-item:hover { transform: translateY(-6px); box-shadow: var(--shadow); }
+  .food-item[hidden] { display: none; }
+  .food-item .item-icon { display: grid; place-items: center; width: 48px; height: 48px; margin-bottom: 26px; border-radius: 14px; background: var(--lavender-soft); color: var(--coral); font-size: 20px; }
+  .food-item h3 { margin-bottom: 10px; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: 1.35rem; font-weight: 500; }
+  .food-item p { color: var(--muted); font-size: .87rem; line-height: 1.7; }
+  .food-cta { padding: 84px 0; background: var(--lavender-soft); }
+  .food-cta-card { position: relative; overflow: hidden; padding: 64px 38px; border-radius: 27px; background: linear-gradient(135deg, var(--coral), var(--coral-dark)); color: #fff; text-align: center; box-shadow: var(--shadow); }
+  .food-cta-card::before, .food-cta-card::after { content: ""; position: absolute; border-radius: 50%; background: rgba(255,255,255,.1); pointer-events: none; }
+  .food-cta-card::before { width: 290px; height: 290px; top: -190px; left: -70px; } .food-cta-card::after { width: 230px; height: 230px; right: -60px; bottom: -160px; }
+  .food-cta-content { position: relative; z-index: 1; }
+  .food-cta-card h2 { margin-bottom: 14px; color: #fff; font-family: Fraunces, Georgia, serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 500; }
+  .food-cta-card p { max-width: 650px; margin: 0 auto 28px; color: #fff4ed; line-height: 1.75; }
+  .food-cta-card .btn-light { background: #fff; color: var(--coral-dark); } .food-cta-card .btn-light:hover { background: #fff4ed; }
+  .food-related { padding: 0 0 88px; background: var(--lavender-soft); }
+  .food-related .related-head { margin-bottom: 28px; } .food-related .related-head .tag { display: block; margin-bottom: 10px; color: #e0824f; font-size: .78rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+  .food-related .related-head h2 { color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: clamp(1.9rem, 3.4vw, 2.6rem); font-weight: 500; }
+  .food-related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .food-related-link { display: flex; align-items: center; justify-content: space-between; padding: 20px 24px; border: 1px solid #e8e3db; border-radius: 14px; background: #fff; color: var(--ink); font-weight: 600; transition: .2s ease; }
+  .food-related-link:hover { border-color: #e0824f; color: #154f4c; transform: translateX(3px); } .food-related-link span { color: #e0824f; }
+  html.js .food-reveal { opacity: 0; transform: translateY(30px); transition: opacity .78s cubic-bezier(.2,.7,.2,1), transform .78s cubic-bezier(.2,.7,.2,1); transition-delay: var(--d, 0s); } html.js .food-reveal.left { transform: translateX(-34px); } html.js .food-reveal.right { transform: translateX(34px); } html.js .food-reveal.zoom { transform: scale(.95); } html.js .food-reveal.in { opacity: 1; transform: none; }
+  @keyframes food-drift { 0%,100% { transform: translate(0,0); } 50% { transform: translate(-24px,25px); } }
+  @media (max-width: 960px) { .food-hero .wrap, .food-intro-grid { grid-template-columns: 1fr; gap: 45px; } .food-hero .wrap { padding: 60px 0 68px; } .food-gallery, .food-related-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 650px) { .food-page .section-padding { padding: 70px 0; } .food-hero h1 { font-size: clamp(2.8rem, 14vw, 4rem); } .food-gallery, .food-related-grid { grid-template-columns: 1fr; } .food-cta-card { padding: 46px 24px; } .food-related { padding-bottom: 64px; } }
+  @media (prefers-reduced-motion: reduce) { .food-hero::before, .food-hero::after { animation: none; } html.js .food-reveal { opacity: 1; transform: none; transition: none; } }
+
+
+
+  /* =========================== OFFICIAL PROGRAM INFORMATION ============================== */
+  .food-official-section { background: var(--paper); }
+  .food-official-grid { display: grid; grid-template-columns: .72fr 1.28fr; gap: 72px; align-items: start; }
+  .food-official-aside { position: sticky; top: 110px; padding: 30px 26px; border-radius: 20px; background: var(--lavender); }
+  .food-official-aside i { display: grid; place-items: center; width: 58px; height: 58px; margin-bottom: 20px; border-radius: 16px; background: var(--coral); color: #fff; font-size: 23px; }
+  .food-official-aside strong { display: block; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: 1.75rem; font-weight: 500; line-height: 1.05; }
+  .food-official-aside span { display: block; margin-top: 10px; color: var(--ink-soft); font-size: .82rem; line-height: 1.65; }
+  .food-official-copy .section-label { margin-bottom: 15px; }
+  .food-official-copy h2 { max-width: 690px; margin-bottom: 23px; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 500; line-height: 1.1; }
+  .food-official-copy h2 span { color: var(--coral); }
+  .food-official-copy p { margin-bottom: 18px; color: var(--muted); font-size: .95rem; line-height: 1.9; }
+  .food-official-copy p:last-of-type { margin-bottom: 26px; }
+  .food-official-copy .btn { margin-top: 2px; }
+  @media (max-width: 900px) { .food-official-grid { grid-template-columns: 1fr; gap: 35px; } .food-official-aside { position: static; max-width: 390px; } }
+
+  /* =========================== COMMUNITY GALLERY ============================== */
+  .community-gallery-section { background: var(--paper); }
+  .community-gallery-head { max-width: 720px; margin-bottom: 30px; }
+  .community-gallery-head h2 { margin-bottom: 16px; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 500; line-height: 1.1; }
+  .community-gallery-head h2 span { color: var(--coral); }
+  .community-gallery-head p { color: var(--muted); font-size: .95rem; line-height: 1.9; }
+  .filter { width: 100%; }
+  .switcher { display: flex; flex-wrap: wrap; gap: 9px; margin: 0 0 28px; padding: 0; list-style: none; }
+  .switcher li { padding: 10px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--cream); color: var(--ink); cursor: pointer; font-size: .78rem; font-weight: 700; line-height: 1.2; transition: background .22s ease, border-color .22s ease, color .22s ease, transform .22s ease; }
+  .switcher li:hover { border-color: var(--coral); color: var(--coral-dark); transform: translateY(-2px); }
+  .switcher li.active { border-color: var(--coral); background: var(--coral); color: #fff; box-shadow: 0 7px 18px rgba(242,93,77,.2); }
+  .gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+  .gallery .item { min-height: 185px; display: flex; align-items: flex-end; padding: 24px; overflow: hidden; border: 1px solid var(--line); border-radius: 18px; background: linear-gradient(145deg, var(--lavender-soft), var(--paper)); color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: 1.25rem; line-height: 1.12; box-shadow: 0 8px 22px rgba(23,27,53,.05); transition: transform .28s ease, box-shadow .28s ease, border-color .28s ease, opacity .28s ease; }
+  .gallery .item::before { content: ""; position: absolute; width: 90px; height: 90px; margin: -30px 0 0 -15px; border-radius: 50%; background: rgba(242,93,77,.13); }
+  .gallery .item { position: relative; isolation: isolate; }
+  .gallery .item:hover { border-color: var(--coral); transform: translateY(-7px); box-shadow: var(--shadow); }
+  .gallery .item[hidden] { display: none; }
+  html.js .gallery .item { opacity: 0; transform: translateY(28px); }
+  html.js .gallery .item.in { opacity: 1; transform: none; }
+  @media (max-width: 900px) { .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 650px) { .community-gallery-section { padding-top: 70px; padding-bottom: 70px; } .gallery { grid-template-columns: 1fr; } .gallery .item { min-height: 145px; } .switcher li { font-size: .72rem; } }
+  @media (prefers-reduced-motion: reduce) { html.js .gallery .item { opacity: 1; transform: none; transition: none; } }
+
 </style>
 <body>
 <div class="topline">
@@ -1564,8 +1676,80 @@
 
   </div>
 </header>
-<main>
-  <h1>Food_pantry_shelter </h1>
+<main class="food-page">
+  <section class="food-hero" aria-labelledby="food-title">
+    <div class="wrap">
+      <div class="food-reveal left">
+        <div class="food-crumbs"><a href="/">Home</a> &nbsp;/&nbsp; Food Pantry &amp; Shelter</div>
+        <span class="food-eyebrow">Food Pantry &amp; Shelter</span>
+        <h1 id="food-title">Food support for the <span>next few days.</span></h1>
+        <p class="lead">WAFAA’s community Food Pantry &amp; Shelter program collects and stores food to distribute it free of charge to low-income families and individuals.</p>
+        <div class="food-actions"><a class="btn btn-accent" href="/components/contact/Client_intake.html">Reach Out for Support</a><a class="btn btn-ghost" href="/components/contact/Contact_us.html">Contact WAFAA</a></div>
+      </div>
+      <aside class="food-hero-card food-reveal right" aria-label="Food Pantry and Shelter summary">
+        <h2>Food Pantry &amp; Shelter may help when you need:</h2>
+        <ul>
+          <li><i class="fa-solid fa-boxes-stacked" aria-hidden="true"></i><span>Food collected and stored for community distribution</span></li>
+          <li><i class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i><span>Free food support for low-income families and individuals</span></li>
+          <li><i class="fa-solid fa-calendar-days" aria-hidden="true"></i><span>A nutritionally balanced supply for approximately three to seven days</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="community-gallery-section section-padding" aria-labelledby="community-gallery-title">
+    <div class="wrap">
+      <div class="community-gallery-head food-reveal">
+        <div class="section-label">Community gallery</div>
+        <h2 id="community-gallery-title">WAFAA work in the <span>community.</span></h2>
+        <p>Explore workshops, health activities and community moments. Use the filters below to focus the gallery.</p>
+      </div>
+      <div class="filter" aria-label="Community gallery filters">
+        <ul class="switcher" role="tablist">
+          <li class="active" data-cat="all" role="tab" aria-selected="true" tabindex="0">All Work</li>
+          <li data-cat="web" role="tab" aria-selected="false" tabindex="0">Law Day Workshop</li>
+          <li data-cat="gfx" role="tab" aria-selected="false" tabindex="0">Anti-Discrimination Housing Workshop</li>
+          <li data-cat="marketing" role="tab" aria-selected="false" tabindex="0">Health Fair</li>
+        </ul>
+        <div class="gallery">
+          <div class="item all web" data-cat="web">Law Day Workshop</div>
+          <div class="item all web" data-cat="web">Law Day Workshop</div>
+          <div class="item all gfx" data-cat="gfx">Anti-Discrimination Housing Workshop</div>
+          <div class="item all gfx" data-cat="gfx">Anti-Discrimination Housing Workshop</div>
+          <div class="item all marketing" data-cat="marketing">Health Fair</div>
+          <div class="item all web" data-cat="web">Law Day Workshop</div>
+          <div class="item all marketing" data-cat="marketing">Health Fair</div>
+          <div class="item all gfx" data-cat="gfx">Anti-Discrimination Housing Workshop</div>
+          <div class="item all gfx" data-cat="gfx">Anti-Discrimination Housing Workshop</div>
+          <div class="item all web" data-cat="web">Law Day Workshop</div>
+          <div class="item all web" data-cat="web">Law Day Workshop</div>
+          <div class="item all marketing" data-cat="marketing">Health Fair</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="food-official-section section-padding" aria-labelledby="food-official-title">
+    <div class="wrap food-official-grid">
+      <aside class="food-official-aside food-reveal left" aria-label="Food Pantry and Shelter program duration">
+        <i class="fa-solid fa-bowl-food" aria-hidden="true"></i>
+        <strong>Three to seven days</strong>
+        <span>A nutritionally balanced supply of food for low-income families and individuals.</span>
+      </aside>
+      <div class="food-official-copy food-reveal right">
+        <div class="section-label">Official program information</div>
+        <h2 id="food-official-title">Support when hunger affects <span>families.</span></h2>
+        <p>According to statistics by Feeding America, more than 37 million people struggle with hunger in the United States, including more than 11 million children. The WAFAA organization recognizes these facts and have services in place to combat hunger.</p>
+        <p>Our food pantry and shelter services is a community-based program that collects and stores food to distribute free-of-charge to low-income families and individuals. The goal of this program is to provide a nutritionally balanced supply of food to low-income families and individuals for approximately three to seven days.</p>
+        <p>If you or someone you know is struggling with hunger, have them contact us.</p>
+        <a class="btn btn-accent" href="/components/contact/Contact_us.html">Contact WAFAA <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="food-cta" id="contact" aria-labelledby="food-cta-title"><div class="wrap"><div class="food-cta-card food-reveal zoom"><div class="food-cta-content"><div class="section-label" style="justify-content:center;color:#fff4ed">You do not have to face hunger alone</div><h2 id="food-cta-title">Need food support?</h2><p>If you or someone you know is experiencing hunger, contact WAFAA to learn more about the Food Pantry &amp; Shelter program.</p><div class="food-actions" style="justify-content:center"><a class="btn btn-light" href="/components/contact/Client_intake.html">Client Intake Application &nbsp; →</a><a class="btn btn-ghost" href="/components/contact/Contact_us.html">Contact WAFAA</a></div></div></div></div></section>
+
+  <section class="food-related" aria-labelledby="related-title"><div class="wrap"><div class="related-head"><span class="tag">Explore more</span><h2 id="related-title">Other WAFAA services</h2></div><div class="food-related-grid"><a class="food-related-link food-reveal" href="/components/our_services/Counseling_sessions.html">Counseling Sessions <span>→</span></a><a class="food-related-link food-reveal" href="/components/our_services/Crisis_intervention_therapy.html">Crisis Intervention Therapy <span>→</span></a><a class="food-related-link food-reveal" href="/components/our_services/Emergency_housing.html">Emergency Housing <span>→</span></a><a class="food-related-link food-reveal" href="/components/our_services/Parenting_classes.html">Parenting Classes <span>→</span></a><a class="food-related-link food-reveal" href="/components/our_services/Legal_assistance.html">Legal Assistance <span>→</span></a><a class="food-related-link food-reveal" href="/components/our_services/more_services/More_services.html">More Services &amp; Workshops <span>→</span></a></div></div></section>
 </main>
 <footer class="site-footer">
   <div class="site-container site-footer__top">
@@ -1805,13 +1989,44 @@
     });
 
 
-    // -------- Hero Animation --------
-    const revealObserver = new IntersectionObserver(entries => entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('is-visible'); revealObserver.unobserve(entry.target);
+    // -------- Community gallery filters --------
+    document.querySelectorAll('.switcher li').forEach(function (button) {
+      function selectCategory() {
+        const category = button.dataset.cat;
+        document.querySelectorAll('.switcher li').forEach(function (item) {
+          const selected = item === button;
+          item.classList.toggle('active', selected);
+          item.setAttribute('aria-selected', String(selected));
+        });
+        document.querySelectorAll('.gallery .item').forEach(function (item) {
+          item.hidden = category !== 'all' && item.dataset.cat !== category;
+          if (!item.hidden) {
+            item.classList.remove('in');
+            requestAnimationFrame(function () { item.classList.add('in'); });
+          }
+        });
       }
-    }), { threshold: .12, rootMargin: '0px 0px -48px 0px' });
-    document.querySelectorAll('[data-reveal]').forEach(element => revealObserver.observe(element));
+      button.addEventListener('click', selectCategory);
+      button.addEventListener('keydown', function (event) {
+        if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); selectCategory(); }
+      });
+    });
+
+    // -------- Scroll reveal with reduced-motion and no-observer fallback --------
+    const revealItems = document.querySelectorAll('.food-reveal, .gallery .item');
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
+      revealItems.forEach(function (element) { element.classList.add('in'); });
+    } else {
+      const revealObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('in');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: .12, rootMargin: '0px 0px -48px 0px' });
+      revealItems.forEach(function (element) { revealObserver.observe(element); });
+    }
 
   </script>
 </body>
