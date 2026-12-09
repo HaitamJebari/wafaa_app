@@ -6,13 +6,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Immigration Services | WAFAA – Women and Family Ascending Association</title>
   <meta name="description"
-    content="WAFAA parenting classes: guidance for new and current parents on discipline, hygiene, work–childcare balance and the stress of parenting.">
+    content="WAFAA immigration services provide representation, assistance and legal consultation, including citizenship, DACA eligibility and immigrant due-process rights.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
     href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <style>
   /* =========================== VARIABLES ============================== */
@@ -1365,6 +1366,73 @@
   }
 
   /* =========================== END HERO SECTION ============================== */
+
+  /* =========================== IMMIGRATION SERVICES PAGE ============================== */
+  .immigration-page { background: var(--cream); }
+  .immigration-page section { position: relative; }
+  .immigration-page .section-padding { padding: 96px 0; }
+  .immigration-hero { position: relative; overflow: hidden; color: #fff; background: linear-gradient(135deg, #171b35, #1a235c 55%, #293052); }
+  .immigration-hero::before, .immigration-hero::after { content: ""; position: absolute; border-radius: 50%; pointer-events: none; }
+  .immigration-hero::before { width: 430px; height: 430px; top: -160px; right: -100px; background: rgba(242,93,77,.18); animation: immigration-float-a 14s ease-in-out infinite; }
+  .immigration-hero::after { width: 340px; height: 340px; bottom: -180px; left: -90px; background: rgba(222,217,245,.12); animation: immigration-float-b 17s ease-in-out infinite; }
+  .immigration-hero .wrap { position: relative; z-index: 1; display: grid; grid-template-columns: 1.1fr .9fr; gap: 56px; align-items: center; padding: 84px 0 92px; }
+  .immigration-crumbs { margin-bottom: 18px; color: rgba(255,255,255,.82); font-size: .88rem; }
+  .immigration-crumbs a:hover { text-decoration: underline; }
+  .immigration-eyebrow { display: inline-flex; align-items: center; gap: 8px; padding: 7px 15px; margin-bottom: 22px; border: 1px solid rgba(255,255,255,.2); border-radius: 999px; background: rgba(255,255,255,.14); font-size: .77rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
+  .immigration-eyebrow::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--coral); }
+  .immigration-hero h1 { max-width: 700px; margin-bottom: 20px; color: #fff; font-family: Fraunces, Georgia, serif; font-size: clamp(2.5rem, 5vw, 4.2rem); line-height: 1.08; }
+  .immigration-hero h1 span { color: var(--peach); }
+  .immigration-hero .lead { max-width: 58ch; margin-bottom: 30px; color: rgba(255,255,255,.74); font-size: 1.1rem; line-height: 1.7; }
+  .immigration-actions { display: flex; flex-wrap: wrap; gap: 14px; }
+  .immigration-hero .btn-ghost { border: 2px solid rgba(255,255,255,.7); color: #fff; background: transparent; }
+  .immigration-hero .btn-ghost:hover { background: #fff; color: var(--ink); }
+  .immigration-hero-card { padding: 32px; border: 1px solid rgba(222,217,245,.18); border-radius: 18px; background: rgba(255,255,255,.07); backdrop-filter: blur(6px); }
+  .immigration-hero-card h2 { margin-bottom: 18px; color: #fff; font-family: Inter, sans-serif; font-size: 1.3rem; }
+  .immigration-hero-card ul { display: grid; gap: 14px; list-style: none; }
+  .immigration-hero-card li { display: flex; align-items: flex-start; gap: 12px; color: rgba(255,255,255,.82); font-size: .95rem; line-height: 1.55; }
+  .immigration-hero-card li i { flex: none; margin-top: 3px; color: var(--peach); }
+  .immigration-intro { background: var(--paper); }
+  .immigration-intro-grid { display: grid; grid-template-columns: .82fr 1.18fr; gap: 78px; align-items: center; }
+  .immigration-stat { position: relative; padding: 38px 28px; border-radius: 22px; background: var(--lavender); text-align: center; transform: rotate(-2deg); }
+  .immigration-stat::after { content: ""; position: absolute; inset: 12px -12px -12px 12px; z-index: -1; border: 1px solid var(--coral); border-radius: 22px; }
+  .immigration-stat i { display: grid; place-items: center; width: 72px; height: 72px; margin: 0 auto 19px; border-radius: 22px; background: var(--coral); color: #fff; font-size: 30px; }
+  .immigration-stat strong { display: block; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: clamp(2.5rem, 5vw, 4rem); font-weight: 500; line-height: 1; }
+  .immigration-stat span { display: block; margin-top: 11px; color: var(--ink-soft); font-size: .85rem; line-height: 1.6; }
+  .immigration-copy .section-label, .immigration-page .section-label { display: inline-flex; align-items: center; gap: 9px; margin-bottom: 16px; color: var(--coral-dark); font-size: .72rem; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
+  .immigration-copy .section-label::before, .immigration-page .section-label::before { content: ""; width: 26px; height: 2px; background: var(--coral); }
+  .immigration-copy h2, .immigration-heading h2 { margin-bottom: 18px; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 500; line-height: 1.1; }
+  .immigration-copy h2 span, .immigration-heading h2 span { color: var(--coral); }
+  .immigration-copy p, .immigration-heading p { color: var(--muted); font-size: .95rem; line-height: 1.9; }
+  .immigration-services { background: var(--cream); }
+  .immigration-heading { max-width: 720px; margin-bottom: 38px; }
+  .immigration-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .immigration-card { padding: 29px 25px; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); box-shadow: 0 8px 22px rgba(23,27,53,.05); transition: transform .3s ease, box-shadow .3s ease; }
+  .immigration-card:hover { transform: translateY(-7px); box-shadow: var(--shadow); }
+  .immigration-card i { display: grid; place-items: center; width: 54px; height: 54px; margin-bottom: 20px; border-radius: 15px; background: var(--lavender-soft); color: var(--coral); font-size: 22px; }
+  .immigration-card h3 { margin-bottom: 10px; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: 1.35rem; font-weight: 500; }
+  .immigration-card p { color: var(--muted); font-size: .87rem; line-height: 1.75; }
+  .immigration-note { margin-top: 18px; padding: 24px 26px; border-left: 3px solid var(--coral); border-radius: 0 14px 14px 0; background: var(--lavender-soft); color: var(--ink-soft); font-size: .92rem; line-height: 1.75; }
+  .immigration-cta { padding: 84px 0; background: var(--lavender-soft); }
+  .immigration-cta-card { position: relative; overflow: hidden; padding: 64px 38px; border-radius: 27px; background: linear-gradient(135deg, var(--coral), var(--coral-dark)); color: #fff; text-align: center; box-shadow: var(--shadow); }
+  .immigration-cta-card::before, .immigration-cta-card::after { content: ""; position: absolute; border-radius: 50%; background: rgba(255,255,255,.1); pointer-events: none; }
+  .immigration-cta-card::before { width: 290px; height: 290px; top: -190px; left: -70px; } .immigration-cta-card::after { width: 230px; height: 230px; right: -60px; bottom: -160px; }
+  .immigration-cta-content { position: relative; z-index: 1; }
+  .immigration-cta-card h2 { margin-bottom: 14px; color: #fff; font-family: Fraunces, Georgia, serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 500; }
+  .immigration-cta-card p { max-width: 650px; margin: 0 auto 28px; color: #fff4ed; line-height: 1.75; }
+  .immigration-cta-card .btn-light { background: #fff; color: var(--coral-dark); } .immigration-cta-card .btn-light:hover { background: #fff4ed; }
+  .immigration-related { padding: 0 0 88px; background: var(--lavender-soft); }
+  .immigration-related-head { margin-bottom: 28px; } .immigration-related-head .tag { display: block; margin-bottom: 10px; color: #e0824f; font-size: .78rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+  .immigration-related-head h2 { color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: clamp(1.9rem, 3.4vw, 2.6rem); font-weight: 500; }
+  .immigration-related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .immigration-related-link { display: flex; align-items: center; justify-content: space-between; padding: 20px 24px; border: 1px solid #e8e3db; border-radius: 14px; background: #fff; color: var(--ink); font-weight: 600; transition: .2s ease; }
+  .immigration-related-link:hover { border-color: #e0824f; color: #154f4c; transform: translateX(3px); } .immigration-related-link span { color: #e0824f; }
+  html.js .immigration-reveal { opacity: 0; transform: translateY(32px); transition: opacity .78s cubic-bezier(.2,.7,.2,1), transform .78s cubic-bezier(.2,.7,.2,1); transition-delay: var(--d,0s); }
+  html.js .immigration-reveal.left { transform: translateX(-38px); } html.js .immigration-reveal.right { transform: translateX(38px); } html.js .immigration-reveal.zoom { transform: scale(.95); } html.js .immigration-reveal.in { opacity: 1; transform: none; }
+  @keyframes immigration-float-a { 0%,100% { transform: translate(0,0); } 50% { transform: translate(-26px,30px); } } @keyframes immigration-float-b { 0%,100% { transform: translate(0,0); } 50% { transform: translate(30px,-24px); } }
+  @media (max-width: 960px) { .immigration-hero .wrap, .immigration-intro-grid { grid-template-columns: 1fr; gap: 45px; } .immigration-hero .wrap { padding: 60px 0 68px; } .immigration-cards, .immigration-related-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 760px) { .immigration-page .section-padding { padding: 72px 0; } .immigration-hero h1 { font-size: clamp(2.25rem,12vw,3.2rem); } .immigration-cards, .immigration-related-grid { grid-template-columns: 1fr; } .immigration-cta-card { padding: 44px 24px; } .immigration-related { padding-bottom: 64px; } }
+  @media (prefers-reduced-motion: reduce) { .immigration-hero::before, .immigration-hero::after { animation: none; } html.js .immigration-reveal { opacity: 1; transform: none; transition: none; } }
+
 </style>
 <body>
 <div class="topline">
@@ -1564,8 +1632,37 @@
 
   </div>
 </header>
-<main>
-  <h1>Immigration_services </h1>
+<main class="immigration-page">
+  <section class="immigration-hero" aria-labelledby="immigration-title">
+    <div class="wrap">
+      <div class="immigration-reveal left">
+        <div class="immigration-crumbs"><a href="/">Home</a> &nbsp;/&nbsp; Immigration Services</div>
+        <span class="immigration-eyebrow">Immigration Services</span>
+        <h1 id="immigration-title">Support for your <span>immigration journey.</span></h1>
+        <p class="lead">WAFAA offers immigration legal services, including representation, assistance and legal consultation for members of the New Jersey community.</p>
+        <div class="immigration-actions"><a class="btn btn-accent" href="/components/contact/Client_intake.html">Reach Out for Support</a><a class="btn btn-ghost" href="/components/contact/Contact_us.html">Contact WAFAA</a></div>
+      </div>
+      <aside class="immigration-hero-card immigration-reveal right" aria-label="Immigration services summary">
+        <h2>WAFAA can assist with:</h2>
+        <ul><li><i class="fa-solid fa-passport" aria-hidden="true"></i><span>Citizenship applications</span></li><li><i class="fa-solid fa-id-card" aria-hidden="true"></i><span>DACA eligibility</span></li><li><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i><span>Understanding immigrant due-process rights</span></li></ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="immigration-intro section-padding" aria-labelledby="immigration-intro-title">
+    <div class="wrap immigration-intro-grid">
+      <div class="immigration-stat immigration-reveal left"><i class="fa-solid fa-people-group" aria-hidden="true"></i><strong>1 in 4</strong><span>New Jersey residents is an immigrant, according to WAFAA’s published information.</span></div>
+      <div class="immigration-copy immigration-reveal right"><div class="section-label">Immigration support</div><h2 id="immigration-intro-title">Immigrants strengthen <span>our communities.</span></h2><p>Nearly one in four New Jersey residents is an immigrant, while one in six residents is a native-born U.S. citizen with at least one immigrant parent.</p><p>WAFAA values the contribution immigrants make to New Jersey businesses, communities and more. The organization provides immigration services with confidentiality for every case, whether the client has legal immigration status or is undocumented.</p></div>
+    </div>
+  </section>
+
+  <section class="immigration-services section-padding" aria-labelledby="immigration-services-title">
+    <div class="wrap"><div class="immigration-heading immigration-reveal"><div class="section-label">Services available</div><h2 id="immigration-services-title">Guidance for important <span>next steps.</span></h2><p>WAFAA provides immigration legal services, representation, assistance and legal consultation.</p></div><div class="immigration-cards"><article class="immigration-card immigration-reveal zoom" style="--d:.05s"><i class="fa-solid fa-passport" aria-hidden="true"></i><h3>Applying for citizenship</h3><p>Assistance for people working through the citizenship application process.</p></article><article class="immigration-card immigration-reveal zoom" style="--d:.15s"><i class="fa-solid fa-id-card" aria-hidden="true"></i><h3>DACA eligibility</h3><p>Support to understand DACA, or Deferred Action for Childhood Arrivals, eligibility.</p></article><article class="immigration-card immigration-reveal zoom" style="--d:.25s"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i><h3>Due-process rights</h3><p>Help understanding your right to due process as an immigrant.</p></article></div><div class="immigration-note immigration-reveal" style="--d:.3s"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i><span>All cases brought to WAFAA receive the utmost confidentiality, whether the client has legal immigration status or is undocumented. WAFAA also offers immigration services and screens 250 clients a year for well-being.</span></div></div>
+  </section>
+
+  <section class="immigration-cta" id="contact" aria-labelledby="immigration-cta-title"><div class="wrap"><div class="immigration-cta-card immigration-reveal zoom"><div class="immigration-cta-content"><div class="section-label" style="justify-content:center;color:#fff4ed">You do not have to navigate this alone</div><h2 id="immigration-cta-title">Talk with WAFAA.</h2><p>Contact WAFAA to discuss immigration representation, assistance and legal consultation.</p><div class="immigration-actions" style="justify-content:center"><a class="btn btn-light" href="/components/contact/Client_intake.html">Client Intake Application &nbsp; →</a><a class="btn btn-ghost" href="/components/contact/Contact_us.html">Contact WAFAA</a></div></div></div></div></section>
+
+  <section class="immigration-related" aria-labelledby="related-title"><div class="wrap"><div class="immigration-related-head"><span class="tag">Explore more</span><h2 id="related-title">Other WAFAA services</h2></div><div class="immigration-related-grid"><a class="immigration-related-link immigration-reveal" href="/components/our_services/Counseling_sessions.html">Counseling Sessions <span>→</span></a><a class="immigration-related-link immigration-reveal" href="/components/our_services/Crisis_intervention_therapy.html">Crisis Intervention Therapy <span>→</span></a><a class="immigration-related-link immigration-reveal" href="/components/our_services/Emergency_housing.html">Emergency Housing <span>→</span></a><a class="immigration-related-link immigration-reveal" href="/components/our_services/Food_pantry_shelter.html">Food Pantry &amp; Shelter <span>→</span></a><a class="immigration-related-link immigration-reveal" href="/components/our_services/Parenting_classes.html">Parenting Classes <span>→</span></a><a class="immigration-related-link immigration-reveal" href="/components/our_services/more_services/More_services.html">More Services &amp; Workshops <span>→</span></a></div></div></section>
 </main>
 <footer class="site-footer">
   <div class="site-container site-footer__top">
@@ -1805,13 +1902,18 @@
     });
 
 
-    // -------- Hero Animation --------
-    const revealObserver = new IntersectionObserver(entries => entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('is-visible'); revealObserver.unobserve(entry.target);
-      }
-    }), { threshold: .12, rootMargin: '0px 0px -48px 0px' });
-    document.querySelectorAll('[data-reveal]').forEach(element => revealObserver.observe(element));
+    // -------- Immigration page reveal animation --------
+    const revealItems = document.querySelectorAll('.immigration-reveal');
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
+      revealItems.forEach(function (element) { element.classList.add('in'); });
+    } else {
+      const revealObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) { entry.target.classList.add('in'); revealObserver.unobserve(entry.target); }
+        });
+      }, { threshold: .12, rootMargin: '0px 0px -48px 0px' });
+      revealItems.forEach(function (element) { revealObserver.observe(element); });
+    }
 
   </script>
 </body>
