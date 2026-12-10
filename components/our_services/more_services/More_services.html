@@ -4,15 +4,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title> More Services | WAFAA – Women and Family Ascending Association</title>
+  <title>More Services & Workshops | WAFAA – Women and Family Ascending Association</title>
   <meta name="description"
-    content="WAFAA parenting classes: guidance for new and current parents on discipline, hygiene, work–childcare balance and the stress of parenting.">
+    content="WAFAA notary services use certified notaries to verify signers’ identities, willingness and awareness when signing important documents.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
     href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <style>
   /* =========================== VARIABLES ============================== */
@@ -981,90 +982,6 @@
 
 
   /* =========================== END HERO SECTION ============================== */
-  /* =========================== GALLERY SECTION ============================== */
-  .filter {
-	text-align: center;
-	width: 100%;
-}
-.switcher {
-  display: flex;
-  justify-content: center;
-	flex-wrap: wrap;
-  list-style: none;
-  gap: 5px;
-	margin-bottom: 20px;
-}
-@media (max-width: 576px) {
-    .switcher {
-        gap: 8px;
-    }
-}
-.switcher li {
-  padding: 10px 15px;
-  cursor: pointer;
-  background-color: #eee;
-  min-width: 105px;
-  text-align: center;
-	border-radius: 5px;
-	transition: .3s;
-}
-.switcher li.active,
-.switcher li:hover {
-  background: #2196f3;
-	color: #fff;
-}
-@media (max-width: 576px) {
-    .switcher li {
-        min-width: calc(50% - 4px);
-    }
-}
-.gallery {
-  display: grid;
-	grid-template-columns: repeat(auto-fit,minmax(350px, 1fr));
-	gap: 15px;
-	padding: 20px;
-	margin-top:20px;
-}
-@media (max-width: 480px) {
-    .gallery {
-        grid-template-columns: 1fr;
-        padding: 10px;
-    }
-}
-.item {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 180px;
-    border-radius: 10px;
-    color: #fff;
-    font-size: 20px;
-    font-weight: bold;
-    transition: 0.3s;
-}
-@media (max-width: 480px) {
-    .item {
-        min-height: 150px;
-        font-size: 18px;
-    }
-}
-.item:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 10px 20px rgb(0 0 0 / 15%);
-}
-.web {
-    background: #60a5fa;
-    background: linear-gradient(135deg, #60a5fa, #3b82f6);
-}
-.gfx {
-    background: #c084fc;
-    background: linear-gradient(135deg, #c084fc, #a855f7);
-}
-.marketing {
-    background: #34d399;
-    background: linear-gradient(135deg, #34d399, #10b981);
-}
-  /* =========================== END GALLERY SECTION ============================== */
 
 
 
@@ -1449,6 +1366,201 @@
   }
 
   /* =========================== END HERO SECTION ============================== */
+
+  /* =========================== NOTARY PUBLIC PAGE ============================== */
+
+  .notary-gif-slot { position: relative; z-index: 1; width: min(100%, 380px); min-height: 300px; display: grid; place-items: center; padding: 24px; overflow: hidden; border: 1px dashed rgba(26,35,92,.3); border-radius: 22px; background: linear-gradient(135deg, var(--lavender), var(--lavender-soft)); text-align: center; }
+  .notary-gif-slot i { display: grid; place-items: center; width: 68px; height: 68px; margin: 0 auto 16px; border-radius: 20px; background: var(--coral); color: #fff; font-size: 28px; }
+  .notary-gif-slot strong { display: block; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: 1.35rem; font-weight: 500; }
+  .notary-gif-slot code { display: block; margin-top: 9px; color: var(--muted); font-family: var(--sans); font-size: .7rem; line-height: 1.5; }
+  .notary-gif-slot img { width: 100%; height: 300px; object-fit: cover; border-radius: 16px; }
+  @media (max-width: 760px) { .notary-gif-slot { min-height: 250px; } .notary-gif-slot img { height: 250px; } }
+
+  .notary-page { background: var(--cream); }
+  .notary-page section { position: relative; }
+  .notary-page .section-padding { padding: 96px 0; }
+  .notary-hero { position: relative; overflow: hidden; color: #fff; background: linear-gradient(135deg, #171b35, #1a235c 55%, #293052); }
+  .notary-hero::before, .notary-hero::after { content: ""; position: absolute; border-radius: 50%; pointer-events: none; }
+  .notary-hero::before { width: 430px; height: 430px; top: -160px; right: -100px; background: rgba(242,93,77,.18); animation: notary-float-a 14s ease-in-out infinite; }
+  .notary-hero::after { width: 340px; height: 340px; bottom: -180px; left: -90px; background: rgba(222,217,245,.12); animation: notary-float-b 17s ease-in-out infinite; }
+  .notary-hero .wrap { position: relative; z-index: 1; display: grid; grid-template-columns: 1.1fr .9fr; gap: 56px; align-items: center; padding: 84px 0 92px; }
+  .notary-crumbs { margin-bottom: 18px; color: rgba(255,255,255,.82); font-size: .88rem; }
+  .notary-crumbs a:hover { text-decoration: underline; }
+  .notary-eyebrow { display: inline-flex; align-items: center; gap: 8px; padding: 7px 15px; margin-bottom: 22px; border: 1px solid rgba(255,255,255,.2); border-radius: 999px; background: rgba(255,255,255,.14); font-size: .77rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
+  .notary-eyebrow::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--coral); }
+  .notary-hero h1 { max-width: 700px; margin-bottom: 20px; color: #fff; font-family: Fraunces, Georgia, serif; font-size: clamp(2.5rem, 5vw, 4.2rem); line-height: 1.08; }
+  .notary-hero h1 span { color: var(--peach); }
+  .notary-hero .lead { max-width: 58ch; margin-bottom: 30px; color: rgba(255,255,255,.74); font-size: 1.1rem; line-height: 1.7; }
+  .notary-actions { display: flex; flex-wrap: wrap; gap: 14px; }
+  .notary-hero .btn-ghost { border: 2px solid rgba(255,255,255,.7); color: #fff; background: transparent; }
+  .notary-hero .btn-ghost:hover { background: #fff; color: var(--ink); }
+  .notary-hero-card { padding: 32px; border: 1px solid rgba(222,217,245,.18); border-radius: 18px; background: rgba(255,255,255,.07); backdrop-filter: blur(6px); }
+  .notary-hero-card h2 { margin-bottom: 18px; color: #fff; font-family: Inter, sans-serif; font-size: 1.3rem; }
+  .notary-hero-card ul { display: grid; gap: 14px; list-style: none; }
+  .notary-hero-card li { display: flex; align-items: flex-start; gap: 12px; color: rgba(255,255,255,.82); font-size: .95rem; line-height: 1.55; }
+  .notary-hero-card li i { flex: none; margin-top: 3px; color: var(--peach); }
+  .notary-intro { background: var(--paper); }
+  .notary-intro-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 78px; align-items: center; }
+  .notary-visual { position: relative; min-height: 350px; display: grid; place-items: center; }
+  .notary-visual::before { content: ""; position: absolute; inset: 24px 18px 0 0; border-radius: 24px; background: var(--lavender); transform: rotate(-4deg); }
+  .notary-visual-card { position: relative; z-index: 1; width: min(100%, 350px); padding: 42px 30px; border-radius: 22px; background: var(--paper); box-shadow: var(--shadow); text-align: center; }
+  .notary-visual-icon { display: grid; place-items: center; width: 84px; height: 84px; margin: 0 auto 22px; border-radius: 24px; background: var(--coral); color: #fff; font-size: 34px; }
+  .notary-visual-card strong { display: block; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: 1.7rem; font-weight: 500; }
+  .notary-visual-card span { display: block; margin-top: 8px; color: var(--muted); font-size: .86rem; line-height: 1.6; }
+  .notary-copy .section-label, .notary-page .section-label { display: inline-flex; align-items: center; gap: 9px; margin-bottom: 16px; color: var(--coral-dark); font-size: .72rem; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
+  .notary-copy .section-label::before, .notary-page .section-label::before { content: ""; width: 26px; height: 2px; background: var(--coral); }
+  .notary-copy h2, .notary-heading h2 { margin-bottom: 18px; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 500; line-height: 1.1; }
+  .notary-copy h2 span, .notary-heading h2 span { color: var(--coral); }
+  .notary-copy p, .notary-heading p { margin-bottom: 18px; color: var(--muted); font-size: .95rem; line-height: 1.9; }
+  .notary-documents { background: var(--cream); }
+  .notary-heading { max-width: 720px; margin-bottom: 38px; }
+  .notary-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .notary-card { padding: 29px 25px; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); box-shadow: 0 8px 22px rgba(23,27,53,.05); transition: transform .3s ease, box-shadow .3s ease; }
+  .notary-card:hover { transform: translateY(-7px); box-shadow: var(--shadow); }
+  .notary-card i { display: grid; place-items: center; width: 54px; height: 54px; margin-bottom: 20px; border-radius: 15px; background: var(--lavender-soft); color: var(--coral); font-size: 22px; }
+  .notary-card h3 { margin-bottom: 10px; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: 1.3rem; font-weight: 500; }
+  .notary-card p { color: var(--muted); font-size: .87rem; line-height: 1.75; }
+  .notary-cta { padding: 84px 0; background: var(--lavender-soft); }
+  .notary-cta-card { position: relative; overflow: hidden; padding: 64px 38px; border-radius: 27px; background: linear-gradient(135deg, var(--coral), var(--coral-dark)); color: #fff; text-align: center; box-shadow: var(--shadow); }
+  .notary-cta-card::before, .notary-cta-card::after { content: ""; position: absolute; border-radius: 50%; background: rgba(255,255,255,.1); pointer-events: none; }
+  .notary-cta-card::before { width: 290px; height: 290px; top: -190px; left: -70px; } .notary-cta-card::after { width: 230px; height: 230px; right: -60px; bottom: -160px; }
+  .notary-cta-content { position: relative; z-index: 1; }
+  .notary-cta-card h2 { margin-bottom: 14px; color: #fff; font-family: Fraunces, Georgia, serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 500; }
+  .notary-cta-card p { max-width: 650px; margin: 0 auto 28px; color: #fff4ed; line-height: 1.75; }
+  .notary-cta-card .btn-light { background: #fff; color: var(--coral-dark); } .notary-cta-card .btn-light:hover { background: #fff4ed; }
+  .notary-related { padding: 0 0 88px; background: var(--lavender-soft); }
+  .notary-related-head { margin-bottom: 28px; } .notary-related-head .tag { display: block; margin-bottom: 10px; color: #e0824f; font-size: .78rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+  .notary-related-head h2 { color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: clamp(1.9rem, 3.4vw, 2.6rem); font-weight: 500; }
+  .notary-related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .notary-related-link { display: flex; align-items: center; justify-content: space-between; padding: 20px 24px; border: 1px solid #e8e3db; border-radius: 14px; background: #fff; color: var(--ink); font-weight: 600; transition: .2s ease; }
+  .notary-related-link:hover { border-color: #e0824f; color: #154f4c; transform: translateX(3px); } .notary-related-link span { color: #e0824f; }
+  html.js .notary-reveal { opacity: 0; transform: translateY(32px); transition: opacity .78s cubic-bezier(.2,.7,.2,1), transform .78s cubic-bezier(.2,.7,.2,1); transition-delay: var(--d,0s); }
+  html.js .notary-reveal.left { transform: translateX(-38px); } html.js .notary-reveal.right { transform: translateX(38px); } html.js .notary-reveal.zoom { transform: scale(.95); } html.js .notary-reveal.in { opacity: 1; transform: none; }
+  @keyframes notary-float-a { 0%,100% { transform: translate(0,0); } 50% { transform: translate(-26px,30px); } } @keyframes notary-float-b { 0%,100% { transform: translate(0,0); } 50% { transform: translate(30px,-24px); } }
+  @media (max-width: 960px) { .notary-hero .wrap, .notary-intro-grid { grid-template-columns: 1fr; gap: 45px; } .notary-hero .wrap { padding: 60px 0 68px; } .notary-cards, .notary-related-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 760px) { .notary-page .section-padding { padding: 72px 0; } .notary-hero h1 { font-size: clamp(2.25rem,12vw,3.2rem); } .notary-cards, .notary-related-grid { grid-template-columns: 1fr; } .notary-cta-card { padding: 44px 24px; } .notary-related { padding-bottom: 64px; } }
+  @media (prefers-reduced-motion: reduce) { .notary-hero::before, .notary-hero::after { animation: none; } html.js .notary-reveal { opacity: 1; transform: none; transition: none; } }
+
+
+  /* =========================== SENIOR CARE PAGE ============================== */
+  .senior-photo-section { background: var(--paper); overflow: hidden; }
+  .senior-photo-section:nth-of-type(odd) { background: var(--cream); }
+  .senior-photo-section .wrap { display: grid; grid-template-columns: .85fr 1.15fr; gap: 64px; align-items: center; }
+  .senior-photo-section.reverse .wrap { grid-template-columns: 1.15fr .85fr; }
+  .senior-photo-section.reverse .senior-photo-frame { order: 2; }
+  .senior-photo-frame { overflow: hidden; border-radius: 24px; background: var(--lavender); box-shadow: var(--shadow); }
+  .senior-photo-frame img { width: 100%; height: 330px; object-fit: cover; transition: transform .6s ease; }
+  .senior-photo-frame:hover img { transform: scale(1.035); }
+  .senior-photo-copy .section-label { display: inline-flex; align-items: center; gap: 9px; margin-bottom: 16px; color: var(--coral-dark); font-size: .72rem; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
+  .senior-photo-copy .section-label::before { content: ""; width: 26px; height: 2px; background: var(--coral); }
+  .senior-photo-copy h2 { margin-bottom: 16px; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 500; line-height: 1.1; }
+  .senior-photo-copy h2 span { color: var(--coral); }
+  .senior-photo-copy p { color: var(--muted); font-size: .95rem; line-height: 1.9; }
+  @media (max-width: 960px) { .senior-photo-section .wrap, .senior-photo-section.reverse .wrap { grid-template-columns: 1fr; gap: 32px; } .senior-photo-section.reverse .senior-photo-frame { order: 0; } }
+  @media (max-width: 760px) { .senior-photo-frame img { height: 250px; } }
+  .senior-photo-stack { position: relative; z-index: 1; width: min(100%, 470px); min-height: 360px; }
+  .senior-photo-stack::before { content: ""; position: absolute; inset: 26px 0 0 24px; border-radius: 24px; background: var(--lavender); transform: rotate(4deg); }
+  .senior-photo-stack img { position: absolute; object-fit: cover; border-radius: 18px; box-shadow: var(--shadow); }
+  .senior-photo-stack img:first-child { top: 0; left: 0; width: 72%; height: 300px; z-index: 2; }
+  .senior-photo-stack img:last-child { right: 0; bottom: 0; width: 57%; height: 174px; z-index: 3; border: 8px solid var(--paper); }
+  .senior-photo-credit { position: absolute; left: 16px; bottom: 18px; z-index: 4; padding: 7px 11px; border-radius: 999px; background: rgba(255,253,249,.9); color: var(--muted); font-size: .68rem; }
+  .senior-programs { background: var(--lavender-soft); }
+  .senior-programs .notary-heading { max-width: 850px; }
+  .senior-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .senior-card { padding: 25px 22px; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); box-shadow: 0 8px 22px rgba(23,27,53,.05); transition: transform .3s ease, box-shadow .3s ease; }
+  .senior-card:hover { transform: translateY(-7px); box-shadow: var(--shadow); }
+  .senior-card i { display: grid; place-items: center; width: 52px; height: 52px; margin-bottom: 17px; border-radius: 15px; background: var(--lavender-soft); color: var(--coral); font-size: 21px; }
+  .senior-card p { color: var(--ink-soft); font-size: .9rem; line-height: 1.65; }
+  .senior-note { margin-top: 34px; padding: 22px 24px; border-left: 4px solid var(--coral); border-radius: 0 14px 14px 0; background: var(--lavender-soft); color: var(--ink); font-size: .94rem; line-height: 1.7; }
+  @media (max-width: 960px) { .senior-cards { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 760px) { .senior-photo-stack { min-height: 310px; } .senior-photo-stack img:first-child { height: 250px; } .senior-photo-stack img:last-child { height: 140px; } .senior-cards { grid-template-columns: 1fr; } }
+
+
+  /* =========================== COMMUNITY SERVICE PAGE ============================== */
+  .community-page { background: var(--cream); }
+  .community-page .section-padding { padding: 96px 0; }
+  .community-hero-card { padding: 32px; border: 1px solid rgba(222,217,245,.18); border-radius: 18px; background: rgba(255,255,255,.07); backdrop-filter: blur(6px); }
+  .community-hero-card .card-icon { display: grid; place-items: center; width: 62px; height: 62px; margin-bottom: 22px; border-radius: 18px; background: var(--coral); color: #fff; font-size: 25px; }
+  .community-hero-card h2 { margin-bottom: 18px; color: #fff; font-family: Inter, sans-serif; font-size: 1.3rem; }
+  .community-hero-card p { color: rgba(255,255,255,.82); font-size: .95rem; line-height: 1.65; }
+  .community-intro { background: var(--paper); }
+  .community-intro-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 72px; align-items: center; }
+  .community-photo { overflow: hidden; border-radius: 24px; background: var(--lavender); box-shadow: var(--shadow); transform: rotate(-1.5deg); }
+  .community-photo img { width: 100%; height: 410px; object-fit: cover; transition: transform .6s ease; }
+  .community-photo:hover img { transform: scale(1.035); }
+  .community-copy .section-label, .community-page .section-label { display: inline-flex; align-items: center; gap: 9px; margin-bottom: 16px; color: var(--coral-dark); font-size: .72rem; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
+  .community-copy .section-label::before, .community-page .section-label::before { content: ""; width: 26px; height: 2px; background: var(--coral); }
+  .community-copy h2, .community-heading h2 { margin-bottom: 18px; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 500; line-height: 1.1; }
+  .community-copy h2 span, .community-heading h2 span { color: var(--coral); }
+  .community-copy p, .community-heading p { color: var(--muted); font-size: .95rem; line-height: 1.9; }
+  .community-services { background: var(--cream); }
+  .community-heading { max-width: 760px; margin-bottom: 38px; }
+  .community-services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .community-service-card { min-height: 220px; display: flex; flex-direction: column; padding: 28px 24px; border: 1px solid var(--line); border-radius: 20px; background: var(--paper); box-shadow: 0 8px 22px rgba(23,27,53,.05); transition: transform .28s ease, box-shadow .28s ease; }
+  .community-service-card:hover { transform: translateY(-7px); box-shadow: var(--shadow); }
+  .community-service-card i { display: grid; place-items: center; width: 54px; height: 54px; margin-bottom: 22px; border-radius: 16px; background: var(--lavender-soft); color: var(--coral); font-size: 22px; }
+  .community-service-card h3 { margin-bottom: 10px; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: 1.35rem; font-weight: 500; line-height: 1.2; }
+  .community-service-card p { margin-top: auto; color: var(--muted); font-size: .86rem; line-height: 1.7; }
+  .community-service-card a { color: var(--coral-dark); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+  @media (max-width: 960px) { .community-intro-grid { grid-template-columns: 1fr; gap: 42px; } .community-services-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 650px) { .community-page .section-padding { padding: 72px 0; } .community-services-grid { grid-template-columns: 1fr; } .community-photo img { height: 280px; } }
+
+
+
+  .workshop-modal[hidden] { display: none; }
+  .workshop-modal { position: fixed; inset: 0; z-index: 2000; display: grid; place-items: center; padding: 24px; background: rgba(23,27,53,.78); opacity: 0; transition: opacity .25s ease; }
+  .workshop-modal.is-open { opacity: 1; }
+  .workshop-modal__panel { position: relative; width: min(900px, 100%); max-height: min(880px, calc(100vh - 48px)); overflow: auto; border-radius: 22px; background: var(--paper); box-shadow: 0 24px 70px rgba(0,0,0,.28); transform: translateY(14px) scale(.98); transition: transform .25s ease; }
+  .workshop-modal.is-open .workshop-modal__panel { transform: none; }
+  .workshop-modal__image { display: block; width: 100%; max-height: 66vh; object-fit: contain; background: var(--ink); }
+  .workshop-modal__content { padding: 24px 28px 28px; }
+  .workshop-modal__content h2 { margin-bottom: 8px; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: clamp(1.6rem, 3vw, 2.25rem); font-weight: 500; }
+  .workshop-modal__content p { color: var(--muted); font-size: .92rem; line-height: 1.75; }
+  .workshop-modal__close { position: absolute; top: 14px; right: 14px; z-index: 1; display: grid; place-items: center; width: 42px; height: 42px; border: 1px solid rgba(255,255,255,.5); border-radius: 50%; background: rgba(23,27,53,.72); color: #fff; font-size: 20px; cursor: pointer; transition: transform .2s ease, background .2s ease; }
+  .workshop-modal__close:hover { background: var(--coral); transform: rotate(8deg); }
+  .workshop-item { cursor: zoom-in; }
+  .workshop-item:focus-visible { outline: 3px solid var(--coral); outline-offset: 4px; }
+  body.modal-open { overflow: hidden; }
+  @media (prefers-reduced-motion: reduce) { .workshop-modal, .workshop-modal__panel { transition: none; } }
+
+  /* =========================== WORKSHOPS PAGE ============================== */
+  .workshops-page { background: var(--cream); }
+  .workshops-page .section-padding { padding: 96px 0; }
+  .workshops-hero-card { padding: 32px; border: 1px solid rgba(222,217,245,.18); border-radius: 18px; background: rgba(255,255,255,.07); backdrop-filter: blur(6px); }
+  .workshops-hero-card .card-icon { display: grid; place-items: center; width: 62px; height: 62px; margin-bottom: 22px; border-radius: 18px; background: var(--coral); color: #fff; font-size: 25px; }
+  .workshops-hero-card h2 { margin-bottom: 18px; color: #fff; font-family: Inter, sans-serif; font-size: 1.3rem; }
+  .workshops-hero-card p { color: rgba(255,255,255,.82); font-size: .95rem; line-height: 1.7; }
+  .workshops-gallery-section { background: var(--paper); }
+  .workshops-gallery-head { max-width: 760px; margin-bottom: 32px; }
+  .workshops-gallery-head h2 { margin-bottom: 16px; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 500; line-height: 1.1; }
+  .workshops-gallery-head h2 span { color: var(--coral); }
+  .workshops-gallery-head p { color: var(--muted); font-size: .95rem; line-height: 1.9; }
+  .workshops-filter { display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 28px; padding: 0; list-style: none; }
+  .workshops-filter button { padding: 10px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--cream); color: var(--ink); font: inherit; font-size: .78rem; font-weight: 700; cursor: pointer; transition: .22s ease; }
+  .workshops-filter button:hover, .workshops-filter button.active { border-color: var(--coral); background: var(--coral); color: #fff; transform: translateY(-2px); }
+  .workshops-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+  .workshop-item { overflow: hidden; border: 1px solid var(--line); border-radius: 18px; background: var(--cream); box-shadow: 0 8px 22px rgba(23,27,53,.05); transition: transform .28s ease, box-shadow .28s ease, opacity .28s ease; }
+  .workshop-item:hover { transform: translateY(-6px); box-shadow: var(--shadow); }
+  .workshop-item[hidden] { display: none; }
+  .workshop-item img { width: 100%; height: 250px; object-fit: cover; }
+  .workshop-caption { padding: 18px 20px 20px; }
+  .workshop-caption strong { display: block; margin-bottom: 6px; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: 1.18rem; font-weight: 500; line-height: 1.2; }
+  .workshop-caption span { color: var(--muted); font-size: .78rem; line-height: 1.55; }
+  html.js .workshop-item { opacity: 0; transform: translateY(28px); }
+  html.js .workshop-item.in { opacity: 1; transform: none; }
+  .workshops-details { background: var(--cream); }
+  .workshops-details-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 60px; align-items: start; }
+  .workshops-details-copy h2 { margin-bottom: 17px; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 500; line-height: 1.1; }
+  .workshops-details-copy h2 span { color: var(--coral); }
+  .workshops-details-copy p { margin-bottom: 14px; color: var(--muted); font-size: .95rem; line-height: 1.85; }
+  .workshops-hours { padding: 29px 26px; border-radius: 20px; background: var(--lavender); }
+  .workshops-hours h3 { margin-bottom: 18px; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: 1.5rem; font-weight: 500; }
+  .workshops-hours p { margin-bottom: 13px; color: var(--ink-soft); font-size: .9rem; line-height: 1.7; }
+  .workshops-hours strong { color: var(--ink); }
+  @media (max-width: 960px) { .workshops-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); } .workshops-details-grid { grid-template-columns: 1fr; gap: 35px; } }
+  @media (max-width: 650px) { .workshops-page .section-padding { padding: 72px 0; } .workshops-gallery { grid-template-columns: 1fr; } .workshop-item img { height: 230px; } }
+  @media (prefers-reduced-motion: reduce) { html.js .workshop-item { opacity: 1; transform: none; transition: none; } }
+
 </style>
 <body>
 <div class="topline">
@@ -1465,7 +1577,7 @@
 
     <!-- WAFAA Logo -->
     <a class="brand" href="https://www.wafaaorganization.org/" aria-label="WAFAA home">
-      <img src="../../../logo.png" alt="WAFAA logo">
+      <img src="/logo.png" alt="WAFAA logo">
     </a>
 
     <!-- Mobile Menu Button -->
@@ -1497,7 +1609,7 @@
               Parenting Classes
             </a>
             <a href="/components/our_services/Bill_insurance_assistance.html">
-              Insurance Assistance
+              Bill &amp; Insurance Assistance
             </a>
             <a href="/components/our_services/Counseling_sessions.html">
               Counseling Sessions
@@ -1648,34 +1760,72 @@
 
   </div>
 </header>
-<main>
-  <div class="filter">
-	<ul class="switcher">
-		<li class="active" data-cat="all">All Work</li>
-		<li data-cat="web">Law Day Workshop</li>
-		<li data-cat="gfx">Anti-Discrimination Housing Workshop</li>
-		<li data-cat="marketing">Health Fair</li>
-	</ul>
-	<div class="gallery">
-		<div class="item all web">Law Day Workshop</div>
-		<div class="item all web">Law Day Workshop</div>
-		<div class="item all gfx">Anti-Discrimination Housing Workshop</div>
-		<div class="item all gfx">Anti-Discrimination Housing Workshop</div>
-		<div class="item all marketing">Health Fair</div>
-		<div class="item all web">Law Day Workshop</div>
-		<div class="item all marketing">Health Fair</div>
-		<div class="item all gfx">Anti-Discrimination Housing Workshop</div>
-		<div class="item all gfx">Anti-Discrimination Housing Workshop</div>
-		<div class="item all web">Law Day Workshop</div>
-		<div class="item all web">Law Day Workshop</div>
-		<div class="item all marketing">Health Fair</div>
-	</div>
-</div>
+<main class="workshops-page">
+  <section class="notary-hero" aria-labelledby="workshops-title">
+    <div class="wrap">
+      <div class="notary-reveal left">
+        <div class="notary-crumbs"><a href="/">Home</a> &nbsp;/&nbsp; More Services &amp; Workshops</div>
+        <span class="notary-eyebrow">More Services &amp; Workshops</span>
+        <h1 id="workshops-title">Learning, connection and <span>community.</span></h1>
+        <p class="lead">Explore WAFAA workshops, community activities and practical programs.</p>
+        <div class="notary-actions"><a class="btn btn-accent" href="/components/contact/Contact_us.html">Contact WAFAA</a><a class="btn btn-ghost" href="#workshops-gallery">Explore the gallery</a></div>
+      </div>
+      <aside class="workshops-hero-card notary-reveal right" aria-label="More Services and Workshops">
+        <div class="card-icon" aria-hidden="true"><i class="fa-solid fa-people-group"></i></div>
+        <h2>More Services &amp; Workshops</h2>
+        <p>Law Day Workshop, Anti-Discrimination Housing Workshop, Health Fair and Yoga Class.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="workshops-gallery-section section-padding" id="workshops-gallery" aria-labelledby="workshops-gallery-title">
+    <div class="wrap">
+      <div class="workshops-gallery-head notary-reveal"><div class="section-label">Official gallery</div><h2 id="workshops-gallery-title">WAFAA in the <span>community.</span></h2><p>Browse the photos published on the official More Services &amp; Workshops page. Use the filters to explore each activity.</p></div>
+      <div class="workshops-filter notary-reveal" role="tablist" aria-label="Workshop gallery filters">
+        <button class="active" type="button" data-workshop-filter="all" role="tab" aria-selected="true">All Work</button>
+        <button type="button" data-workshop-filter="community" role="tab" aria-selected="false">Community Programs</button>
+        <button type="button" data-workshop-filter="law" role="tab" aria-selected="false">Law Day Workshop</button>
+        <button type="button" data-workshop-filter="housing" role="tab" aria-selected="false">Anti-Discrimination Housing Workshop</button>
+        <button type="button" data-workshop-filter="health" role="tab" aria-selected="false">Health Fair</button>
+        <button type="button" data-workshop-filter="yoga" role="tab" aria-selected="false">Yoga Class</button>
+      </div>
+      <div class="workshops-gallery">
+        <figure class="workshop-item notary-reveal zoom" data-workshop-type="community" style="--d:.02s"><img src="https://www.wafaaorganization.org/wp-content/uploads/2020/07/image14.png" alt="WAFAA community program" loading="lazy"><figcaption class="workshop-caption"><strong>Community Programs</strong><span>Official image from WAFAA’s workshops page.</span></figcaption></figure>
+        <figure class="workshop-item notary-reveal zoom" data-workshop-type="community" style="--d:.04s"><img src="https://www.wafaaorganization.org/wp-content/uploads/2020/07/image16.png" alt="WAFAA community program" loading="lazy"><figcaption class="workshop-caption"><strong>Community Programs</strong><span>Official image from WAFAA’s workshops page.</span></figcaption></figure>
+        <figure class="workshop-item notary-reveal zoom" data-workshop-type="community" style="--d:.06s"><img src="https://www.wafaaorganization.org/wp-content/uploads/2020/07/image15.png" alt="WAFAA community program" loading="lazy"><figcaption class="workshop-caption"><strong>Community Programs</strong><span>Official image from WAFAA’s workshops page.</span></figcaption></figure>
+        <figure class="workshop-item notary-reveal zoom" data-workshop-type="law" style="--d:.08s"><img src="https://www.wafaaorganization.org/wp-content/uploads/2020/07/image23-1.png" alt="Law Day Workshop" loading="lazy"><figcaption class="workshop-caption"><strong>Law Day Workshop</strong><span>Law Day Workshop with group of lawyers including Attorney Ronda Casson Cotroneo.</span></figcaption></figure>
+        <figure class="workshop-item notary-reveal zoom" data-workshop-type="law" style="--d:.1s"><img src="https://www.wafaaorganization.org/wp-content/uploads/2020/07/pastedImage0-2.png" alt="Law Day Workshop" loading="lazy"><figcaption class="workshop-caption"><strong>Law Day Workshop</strong><span>Law Day Workshop with group of lawyers including Attorney Ronda Casson Cotroneo.</span></figcaption></figure>
+        <figure class="workshop-item notary-reveal zoom" data-workshop-type="housing" style="--d:.12s"><img src="https://www.wafaaorganization.org/wp-content/uploads/2020/07/Screenshot-338.png" alt="Anti-Discrimination Housing Workshop" loading="lazy"><figcaption class="workshop-caption"><strong>Anti-Discrimination Housing Workshop</strong><span>Official image from WAFAA’s workshops page.</span></figcaption></figure>
+        <figure class="workshop-item notary-reveal zoom" data-workshop-type="housing" style="--d:.14s"><img src="https://www.wafaaorganization.org/wp-content/uploads/2020/07/Screenshot-339.png" alt="Anti-Discrimination Housing Workshop" loading="lazy"><figcaption class="workshop-caption"><strong>Anti-Discrimination Housing Workshop</strong><span>Official image from WAFAA’s workshops page.</span></figcaption></figure>
+        <figure class="workshop-item notary-reveal zoom" data-workshop-type="health" style="--d:.16s"><img src="https://www.wafaaorganization.org/wp-content/uploads/2020/07/Screenshot-340.png" alt="Health Fair" loading="lazy"><figcaption class="workshop-caption"><strong>Health Fair</strong><span>Thank you to Congress Bill Pascrell Jr and Bob Menendez for sending certificates and a letter to appreciate our work.</span></figcaption></figure>
+        <figure class="workshop-item notary-reveal zoom" data-workshop-type="health" style="--d:.18s"><img src="https://www.wafaaorganization.org/wp-content/uploads/2020/07/Screenshot-341.png" alt="Health Fair" loading="lazy"><figcaption class="workshop-caption"><strong>Health Fair</strong><span>Thank you to Congress Bill Pascrell Jr and Bob Menendez for sending certificates and a letter to appreciate our work.</span></figcaption></figure>
+        <figure class="workshop-item notary-reveal zoom" data-workshop-type="yoga" style="--d:.2s"><img src="https://www.wafaaorganization.org/wp-content/uploads/2020/07/13-1.jpg" alt="Yoga Class" loading="lazy"><figcaption class="workshop-caption"><strong>Yoga Class</strong><span>Official image from WAFAA’s workshops page.</span></figcaption></figure>
+        <figure class="workshop-item notary-reveal zoom" data-workshop-type="yoga" style="--d:.22s"><img src="https://www.wafaaorganization.org/wp-content/uploads/2020/07/11-1.jpg" alt="Yoga Class" loading="lazy"><figcaption class="workshop-caption"><strong>Yoga Class</strong><span>Official image from WAFAA’s workshops page.</span></figcaption></figure>
+        <figure class="workshop-item notary-reveal zoom" data-workshop-type="yoga" style="--d:.24s"><img src="https://www.wafaaorganization.org/wp-content/uploads/2020/07/12.-1.jpg" alt="Yoga Class" loading="lazy"><figcaption class="workshop-caption"><strong>Yoga Class</strong><span>Official image from WAFAA’s workshops page.</span></figcaption></figure>
+        <figure class="workshop-item notary-reveal zoom" data-workshop-type="yoga" style="--d:.26s"><img src="https://www.wafaaorganization.org/wp-content/uploads/2020/07/14-1.jpg" alt="Yoga Class" loading="lazy"><figcaption class="workshop-caption"><strong>Yoga Class</strong><span>Official image from WAFAA’s workshops page.</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="workshops-details section-padding" aria-labelledby="workshops-details-title"><div class="wrap workshops-details-grid"><div class="workshops-details-copy notary-reveal left"><div class="section-label">Home Rehabilitation Program &amp; Weatherization</div><h2 id="workshops-details-title">Practical help for <span>local households.</span></h2><p>Home Rehabilitation Program &amp; Weatherization</p><p>Also visit <a href="https://passaiccountynj.org/" target="_blank" rel="noopener">passaiccountynj.org</a></p></div><aside class="workshops-hours notary-reveal right"><h3>Program information</h3><p><strong>Phone Number:</strong> 973-569-4032</p><p><strong>Walk in Hours for the Passaic &amp; Paterson Offices are:</strong><br>9 AM to 3:30 PM</p><p><strong>Walk-In Hours for the Totowa Office are:</strong><br>9 AM to 7 PM</p></aside></div></section>
+
+  <section class="notary-cta" id="contact" aria-labelledby="workshops-cta-title"><div class="wrap"><div class="notary-cta-card notary-reveal zoom"><div class="notary-cta-content"><div class="section-label" style="justify-content:center;color:#fff4ed">More Services &amp; Workshops</div><h2 id="workshops-cta-title">Stay connected with WAFAA.</h2><p>Explore workshops, community activities and practical programs.</p><div class="notary-actions" style="justify-content:center"><a class="btn btn-light" href="/components/contact/Contact_us.html">Contact WAFAA &nbsp; →</a><a class="btn btn-ghost" href="/components/contact/Client_intake.html">Client Intake Application</a></div></div></div></div></section>
+
+  <section class="notary-related" aria-labelledby="related-title"><div class="wrap"><div class="notary-related-head"><span class="tag">Explore more</span><h2 id="related-title">Other WAFAA services</h2></div><div class="notary-related-grid"><a class="notary-related-link notary-reveal" href="/components/our_services/Legal_assistance.html">Legal Assistance <span>→</span></a><a class="notary-related-link notary-reveal" href="/components/our_services/Immigration_services.html">Immigration Services <span>→</span></a><a class="notary-related-link notary-reveal" href="/components/our_services/Emergency_housing.html">Emergency Housing <span>→</span></a><a class="notary-related-link notary-reveal" href="/components/our_services/Counseling_sessions.html">Counseling Sessions <span>→</span></a><a class="notary-related-link notary-reveal" href="/components/our_services/Food_pantry_shelter.html">Food Pantry &amp; Shelter <span>→</span></a><a class="notary-related-link notary-reveal" href="/components/our_services/more_services/More_services.html">More Services &amp; Workshops <span>→</span></a></div></div></section>
+
+  <div class="workshop-modal" id="workshop-modal" hidden role="dialog" aria-modal="true" aria-labelledby="workshop-modal-title">
+    <div class="workshop-modal__panel">
+      <button class="workshop-modal__close" id="workshop-modal-close" type="button" aria-label="Close photo preview"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+      <img class="workshop-modal__image" id="workshop-modal-image" src="" alt="">
+      <div class="workshop-modal__content"><h2 id="workshop-modal-title"></h2><p id="workshop-modal-description"></p></div>
+    </div>
+  </div>
+
 </main>
 <footer class="site-footer">
   <div class="site-container site-footer__top">
     <div class="footer-brand"><a class="brand brand--footer" href="#top"><span class="brand__mark"><img
-            src="../../../logo2.png" alt="" /></span><span class="brand__text"><strong>WAFAA</strong><small>Women &amp;
+            src="/logo2.png" alt="" /></span><span class="brand__text"><strong>WAFAA</strong><small>Women &amp;
             Families<br />Ascending
             Association</small></span></a>
       <p>Strengthening families. Building connection. Making room for the next right step.</p>
@@ -1702,8 +1852,7 @@
   </div>
 </footer>
 
-
-  <script>
+<script>
     document.getElementById('current-year').textContent = new Date().getFullYear();
 
 
@@ -1911,34 +2060,94 @@
     });
 
 
-    // -------- Hero Animation --------
-    const revealObserver = new IntersectionObserver(entries => entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('is-visible'); revealObserver.unobserve(entry.target);
-      }
-    }), { threshold: .12, rootMargin: '0px 0px -48px 0px' });
-    document.querySelectorAll('[data-reveal]').forEach(element => revealObserver.observe(element));
+    // -------- Notary Public reveal animation --------
+    const revealItems = document.querySelectorAll('.notary-reveal');
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
+      revealItems.forEach(function (element) { element.classList.add('in'); });
+    } else {
+      const revealObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) { entry.target.classList.add('in'); revealObserver.unobserve(entry.target); }
+        });
+      }, { threshold: .12, rootMargin: '0px 0px -48px 0px' });
+      revealItems.forEach(function (element) { revealObserver.observe(element); });
+    }
 
 
-    // -------- Gallery --------
-    const switcherList = document.querySelectorAll(".switcher li");
-    const items = document.querySelectorAll(".gallery .item");
 
-    switcherList.forEach(li => {
-      li.addEventListener("click", () => {
-        switcherList.forEach(li => li.classList.remove("active"));
-        li.classList.add("active");
-
-        const category = li.dataset.cat;
-
-        items.forEach(item => {
-          item.style.display =
-            category === "all" || item.classList.contains(category)
-              ? "flex"
-              : "none";
+    // -------- Workshops gallery filters --------
+    document.querySelectorAll('[data-workshop-filter]').forEach(function (button) {
+      button.addEventListener('click', function () {
+        const filter = button.getAttribute('data-workshop-filter');
+        document.querySelectorAll('[data-workshop-filter]').forEach(function (item) {
+          const active = item === button;
+          item.classList.toggle('active', active);
+          item.setAttribute('aria-selected', String(active));
+        });
+        document.querySelectorAll('.workshop-item').forEach(function (item) {
+          item.hidden = filter !== 'all' && item.getAttribute('data-workshop-type') !== filter;
         });
       });
     });
+    const workshopItems = document.querySelectorAll('.workshop-item');
+    if ('IntersectionObserver' in window) {
+      const workshopObserver = new IntersectionObserver(function (entries, observer) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) { entry.target.classList.add('in'); observer.unobserve(entry.target); }
+        });
+      }, { threshold: .12 });
+      workshopItems.forEach(function (item) { workshopObserver.observe(item); });
+    } else { workshopItems.forEach(function (item) { item.classList.add('in'); }); }
+
+
+
+    // -------- Workshops gallery photo popup --------
+    const workshopModal = document.getElementById('workshop-modal');
+    const workshopModalImage = document.getElementById('workshop-modal-image');
+    const workshopModalTitle = document.getElementById('workshop-modal-title');
+    const workshopModalDescription = document.getElementById('workshop-modal-description');
+    const workshopModalClose = document.getElementById('workshop-modal-close');
+    let workshopModalReturnFocus = null;
+
+    function openWorkshopModal(item) {
+      const image = item.querySelector('img');
+      const title = item.querySelector('strong');
+      const description = item.querySelector('span');
+      if (!image || !title || !description) return;
+      workshopModalReturnFocus = document.activeElement;
+      workshopModalImage.src = image.currentSrc || image.src;
+      workshopModalImage.alt = image.alt;
+      workshopModalTitle.textContent = title.textContent;
+      workshopModalDescription.textContent = description.textContent;
+      workshopModal.hidden = false;
+      document.body.classList.add('modal-open');
+      requestAnimationFrame(function () { workshopModal.classList.add('is-open'); });
+      workshopModalClose.focus();
+    }
+
+    function closeWorkshopModal() {
+      if (workshopModal.hidden) return;
+      workshopModal.classList.remove('is-open');
+      document.body.classList.remove('modal-open');
+      setTimeout(function () { workshopModal.hidden = true; }, 250);
+      if (workshopModalReturnFocus) workshopModalReturnFocus.focus();
+    }
+
+    document.querySelectorAll('.workshop-item').forEach(function (item) {
+      item.setAttribute('tabindex', '0');
+      item.addEventListener('click', function () { openWorkshopModal(item); });
+      item.addEventListener('keydown', function (event) {
+        if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openWorkshopModal(item); }
+      });
+    });
+    workshopModalClose.addEventListener('click', closeWorkshopModal);
+    workshopModal.addEventListener('click', function (event) {
+      if (event.target === workshopModal) closeWorkshopModal();
+    });
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape') closeWorkshopModal();
+    });
+
   </script>
 </body>
 
