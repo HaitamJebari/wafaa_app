@@ -4,15 +4,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Client Testimory | WAFAA – Women and Family Ascending Association</title>
+  <title>Client Testimonies | WAFAA – Women and Family Ascending Association</title>
   <meta name="description"
-    content="WAFAA parenting classes: guidance for new and current parents on discipline, hygiene, work–childcare balance and the stress of parenting.">
+    content="WAFAA notary services use certified notaries to verify signers’ identities, willingness and awareness when signing important documents.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
     href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <style>
   /* =========================== VARIABLES ============================== */
@@ -1365,6 +1366,273 @@
   }
 
   /* =========================== END HERO SECTION ============================== */
+
+  /* =========================== NOTARY PUBLIC PAGE ============================== */
+
+  .notary-gif-slot { position: relative; z-index: 1; width: min(100%, 380px); min-height: 300px; display: grid; place-items: center; padding: 24px; overflow: hidden; border: 1px dashed rgba(26,35,92,.3); border-radius: 22px; background: linear-gradient(135deg, var(--lavender), var(--lavender-soft)); text-align: center; }
+  .notary-gif-slot i { display: grid; place-items: center; width: 68px; height: 68px; margin: 0 auto 16px; border-radius: 20px; background: var(--coral); color: #fff; font-size: 28px; }
+  .notary-gif-slot strong { display: block; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: 1.35rem; font-weight: 500; }
+  .notary-gif-slot code { display: block; margin-top: 9px; color: var(--muted); font-family: var(--sans); font-size: .7rem; line-height: 1.5; }
+  .notary-gif-slot img { width: 100%; height: 300px; object-fit: cover; border-radius: 16px; }
+  @media (max-width: 760px) { .notary-gif-slot { min-height: 250px; } .notary-gif-slot img { height: 250px; } }
+
+  .notary-page { background: var(--cream); }
+  .notary-page section { position: relative; }
+  .notary-page .section-padding { padding: 96px 0; }
+  .notary-hero { position: relative; overflow: hidden; color: #fff; background: linear-gradient(135deg, #171b35, #1a235c 55%, #293052); }
+  .notary-hero::before, .notary-hero::after { content: ""; position: absolute; border-radius: 50%; pointer-events: none; }
+  .notary-hero::before { width: 430px; height: 430px; top: -160px; right: -100px; background: rgba(242,93,77,.18); animation: notary-float-a 14s ease-in-out infinite; }
+  .notary-hero::after { width: 340px; height: 340px; bottom: -180px; left: -90px; background: rgba(222,217,245,.12); animation: notary-float-b 17s ease-in-out infinite; }
+  .notary-hero .wrap { position: relative; z-index: 1; display: grid; grid-template-columns: 1.1fr .9fr; gap: 56px; align-items: center; padding: 84px 0 92px; }
+  .notary-crumbs { margin-bottom: 18px; color: rgba(255,255,255,.82); font-size: .88rem; }
+  .notary-crumbs a:hover { text-decoration: underline; }
+  .notary-eyebrow { display: inline-flex; align-items: center; gap: 8px; padding: 7px 15px; margin-bottom: 22px; border: 1px solid rgba(255,255,255,.2); border-radius: 999px; background: rgba(255,255,255,.14); font-size: .77rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
+  .notary-eyebrow::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--coral); }
+  .notary-hero h1 { max-width: 700px; margin-bottom: 20px; color: #fff; font-family: Fraunces, Georgia, serif; font-size: clamp(2.5rem, 5vw, 4.2rem); line-height: 1.08; }
+  .notary-hero h1 span { color: var(--peach); }
+  .notary-hero .lead { max-width: 58ch; margin-bottom: 30px; color: rgba(255,255,255,.74); font-size: 1.1rem; line-height: 1.7; }
+  .notary-actions { display: flex; flex-wrap: wrap; gap: 14px; }
+  .notary-hero .btn-ghost { border: 2px solid rgba(255,255,255,.7); color: #fff; background: transparent; }
+  .notary-hero .btn-ghost:hover { background: #fff; color: var(--ink); }
+  .notary-hero-card { padding: 32px; border: 1px solid rgba(222,217,245,.18); border-radius: 18px; background: rgba(255,255,255,.07); backdrop-filter: blur(6px); }
+  .notary-hero-card h2 { margin-bottom: 18px; color: #fff; font-family: Inter, sans-serif; font-size: 1.3rem; }
+  .notary-hero-card ul { display: grid; gap: 14px; list-style: none; }
+  .notary-hero-card li { display: flex; align-items: flex-start; gap: 12px; color: rgba(255,255,255,.82); font-size: .95rem; line-height: 1.55; }
+  .notary-hero-card li i { flex: none; margin-top: 3px; color: var(--peach); }
+  .notary-intro { background: var(--paper); }
+  .notary-intro-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 78px; align-items: center; }
+  .notary-visual { position: relative; min-height: 350px; display: grid; place-items: center; }
+  .notary-visual::before { content: ""; position: absolute; inset: 24px 18px 0 0; border-radius: 24px; background: var(--lavender); transform: rotate(-4deg); }
+  .notary-visual-card { position: relative; z-index: 1; width: min(100%, 350px); padding: 42px 30px; border-radius: 22px; background: var(--paper); box-shadow: var(--shadow); text-align: center; }
+  .notary-visual-icon { display: grid; place-items: center; width: 84px; height: 84px; margin: 0 auto 22px; border-radius: 24px; background: var(--coral); color: #fff; font-size: 34px; }
+  .notary-visual-card strong { display: block; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: 1.7rem; font-weight: 500; }
+  .notary-visual-card span { display: block; margin-top: 8px; color: var(--muted); font-size: .86rem; line-height: 1.6; }
+  .notary-copy .section-label, .notary-page .section-label { display: inline-flex; align-items: center; gap: 9px; margin-bottom: 16px; color: var(--coral-dark); font-size: .72rem; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
+  .notary-copy .section-label::before, .notary-page .section-label::before { content: ""; width: 26px; height: 2px; background: var(--coral); }
+  .notary-copy h2, .notary-heading h2 { margin-bottom: 18px; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 500; line-height: 1.1; }
+  .notary-copy h2 span, .notary-heading h2 span { color: var(--coral); }
+  .notary-copy p, .notary-heading p { margin-bottom: 18px; color: var(--muted); font-size: .95rem; line-height: 1.9; }
+  .notary-documents { background: var(--cream); }
+  .notary-heading { max-width: 720px; margin-bottom: 38px; }
+  .notary-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .notary-card { padding: 29px 25px; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); box-shadow: 0 8px 22px rgba(23,27,53,.05); transition: transform .3s ease, box-shadow .3s ease; }
+  .notary-card:hover { transform: translateY(-7px); box-shadow: var(--shadow); }
+  .notary-card i { display: grid; place-items: center; width: 54px; height: 54px; margin-bottom: 20px; border-radius: 15px; background: var(--lavender-soft); color: var(--coral); font-size: 22px; }
+  .notary-card h3 { margin-bottom: 10px; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: 1.3rem; font-weight: 500; }
+  .notary-card p { color: var(--muted); font-size: .87rem; line-height: 1.75; }
+  .notary-cta { padding: 84px 0; background: var(--lavender-soft); }
+  .notary-cta-card { position: relative; overflow: hidden; padding: 64px 38px; border-radius: 27px; background: linear-gradient(135deg, var(--coral), var(--coral-dark)); color: #fff; text-align: center; box-shadow: var(--shadow); }
+  .notary-cta-card::before, .notary-cta-card::after { content: ""; position: absolute; border-radius: 50%; background: rgba(255,255,255,.1); pointer-events: none; }
+  .notary-cta-card::before { width: 290px; height: 290px; top: -190px; left: -70px; } .notary-cta-card::after { width: 230px; height: 230px; right: -60px; bottom: -160px; }
+  .notary-cta-content { position: relative; z-index: 1; }
+  .notary-cta-card h2 { margin-bottom: 14px; color: #fff; font-family: Fraunces, Georgia, serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 500; }
+  .notary-cta-card p { max-width: 650px; margin: 0 auto 28px; color: #fff4ed; line-height: 1.75; }
+  .notary-cta-card .btn-light { background: #fff; color: var(--coral-dark); } .notary-cta-card .btn-light:hover { background: #fff4ed; }
+  .notary-related { padding: 0 0 88px; background: var(--lavender-soft); }
+  .notary-related-head { margin-bottom: 28px; } .notary-related-head .tag { display: block; margin-bottom: 10px; color: #e0824f; font-size: .78rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+  .notary-related-head h2 { color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: clamp(1.9rem, 3.4vw, 2.6rem); font-weight: 500; }
+  .notary-related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .notary-related-link { display: flex; align-items: center; justify-content: space-between; padding: 20px 24px; border: 1px solid #e8e3db; border-radius: 14px; background: #fff; color: var(--ink); font-weight: 600; transition: .2s ease; }
+  .notary-related-link:hover { border-color: #e0824f; color: #154f4c; transform: translateX(3px); } .notary-related-link span { color: #e0824f; }
+  html.js .notary-reveal { opacity: 0; transform: translateY(32px); transition: opacity .78s cubic-bezier(.2,.7,.2,1), transform .78s cubic-bezier(.2,.7,.2,1); transition-delay: var(--d,0s); }
+  html.js .notary-reveal.left { transform: translateX(-38px); } html.js .notary-reveal.right { transform: translateX(38px); } html.js .notary-reveal.zoom { transform: scale(.95); } html.js .notary-reveal.in { opacity: 1; transform: none; }
+  @keyframes notary-float-a { 0%,100% { transform: translate(0,0); } 50% { transform: translate(-26px,30px); } } @keyframes notary-float-b { 0%,100% { transform: translate(0,0); } 50% { transform: translate(30px,-24px); } }
+  @media (max-width: 960px) { .notary-hero .wrap, .notary-intro-grid { grid-template-columns: 1fr; gap: 45px; } .notary-hero .wrap { padding: 60px 0 68px; } .notary-cards, .notary-related-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 760px) { .notary-page .section-padding { padding: 72px 0; } .notary-hero h1 { font-size: clamp(2.25rem,12vw,3.2rem); } .notary-cards, .notary-related-grid { grid-template-columns: 1fr; } .notary-cta-card { padding: 44px 24px; } .notary-related { padding-bottom: 64px; } }
+  @media (prefers-reduced-motion: reduce) { .notary-hero::before, .notary-hero::after { animation: none; } html.js .notary-reveal { opacity: 1; transform: none; transition: none; } }
+
+
+  /* =========================== SENIOR CARE PAGE ============================== */
+  .senior-photo-section { background: var(--paper); overflow: hidden; }
+  .senior-photo-section:nth-of-type(odd) { background: var(--cream); }
+  .senior-photo-section .wrap { display: grid; grid-template-columns: .85fr 1.15fr; gap: 64px; align-items: center; }
+  .senior-photo-section.reverse .wrap { grid-template-columns: 1.15fr .85fr; }
+  .senior-photo-section.reverse .senior-photo-frame { order: 2; }
+  .senior-photo-frame { overflow: hidden; border-radius: 24px; background: var(--lavender); box-shadow: var(--shadow); }
+  .senior-photo-frame img { width: 100%; height: 330px; object-fit: cover; transition: transform .6s ease; }
+  .senior-photo-frame:hover img { transform: scale(1.035); }
+  .senior-photo-copy .section-label { display: inline-flex; align-items: center; gap: 9px; margin-bottom: 16px; color: var(--coral-dark); font-size: .72rem; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
+  .senior-photo-copy .section-label::before { content: ""; width: 26px; height: 2px; background: var(--coral); }
+  .senior-photo-copy h2 { margin-bottom: 16px; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 500; line-height: 1.1; }
+  .senior-photo-copy h2 span { color: var(--coral); }
+  .senior-photo-copy p { color: var(--muted); font-size: .95rem; line-height: 1.9; }
+  @media (max-width: 960px) { .senior-photo-section .wrap, .senior-photo-section.reverse .wrap { grid-template-columns: 1fr; gap: 32px; } .senior-photo-section.reverse .senior-photo-frame { order: 0; } }
+  @media (max-width: 760px) { .senior-photo-frame img { height: 250px; } }
+  .senior-photo-stack { position: relative; z-index: 1; width: min(100%, 470px); min-height: 360px; }
+  .senior-photo-stack::before { content: ""; position: absolute; inset: 26px 0 0 24px; border-radius: 24px; background: var(--lavender); transform: rotate(4deg); }
+  .senior-photo-stack img { position: absolute; object-fit: cover; border-radius: 18px; box-shadow: var(--shadow); }
+  .senior-photo-stack img:first-child { top: 0; left: 0; width: 72%; height: 300px; z-index: 2; }
+  .senior-photo-stack img:last-child { right: 0; bottom: 0; width: 57%; height: 174px; z-index: 3; border: 8px solid var(--paper); }
+  .senior-photo-credit { position: absolute; left: 16px; bottom: 18px; z-index: 4; padding: 7px 11px; border-radius: 999px; background: rgba(255,253,249,.9); color: var(--muted); font-size: .68rem; }
+  .senior-programs { background: var(--lavender-soft); }
+  .senior-programs .notary-heading { max-width: 850px; }
+  .senior-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .senior-card { padding: 25px 22px; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); box-shadow: 0 8px 22px rgba(23,27,53,.05); transition: transform .3s ease, box-shadow .3s ease; }
+  .senior-card:hover { transform: translateY(-7px); box-shadow: var(--shadow); }
+  .senior-card i { display: grid; place-items: center; width: 52px; height: 52px; margin-bottom: 17px; border-radius: 15px; background: var(--lavender-soft); color: var(--coral); font-size: 21px; }
+  .senior-card p { color: var(--ink-soft); font-size: .9rem; line-height: 1.65; }
+  .senior-note { margin-top: 34px; padding: 22px 24px; border-left: 4px solid var(--coral); border-radius: 0 14px 14px 0; background: var(--lavender-soft); color: var(--ink); font-size: .94rem; line-height: 1.7; }
+  @media (max-width: 960px) { .senior-cards { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 760px) { .senior-photo-stack { min-height: 310px; } .senior-photo-stack img:first-child { height: 250px; } .senior-photo-stack img:last-child { height: 140px; } .senior-cards { grid-template-columns: 1fr; } }
+
+
+  /* =========================== COMMUNITY SERVICE PAGE ============================== */
+  .community-page { background: var(--cream); }
+  .community-page .section-padding { padding: 96px 0; }
+  .community-hero-card { padding: 32px; border: 1px solid rgba(222,217,245,.18); border-radius: 18px; background: rgba(255,255,255,.07); backdrop-filter: blur(6px); }
+  .community-hero-card .card-icon { display: grid; place-items: center; width: 62px; height: 62px; margin-bottom: 22px; border-radius: 18px; background: var(--coral); color: #fff; font-size: 25px; }
+  .community-hero-card h2 { margin-bottom: 18px; color: #fff; font-family: Inter, sans-serif; font-size: 1.3rem; }
+  .community-hero-card p { color: rgba(255,255,255,.82); font-size: .95rem; line-height: 1.65; }
+  .community-intro { background: var(--paper); }
+  .community-intro-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 72px; align-items: center; }
+  .community-photo { overflow: hidden; border-radius: 24px; background: var(--lavender); box-shadow: var(--shadow); transform: rotate(-1.5deg); }
+  .community-photo img { width: 100%; height: 410px; object-fit: cover; transition: transform .6s ease; }
+  .community-photo:hover img { transform: scale(1.035); }
+  .community-copy .section-label, .community-page .section-label { display: inline-flex; align-items: center; gap: 9px; margin-bottom: 16px; color: var(--coral-dark); font-size: .72rem; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
+  .community-copy .section-label::before, .community-page .section-label::before { content: ""; width: 26px; height: 2px; background: var(--coral); }
+  .community-copy h2, .community-heading h2 { margin-bottom: 18px; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 500; line-height: 1.1; }
+  .community-copy h2 span, .community-heading h2 span { color: var(--coral); }
+  .community-copy p, .community-heading p { color: var(--muted); font-size: .95rem; line-height: 1.9; }
+  .community-services { background: var(--cream); }
+  .community-heading { max-width: 760px; margin-bottom: 38px; }
+  .community-services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .community-service-card { min-height: 220px; display: flex; flex-direction: column; padding: 28px 24px; border: 1px solid var(--line); border-radius: 20px; background: var(--paper); box-shadow: 0 8px 22px rgba(23,27,53,.05); transition: transform .28s ease, box-shadow .28s ease; }
+  .community-service-card:hover { transform: translateY(-7px); box-shadow: var(--shadow); }
+  .community-service-card i { display: grid; place-items: center; width: 54px; height: 54px; margin-bottom: 22px; border-radius: 16px; background: var(--lavender-soft); color: var(--coral); font-size: 22px; }
+  .community-service-card h3 { margin-bottom: 10px; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: 1.35rem; font-weight: 500; line-height: 1.2; }
+  .community-service-card p { margin-top: auto; color: var(--muted); font-size: .86rem; line-height: 1.7; }
+  .community-service-card a { color: var(--coral-dark); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+  @media (max-width: 960px) { .community-intro-grid { grid-template-columns: 1fr; gap: 42px; } .community-services-grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 650px) { .community-page .section-padding { padding: 72px 0; } .community-services-grid { grid-template-columns: 1fr; } .community-photo img { height: 280px; } }
+
+
+
+  .workshop-modal[hidden] { display: none; }
+  .workshop-modal { position: fixed; inset: 0; z-index: 2000; display: grid; place-items: center; padding: 24px; background: rgba(23,27,53,.78); opacity: 0; transition: opacity .25s ease; }
+  .workshop-modal.is-open { opacity: 1; }
+  .workshop-modal__panel { position: relative; width: min(900px, 100%); max-height: min(880px, calc(100vh - 48px)); overflow: auto; border-radius: 22px; background: var(--paper); box-shadow: 0 24px 70px rgba(0,0,0,.28); transform: translateY(14px) scale(.98); transition: transform .25s ease; }
+  .workshop-modal.is-open .workshop-modal__panel { transform: none; }
+  .workshop-modal__image { display: block; width: 100%; max-height: 66vh; object-fit: contain; background: var(--ink); }
+  .workshop-modal__content { padding: 24px 28px 28px; }
+  .workshop-modal__content h2 { margin-bottom: 8px; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: clamp(1.6rem, 3vw, 2.25rem); font-weight: 500; }
+  .workshop-modal__content p { color: var(--muted); font-size: .92rem; line-height: 1.75; }
+  .workshop-modal__close { position: absolute; top: 14px; right: 14px; z-index: 1; display: grid; place-items: center; width: 42px; height: 42px; border: 1px solid rgba(255,255,255,.5); border-radius: 50%; background: rgba(23,27,53,.72); color: #fff; font-size: 20px; cursor: pointer; transition: transform .2s ease, background .2s ease; }
+  .workshop-modal__close:hover { background: var(--coral); transform: rotate(8deg); }
+  .workshop-item { cursor: zoom-in; }
+  .workshop-item:focus-visible { outline: 3px solid var(--coral); outline-offset: 4px; }
+  body.modal-open { overflow: hidden; }
+  @media (prefers-reduced-motion: reduce) { .workshop-modal, .workshop-modal__panel { transition: none; } }
+
+  /* =========================== WORKSHOPS PAGE ============================== */
+  .workshops-page { background: var(--cream); }
+  .workshops-page .section-padding { padding: 96px 0; }
+  .workshops-hero-card { padding: 32px; border: 1px solid rgba(222,217,245,.18); border-radius: 18px; background: rgba(255,255,255,.07); backdrop-filter: blur(6px); }
+  .workshops-hero-card .card-icon { display: grid; place-items: center; width: 62px; height: 62px; margin-bottom: 22px; border-radius: 18px; background: var(--coral); color: #fff; font-size: 25px; }
+  .workshops-hero-card h2 { margin-bottom: 18px; color: #fff; font-family: Inter, sans-serif; font-size: 1.3rem; }
+  .workshops-hero-card p { color: rgba(255,255,255,.82); font-size: .95rem; line-height: 1.7; }
+  .workshops-gallery-section { background: var(--paper); }
+  .workshops-gallery-head { max-width: 760px; margin-bottom: 32px; }
+  .workshops-gallery-head h2 { margin-bottom: 16px; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 500; line-height: 1.1; }
+  .workshops-gallery-head h2 span { color: var(--coral); }
+  .workshops-gallery-head p { color: var(--muted); font-size: .95rem; line-height: 1.9; }
+  .workshops-filter { display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 28px; padding: 0; list-style: none; }
+  .workshops-filter button { padding: 10px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--cream); color: var(--ink); font: inherit; font-size: .78rem; font-weight: 700; cursor: pointer; transition: .22s ease; }
+  .workshops-filter button:hover, .workshops-filter button.active { border-color: var(--coral); background: var(--coral); color: #fff; transform: translateY(-2px); }
+  .workshops-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+  .workshop-item { overflow: hidden; border: 1px solid var(--line); border-radius: 18px; background: var(--cream); box-shadow: 0 8px 22px rgba(23,27,53,.05); transition: transform .28s ease, box-shadow .28s ease, opacity .28s ease; }
+  .workshop-item:hover { transform: translateY(-6px); box-shadow: var(--shadow); }
+  .workshop-item[hidden] { display: none; }
+  .workshop-item img { width: 100%; height: 250px; object-fit: cover; }
+  .workshop-caption { padding: 18px 20px 20px; }
+  .workshop-caption strong { display: block; margin-bottom: 6px; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: 1.18rem; font-weight: 500; line-height: 1.2; }
+  .workshop-caption span { color: var(--muted); font-size: .78rem; line-height: 1.55; }
+  html.js .workshop-item { opacity: 0; transform: translateY(28px); }
+  html.js .workshop-item.in { opacity: 1; transform: none; }
+  .workshops-details { background: var(--cream); }
+  .workshops-details-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 60px; align-items: start; }
+  .workshops-details-copy h2 { margin-bottom: 17px; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 500; line-height: 1.1; }
+  .workshops-details-copy h2 span { color: var(--coral); }
+  .workshops-details-copy p { margin-bottom: 14px; color: var(--muted); font-size: .95rem; line-height: 1.85; }
+  .workshops-hours { padding: 29px 26px; border-radius: 20px; background: var(--lavender); }
+  .workshops-hours h3 { margin-bottom: 18px; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: 1.5rem; font-weight: 500; }
+  .workshops-hours p { margin-bottom: 13px; color: var(--ink-soft); font-size: .9rem; line-height: 1.7; }
+  .workshops-hours strong { color: var(--ink); }
+  @media (max-width: 960px) { .workshops-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); } .workshops-details-grid { grid-template-columns: 1fr; gap: 35px; } }
+  @media (max-width: 650px) { .workshops-page .section-padding { padding: 72px 0; } .workshops-gallery { grid-template-columns: 1fr; } .workshop-item img { height: 230px; } }
+  @media (prefers-reduced-motion: reduce) { html.js .workshop-item { opacity: 1; transform: none; transition: none; } }
+
+
+  /* =========================== CLIENT TESTIMONY PAGE ============================== */
+  .testimony-page { background: var(--cream); }
+  .testimony-page .section-padding { padding: 96px 0; }
+  .testimony-hero-card { padding: 32px; border: 1px solid rgba(222,217,245,.18); border-radius: 18px; background: rgba(255,255,255,.07); backdrop-filter: blur(6px); }
+  .testimony-hero-card .card-icon { display: grid; place-items: center; width: 62px; height: 62px; margin-bottom: 22px; border-radius: 18px; background: var(--coral); color: #fff; font-size: 25px; }
+  .testimony-hero-card h2 { margin-bottom: 18px; color: #fff; font-family: Inter, sans-serif; font-size: 1.3rem; }
+  .testimony-hero-card p { color: rgba(255,255,255,.82); font-size: .95rem; line-height: 1.7; }
+  .testimony-intro { background: var(--paper); }
+  .testimony-intro-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 66px; align-items: center; }
+  .testimony-note { padding: 32px 27px; border-radius: 22px; background: var(--lavender); box-shadow: var(--shadow); transform: rotate(-1.5deg); }
+  .testimony-note i { display: block; margin-bottom: 17px; color: var(--coral); font-size: 2rem; }
+  .testimony-note p { color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: 1.55rem; line-height: 1.25; }
+  .testimony-copy .section-label, .testimony-page .section-label { display: inline-flex; align-items: center; gap: 9px; margin-bottom: 16px; color: var(--coral-dark); font-size: .72rem; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
+  .testimony-copy .section-label::before, .testimony-page .section-label::before { content: ""; width: 26px; height: 2px; background: var(--coral); }
+  .testimony-copy h2, .testimony-gallery-head h2, .testimony-quotes-head h2 { margin-bottom: 17px; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 500; line-height: 1.1; }
+  .testimony-copy h2 span, .testimony-gallery-head h2 span, .testimony-quotes-head h2 span { color: var(--coral); }
+  .testimony-copy p, .testimony-gallery-head p, .testimony-quotes-head p { color: var(--muted); font-size: .95rem; line-height: 1.9; }
+  .testimony-gallery { background: var(--cream); }
+  .testimony-gallery-head { max-width: 790px; margin-bottom: 32px; }
+  .testimony-filter { display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 28px; }
+  .testimony-filter button { padding: 10px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--paper); color: var(--ink); font: inherit; font-size: .78rem; font-weight: 700; cursor: pointer; transition: .22s ease; }
+  .testimony-filter button:hover, .testimony-filter button.active { border-color: var(--coral); background: var(--coral); color: #fff; transform: translateY(-2px); }
+  .testimony-video-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .testimony-video-card { overflow: hidden; border: 1px solid var(--line); border-radius: 20px; background: var(--paper); box-shadow: 0 8px 22px rgba(23,27,53,.05); transition: transform .3s ease, box-shadow .3s ease; }
+  .testimony-video-card:hover { transform: translateY(-7px); box-shadow: var(--shadow); }
+  .testimony-video-card[hidden] { display: none; }
+  .testimony-video-frame { aspect-ratio: 16 / 9; background: var(--ink); }
+  .testimony-video-frame iframe { display: block; width: 100%; height: 100%; border: 0; }
+  .testimony-video-caption { padding: 20px 22px 23px; }
+  .testimony-video-caption strong { display: block; margin-bottom: 7px; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: 1.28rem; font-weight: 500; }
+  .testimony-video-caption span { color: var(--muted); font-size: .8rem; line-height: 1.65; }
+  .testimony-quotes { overflow: hidden; background: var(--paper); }
+  .testimony-quotes-head { display: flex; justify-content: space-between; align-items: end; gap: 30px; margin-bottom: 32px; }
+  .testimony-quotes-head p { max-width: 470px; margin-bottom: 0; }
+  .quotes-controls { display: flex; flex-shrink: 0; gap: 9px; }
+  .quotes-control { display: grid; place-items: center; width: 45px; height: 45px; border: 1px solid var(--line); border-radius: 50%; background: transparent; color: var(--ink); cursor: pointer; transition: .25s ease; }
+  .quotes-control:hover { border-color: var(--ink); background: var(--ink); color: #fff; transform: translateY(-2px); }
+  .quotes-viewport { overflow: hidden; }
+  .quotes-track { display: flex; will-change: transform; transition: transform .7s cubic-bezier(.22,1,.36,1); }
+  .quote-slide { min-width: 100%; padding: 3px 2px 12px; }
+  .quote-card { position: relative; min-height: 255px; display: flex; flex-direction: column; justify-content: space-between; padding: 32px 35px; border: 1px solid var(--line); border-radius: 22px; background: var(--cream); box-shadow: 0 8px 22px rgba(23,27,53,.05); }
+  .quote-card::before { content: "“"; position: absolute; top: 14px; right: 25px; color: var(--lavender); font-family: Fraunces, Georgia, serif; font-size: 6rem; line-height: 1; }
+  .quote-card blockquote { position: relative; z-index: 1; max-width: 850px; color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: clamp(1.55rem, 3vw, 2.4rem); line-height: 1.22; }
+  .quote-card figcaption { display: flex; align-items: center; gap: 12px; margin-top: 25px; color: var(--muted); font-size: .79rem; font-weight: 700; }
+  .quote-card figcaption::before { content: ""; width: 28px; height: 2px; background: var(--coral); }
+  .quote-dots { display: flex; gap: 7px; justify-content: center; margin-top: 22px; }
+  .quote-dot { width: 7px; height: 7px; padding: 0; border: 0; border-radius: 50%; background: var(--lavender); cursor: pointer; transition: .25s ease; }
+  .quote-dot.active { width: 23px; border-radius: 999px; background: var(--coral); }
+  .testimony-source { margin-top: 24px; color: var(--muted); font-size: .75rem; line-height: 1.6; }
+  .testimony-source a { color: var(--coral-dark); text-decoration: underline; text-underline-offset: 3px; }
+  @media (max-width: 960px) { .testimony-intro-grid { grid-template-columns: 1fr; gap: 42px; } }
+  @media (max-width: 700px) { .testimony-page .section-padding { padding: 72px 0; } .testimony-video-grid { grid-template-columns: 1fr; } .testimony-quotes-head { align-items: start; flex-direction: column; gap: 17px; } .quote-card { min-height: 300px; padding: 28px 24px; } }
+  @media (prefers-reduced-motion: reduce) { .quotes-track, .quotes-control, .testimony-video-card { transition: none; } }
+
+
+  /* Three-up media layout requested for desktop */
+  .testimony-video-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .quotes-track { gap: 20px; }
+  .quote-slide { min-width: 0; flex: 0 0 calc((100% - 40px) / 3); }
+  .quote-card { min-height: 300px; padding: 27px 25px; }
+  .quote-card blockquote { font-size: clamp(1.15rem, 1.7vw, 1.55rem); }
+  .quotes-viewport:hover { cursor: default; }
+  @media (max-width: 960px) { .testimony-video-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .quote-slide { flex-basis: calc((100% - 20px) / 2); } }
+  @media (max-width: 700px) { .testimony-video-grid { grid-template-columns: 1fr; } .quote-slide { flex-basis: 100%; } }
+
+
+  /* Keep every visible comment card at the same height */
+  .quotes-track { align-items: stretch; }
+  .quote-slide { display: flex; align-items: stretch; }
+  .quote-card { width: 100%; height: 100%; }
+
 </style>
 <body>
 <div class="topline">
@@ -1413,7 +1681,7 @@
               Parenting Classes
             </a>
             <a href="/components/our_services/Bill_insurance_assistance.html">
-              Insurance Assistance
+              Bill &amp; Insurance Assistance
             </a>
             <a href="/components/our_services/Counseling_sessions.html">
               Counseling Sessions
@@ -1564,8 +1832,18 @@
 
   </div>
 </header>
-<main>
-  <h1>Client Testimory</h1>
+<main class="testimony-page">
+  <section class="notary-hero" aria-labelledby="testimony-title"><div class="wrap"><div class="notary-reveal left"><div class="notary-crumbs"><a href="/">Home</a> &nbsp;/&nbsp; Client Testimonies</div><span class="notary-eyebrow">Client Testimonies</span><h1 id="testimony-title">Stories of support, <span>strength and change.</span></h1><p class="lead">Hear directly from clients, community members and interns who shared their experience with WAFAA.</p><div class="notary-actions"><a class="btn btn-accent" href="#video-gallery">Watch the videos</a><a class="btn btn-ghost" href="#what-clients-said">What clients said</a></div></div><aside class="testimony-hero-card notary-reveal right" aria-label="WAFAA client testimonies"><div class="card-icon"><i class="fa-solid fa-circle-play"></i></div><h2>Real voices from the WAFAA community</h2><p>These videos and quotes are drawn from WAFAA’s official testimony page and YouTube channel.</p></aside></div></section>
+
+  <section class="testimony-intro section-padding" aria-labelledby="testimony-intro-title"><div class="wrap testimony-intro-grid"><aside class="testimony-note notary-reveal left"><i class="fa-solid fa-quote-left"></i><p>“Ever since contacting WAFAA, it has changed my life.”</p></aside><div class="testimony-copy notary-reveal right"><div class="section-label">Why these stories matter</div><h2 id="testimony-intro-title">A place where people can <span>be heard.</span></h2><p>WAFAA has clients coming in and out of its doors constantly, and the organization says it is fortunate that many are willing to share their experience.</p><p>Below is a selection of the official video testimonies and client reflections published by WAFAA.</p></div></div></section>
+
+  <section class="testimony-gallery section-padding" id="video-gallery" aria-labelledby="video-gallery-title"><div class="wrap"><div class="testimony-gallery-head notary-reveal"><div class="section-label">Official video gallery</div><h2 id="video-gallery-title">Watch their <span>stories.</span></h2><p>Explore the video testimonies and community interview published through WAFAA’s official YouTube content.</p></div><div class="testimony-filter notary-reveal" role="tablist" aria-label="Video testimony filters"><button class="active" type="button" data-video-filter="all" role="tab" aria-selected="true">All Videos</button><button type="button" data-video-filter="client" role="tab" aria-selected="false">Client Testimonies</button><button type="button" data-video-filter="community" role="tab" aria-selected="false">Community Story</button></div><div class="testimony-video-grid"><article class="testimony-video-card notary-reveal" data-video-type="client"><div class="testimony-video-frame"><iframe src="https://www.youtube.com/embed/qB10dkgIY9g" title="Wafaa Testimony Gaby Williams" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="testimony-video-caption"><strong>Gaby Williams</strong><span>Official WAFAA testimony about receiving assistance during financial and housing difficulties.</span></div></article><article class="testimony-video-card notary-reveal" data-video-type="client"><div class="testimony-video-frame"><iframe src="https://www.youtube.com/embed/utJia_tmpF4" title="Wafaa Testimony Rabeaa" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="testimony-video-caption"><strong>Rabeaa</strong><span>Official testimony about guidance, referrals and support during a difficult harassment case.</span></div></article><article class="testimony-video-card notary-reveal" data-video-type="client"><div class="testimony-video-frame"><iframe src="https://www.youtube.com/embed/DUsn83Ddixo" title="Client Testimony WAFAA" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="testimony-video-caption"><strong>Client Testimony WAFAA</strong><span>Official client testimony published on the Wafaa Saad YouTube channel.</span></div></article><article class="testimony-video-card notary-reveal" data-video-type="community"><div class="testimony-video-frame"><iframe src="https://www.youtube.com/embed/XIu4vSv2uBw" title="The Bridge ART community broadcast with Wafaa Saad" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="testimony-video-caption"><strong>The Bridge ART interview</strong><span>Community interview about WAFAA’s services and mission, published on the official channel.</span></div></article></div><p class="testimony-source">Videos: <a href="https://www.youtube.com/channel/UC9WFdoC3tIL47e3VbVWIMNw" target="_blank" rel="noopener">official WAFAA YouTube channel</a>.</p></div></section>
+
+  <section class="testimony-quotes section-padding" id="what-clients-said" aria-labelledby="quotes-title"><div class="wrap"><div class="testimony-quotes-head notary-reveal"><div><div class="section-label">What clients said</div><h2 id="quotes-title">Voices that keep <span>moving forward.</span></h2></div><p>These quotes are reproduced from the official WAFAA testimony page. Use the arrows or let the carousel move automatically.</p><div class="quotes-controls"><button class="quotes-control" id="quotes-prev" type="button" aria-label="Previous testimony"><i class="fa-solid fa-arrow-left"></i></button><button class="quotes-control" id="quotes-next" type="button" aria-label="Next testimony"><i class="fa-solid fa-arrow-right"></i></button></div></div><div class="quotes-viewport" aria-live="polite"><div class="quotes-track" id="quotes-track"><div class="quote-slide"><figure class="quote-card"><blockquote>“So if you really need some help, I think you should get in touch with WAFAA organization for the anger management program. She goes through sessions with you and she’s a very nice lady.”</blockquote><figcaption>Mr. Willer · Anger Management Courses</figcaption></figure></div><div class="quote-slide"><figure class="quote-card"><blockquote>“For three weeks, I was looking for a shelter and I couldn’t find any. So I went to the police department in Patterson and asked if I could sleep in their jail.”</blockquote><figcaption>Donna Seaman</figcaption></figure></div><div class="quote-slide"><figure class="quote-card"><blockquote>“He began crashing cars, threatening to kill us, broke my bones, and abused the children. I knew we had to leave. He said I’d never survive without him… I want to say thank you to Wafaa, her selfless colleagues, my close friends and family who remained at my side, and for shining a light on the battlefield during some of the darkest hours. Thank you.”</blockquote><figcaption>Donna Ivery · Domestic Violence</figcaption></figure></div><div class="quote-slide"><figure class="quote-card"><blockquote>“I was lost and confused about a harassment case that was made up against me. WAFAA connected me with people who guided me through that harsh time.”</blockquote><figcaption>Rabeea</figcaption></figure></div><div class="quote-slide"><figure class="quote-card"><blockquote>“We are not only a non-profit organization that supports women, hence the name, but a nonprofit that supports all that are going through a difficult time in their life.”</blockquote><figcaption>Eric Toledo-Drislane · Intern</figcaption></figure></div><div class="quote-slide"><figure class="quote-card"><blockquote>“I’m glad WAFAA was in my community.”</blockquote><figcaption>Donna I.</figcaption></figure></div><div class="quote-slide"><figure class="quote-card"><blockquote>“Thank you WAFFA, for all the help you have offered me.”</blockquote><figcaption>Rabeaa</figcaption></figure></div><div class="quote-slide"><figure class="quote-card"><blockquote>“Ever since contacting WAFAA, it has changed my life.”</blockquote><figcaption>Gabby W.</figcaption></figure></div><div class="quote-slide"><figure class="quote-card"><blockquote>“I love helping people. I love the organization”</blockquote><figcaption>Gina R.</figcaption></figure></div><div class="quote-slide"><figure class="quote-card"><blockquote>“I am glad to be a part of something great.”</blockquote><figcaption>Eric T. · Intern</figcaption></figure></div></div></div><div class="quote-dots" id="quote-dots" aria-label="Testimony slides"></div><p class="testimony-source">Source: <a href="https://www.wafaaorganization.org/my-instagram-feed-demo/" target="_blank" rel="noopener">WAFAA My Instagram Feed Demo</a>.</p></div></section>
+
+  <section class="notary-cta" id="contact" aria-labelledby="testimony-cta-title"><div class="wrap"><div class="notary-cta-card notary-reveal zoom"><div class="notary-cta-content"><div class="section-label" style="justify-content:center;color:#fff4ed">Need support?</div><h2 id="testimony-cta-title">Your story matters too.</h2><p>Contact WAFAA to learn more about available services and support programs.</p><div class="notary-actions" style="justify-content:center"><a class="btn btn-light" href="tel:9737662406">Call 973-766-2406 &nbsp; →</a><a class="btn btn-ghost" href="/components/contact/Contact_us.html">Contact WAFAA</a></div></div></div></div></section>
+  <section class="notary-related" aria-labelledby="related-title"><div class="wrap"><div class="notary-related-head"><span class="tag">Explore more</span><h2 id="related-title">Discover WAFAA support</h2></div><div class="notary-related-grid"><a class="notary-related-link notary-reveal" href="/components/about%20us/Our_history.html">Our History <span>→</span></a><a class="notary-related-link notary-reveal" href="/components/about%20us/About_the_founder.html">About the Founder <span>→</span></a><a class="notary-related-link notary-reveal" href="/components/about%20us/Our_work.html">Our Work <span>→</span></a><a class="notary-related-link notary-reveal" href="/components/our_services/Counseling_sessions.html">Counseling Sessions <span>→</span></a><a class="notary-related-link notary-reveal" href="/components/our_services/Crisis_intervention_therapy.html">Crisis Intervention Therapy <span>→</span></a><a class="notary-related-link notary-reveal" href="/components/our_services/more_services/Anger_management.html">Anger Management <span>→</span></a></div></div></section>
+  <div class="workshop-modal" id="workshop-modal" hidden role="dialog" aria-modal="true" aria-labelledby="workshop-modal-title"><div class="workshop-modal__panel"><button class="workshop-modal__close" id="workshop-modal-close" type="button" aria-label="Close photo preview"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button><img class="workshop-modal__image" id="workshop-modal-image" src="" alt=""><div class="workshop-modal__content"><h2 id="workshop-modal-title"></h2><p id="workshop-modal-description"></p></div></div></div>
 </main>
 <footer class="site-footer">
   <div class="site-container site-footer__top">
@@ -1805,13 +2083,132 @@
     });
 
 
-    // -------- Hero Animation --------
-    const revealObserver = new IntersectionObserver(entries => entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('is-visible'); revealObserver.unobserve(entry.target);
-      }
-    }), { threshold: .12, rootMargin: '0px 0px -48px 0px' });
-    document.querySelectorAll('[data-reveal]').forEach(element => revealObserver.observe(element));
+    // -------- Notary Public reveal animation --------
+    const revealItems = document.querySelectorAll('.notary-reveal');
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
+      revealItems.forEach(function (element) { element.classList.add('in'); });
+    } else {
+      const revealObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) { entry.target.classList.add('in'); revealObserver.unobserve(entry.target); }
+        });
+      }, { threshold: .12, rootMargin: '0px 0px -48px 0px' });
+      revealItems.forEach(function (element) { revealObserver.observe(element); });
+    }
+
+
+
+    // -------- Workshops gallery filters --------
+    document.querySelectorAll('[data-workshop-filter]').forEach(function (button) {
+      button.addEventListener('click', function () {
+        const filter = button.getAttribute('data-workshop-filter');
+        document.querySelectorAll('[data-workshop-filter]').forEach(function (item) {
+          const active = item === button;
+          item.classList.toggle('active', active);
+          item.setAttribute('aria-selected', String(active));
+        });
+        document.querySelectorAll('.workshop-item').forEach(function (item) {
+          item.hidden = filter !== 'all' && item.getAttribute('data-workshop-type') !== filter;
+        });
+      });
+    });
+    const workshopItems = document.querySelectorAll('.workshop-item');
+    if ('IntersectionObserver' in window) {
+      const workshopObserver = new IntersectionObserver(function (entries, observer) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) { entry.target.classList.add('in'); observer.unobserve(entry.target); }
+        });
+      }, { threshold: .12 });
+      workshopItems.forEach(function (item) { workshopObserver.observe(item); });
+    } else { workshopItems.forEach(function (item) { item.classList.add('in'); }); }
+
+
+
+    // -------- Workshops gallery photo popup --------
+    const workshopModal = document.getElementById('workshop-modal');
+    const workshopModalImage = document.getElementById('workshop-modal-image');
+    const workshopModalTitle = document.getElementById('workshop-modal-title');
+    const workshopModalDescription = document.getElementById('workshop-modal-description');
+    const workshopModalClose = document.getElementById('workshop-modal-close');
+    let workshopModalReturnFocus = null;
+
+    function openWorkshopModal(item) {
+      const image = item.querySelector('img');
+      const title = item.querySelector('strong');
+      const description = item.querySelector('span');
+      if (!image || !title || !description) return;
+      workshopModalReturnFocus = document.activeElement;
+      workshopModalImage.src = image.currentSrc || image.src;
+      workshopModalImage.alt = image.alt;
+      workshopModalTitle.textContent = title.textContent;
+      workshopModalDescription.textContent = description.textContent;
+      workshopModal.hidden = false;
+      document.body.classList.add('modal-open');
+      requestAnimationFrame(function () { workshopModal.classList.add('is-open'); });
+      workshopModalClose.focus();
+    }
+
+    function closeWorkshopModal() {
+      if (workshopModal.hidden) return;
+      workshopModal.classList.remove('is-open');
+      document.body.classList.remove('modal-open');
+      setTimeout(function () { workshopModal.hidden = true; }, 250);
+      if (workshopModalReturnFocus) workshopModalReturnFocus.focus();
+    }
+
+    document.querySelectorAll('.workshop-item').forEach(function (item) {
+      item.setAttribute('tabindex', '0');
+      item.addEventListener('click', function () { openWorkshopModal(item); });
+      item.addEventListener('keydown', function (event) {
+        if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openWorkshopModal(item); }
+      });
+    });
+    workshopModalClose.addEventListener('click', closeWorkshopModal);
+    workshopModal.addEventListener('click', function (event) {
+      if (event.target === workshopModal) closeWorkshopModal();
+    });
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape') closeWorkshopModal();
+    });
+
+
+    // -------- Client testimony video filters --------
+    document.querySelectorAll('[data-video-filter]').forEach(function (button) {
+      button.addEventListener('click', function () {
+        const filter = button.getAttribute('data-video-filter');
+        document.querySelectorAll('[data-video-filter]').forEach(function (item) { const active = item === button; item.classList.toggle('active', active); item.setAttribute('aria-selected', String(active)); });
+        document.querySelectorAll('.testimony-video-card').forEach(function (item) { item.hidden = filter !== 'all' && item.getAttribute('data-video-type') !== filter; });
+      });
+    });
+
+    // -------- Testimonials carousel: three comments per row --------
+    (function () {
+      const track = document.getElementById('quotes-track');
+      const slides = track ? Array.from(track.querySelectorAll('.quote-slide')) : [];
+      const dots = document.getElementById('quote-dots');
+      const prev = document.getElementById('quotes-prev');
+      const next = document.getElementById('quotes-next');
+      const viewport = track ? track.parentElement : null;
+      if (!track || !slides.length || !dots || !viewport) return;
+      let index = 0, timer, moving = false;
+      function visibleCount() { if (window.innerWidth <= 700) return 1; if (window.innerWidth <= 960) return 2; return 3; }
+      function stepWidth() { const gap = parseFloat(getComputedStyle(track).gap) || 0; return slides[0].getBoundingClientRect().width + gap; }
+      function maxIndex() { return Math.max(0, slides.length - visibleCount()); }
+      function updateDots() { const page = Math.min(index, dots.children.length - 1); Array.from(dots.children).forEach(function (dot, i) { dot.classList.toggle('active', i === page); }); }
+      function goTo(nextIndex, animate) { const max = maxIndex(); index = nextIndex > max ? 0 : nextIndex < 0 ? max : nextIndex; track.style.transition = animate === false ? 'none' : 'transform .7s cubic-bezier(.22,1,.36,1)'; track.style.transform = 'translate3d(-' + (index * stepWidth()) + 'px, 0, 0)'; updateDots(); }
+      function advance() { goTo(index + 1); }
+      function start() { stop(); if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return; timer = setInterval(advance, 4800); }
+      function stop() { clearInterval(timer); }
+      const dotCount = Math.ceil(slides.length / visibleCount());
+      for (let i = 0; i < dotCount; i += 1) { const dot = document.createElement('button'); dot.className = 'quote-dot' + (i === 0 ? ' active' : ''); dot.type = 'button'; dot.setAttribute('aria-label', 'Show testimony group ' + (i + 1)); dot.addEventListener('click', function () { goTo(Math.min(i * visibleCount(), maxIndex())); start(); }); dots.appendChild(dot); }
+      prev.addEventListener('click', function () { goTo(index - 1); start(); });
+      next.addEventListener('click', function () { goTo(index + 1); start(); });
+      // Hovering a comment pauses the automatic leftward movement.
+      viewport.addEventListener('mouseenter', stop);
+      viewport.addEventListener('mouseleave', start);
+      window.addEventListener('resize', function () { goTo(Math.min(index, maxIndex()), false); });
+      goTo(0, false); start();
+    }());
 
   </script>
 </body>
