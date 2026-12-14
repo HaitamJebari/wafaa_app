@@ -1675,7 +1675,7 @@
   .legal-related-head h2 { color: var(--ink); font-family: Fraunces, Georgia, serif; font-size: clamp(1.9rem, 3.4vw, 2.6rem); font-weight: 500; }
   .legal-related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
   .legal-related-link { display: flex; align-items: center; justify-content: space-between; padding: 20px 24px; border: 1px solid #e8e3db; border-radius: 14px; background: #fff; color: var(--ink); font-weight: 600; transition: .2s ease; }
-  .legal-related-link:hover { border-color: #e0824f; color: #154f4c; transform: translateX(3px); } .legal-related-link span { color: #e0824f; }
+  .legal-related-link:hover { border-color: #1f6f6b; color: #154f4c; transform: translateX(3px); } .legal-related-link span { color: #e0824f; }
   html.js .legal-reveal { opacity: 0; transform: translateY(32px); transition: opacity .78s cubic-bezier(.2,.7,.2,1), transform .78s cubic-bezier(.2,.7,.2,1); transition-delay: var(--d,0s); }
   html.js .legal-reveal.left { transform: translateX(-38px); } html.js .legal-reveal.right { transform: translateX(38px); } html.js .legal-reveal.zoom { transform: scale(.95); } html.js .legal-reveal.in { opacity: 1; transform: none; }
   @keyframes legal-float-a { 0%,100% { transform: translate(0,0); } 50% { transform: translate(-26px,30px); } } @keyframes legal-float-b { 0%,100% { transform: translate(0,0); } 50% { transform: translate(30px,-24px); } }
@@ -1730,7 +1730,7 @@
             <a href="/components/our_services/Parenting_classes.html">
               Parenting Classes
             </a>
-            <a href="/components/our_services/Bill_insurance_assistance.html">
+            <a href="/components/our_services/Insurance_assistance.html">
               Bill &amp; Insurance Assistance
             </a>
             <a href="/components/our_services/Counseling_sessions.html">
@@ -1905,9 +1905,39 @@
 
   <section class="legal-video-section section-padding" aria-labelledby="legal-video-title"><div class="wrap legal-video-grid"><div class="legal-video-frame legal-reveal left"><iframe src="https://www.youtube.com/embed/utJia_tmpF4?feature=oembed" title="Wafaa Testomony Rabeaa — Legal Assistance Testimony" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><div class="legal-video-copy legal-reveal right"><div class="video-label"><i class="fa-solid fa-circle-play" aria-hidden="true"></i> Client testimony</div><h2 id="legal-video-title">Rebeea — Legal Assistance <span>Testimony.</span></h2><p>Watch the official WAFAA testimony video connected to the Legal Assistance page.</p><div class="legal-note"><i class="fa-solid fa-circle-info" aria-hidden="true"></i><span>Video hosted on WAFAA’s official YouTube content.</span></div></div></div></section>
 
-  <section class="legal-cta" id="contact" aria-labelledby="legal-cta-title"><div class="wrap"><div class="legal-cta-card legal-reveal zoom"><div class="legal-cta-content"><div class="section-label" style="justify-content:center;color:#fff4ed">A legal question deserves a place to start</div><h2 id="legal-cta-title">Reach out to WAFAA.</h2><p>Contact WAFAA to learn more about legal assistance services and available support.</p><div class="legal-actions" style="justify-content:center"><a class="btn btn-light" href="/components/contact/Client_intake.html">Client Intake Application &nbsp; →</a><a class="btn btn-ghost" href="/components/contact/Contact_us.html">Contact WAFAA</a></div></div></div></div></section>
-
-  <section class="legal-related" aria-labelledby="related-title"><div class="wrap"><div class="legal-related-head"><span class="tag">Explore more</span><h2 id="related-title">Other WAFAA services</h2></div><div class="legal-related-grid"><a class="legal-related-link legal-reveal" href="/components/our_services/Immigration_services.html">Immigration Services <span>→</span></a><a class="legal-related-link legal-reveal" href="/components/our_services/Emergency_housing.html">Emergency Housing <span>→</span></a><a class="legal-related-link legal-reveal" href="/components/our_services/Counseling_sessions.html">Counseling Sessions <span>→</span></a><a class="legal-related-link legal-reveal" href="/components/our_services/Crisis_intervention_therapy.html">Crisis Intervention Therapy <span>→</span></a><a class="legal-related-link legal-reveal" href="/components/our_services/Food_pantry_shelter.html">Food Pantry &amp; Shelter <span>→</span></a><a class="legal-related-link legal-reveal" href="/components/our_services/more_services/More_services.html">More Services &amp; Workshops <span>→</span></a></div></div></section>
+  <section class="legal-cta" id="contact" aria-labelledby="legal-cta-title">
+    <div class="wrap">
+      <div class="legal-cta-card legal-reveal zoom">
+        <div class="legal-cta-content">
+          <div class="section-label" style="justify-content:center;color:#fff4ed">A legal question deserves a place to
+            start</div>
+          <h2 id="legal-cta-title">Reach out to WAFAA.</h2>
+          <p>Contact WAFAA to learn more about legal assistance services and available support.</p>
+          <div class="legal-actions" style="justify-content:center"><a class="btn btn-light"
+              href="/components/contact/Client_intake.html">Client Intake Application &nbsp; →</a><a class="btn btn-ghost"
+              href="/components/contact/Contact_us.html">Contact WAFAA</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <section class="legal-related" aria-labelledby="related-title">
+    <div class="wrap">
+      <div class="legal-related-head"><span class="tag">Explore more</span>
+        <h2 id="related-title">Other WAFAA services</h2>
+      </div>
+      <div class="legal-related-grid"><a class="legal-related-link legal-reveal"
+          href="/components/our_services/Immigration_services.html">Immigration Services <span>→</span></a><a
+          class="legal-related-link legal-reveal" href="/components/our_services/Emergency_housing.html">Emergency Housing
+          <span>→</span></a><a class="legal-related-link legal-reveal"
+          href="/components/our_services/Counseling_sessions.html">Counseling Sessions <span>→</span></a><a
+          class="legal-related-link legal-reveal" href="/components/our_services/Crisis_intervention_therapy.html">Crisis
+          Intervention Therapy <span>→</span></a><a class="legal-related-link legal-reveal"
+          href="/components/our_services/Food_pantry_shelter.html">Food Pantry &amp; Shelter <span>→</span></a><a
+          class="legal-related-link legal-reveal" href="/components/our_services/more_services/More_services.html">More
+          Services &amp; Workshops <span>→</span></a></div>
+    </div>
+  </section>
 </main>
 <footer class="site-footer">
 
