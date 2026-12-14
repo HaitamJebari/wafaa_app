@@ -999,114 +999,363 @@
 
 
 
-  /* =========================== SITE FOOTER============================== */
+/* =========================== SITE FOOTER============================== */
 
-  .site-footer {
-    background: var(--ink);
-    color: #fff;
-  }
-
-  .site-footer__top {
-    display: grid;
-    grid-template-columns: .78fr 1.22fr;
-    gap: 100px;
-    padding: 69px 0 60px;
-  }
-
-  .brand--footer .brand__text strong {
-    color: #fff;
-  }
-
-  .brand--footer .brand__text small {
-    color: rgba(255, 255, 255, .54);
-  }
-
-  .footer-brand>p {
-    max-width: 245px;
-    margin: 23px 0 0;
-    color: rgba(255, 255, 255, .48);
-    font-family: var(--serif);
-    font-size: 18px;
-    line-height: 1.12;
-  }
-
-  .footer-links {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 26px;
-  }
-
-  .footer-links>div {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 10px;
-  }
-
-  .footer-links span:first-child {
-    margin-bottom: 6px;
-    color: var(--peach);
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: .13em;
-    text-transform: uppercase;
-  }
-
-  .footer-links a,
-  .footer-links span:not(:first-child) {
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    color: rgba(255, 255, 255, .57);
-    font-size: 11px;
-    line-height: 1.4;
-    transition: color .2s ease;
-  }
-
-  .footer-links a:hover {
-    color: #fff;
-  }
-
-  .site-footer__bottom {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 20px;
-    padding: 17px 0 21px;
-    border-top: 1px solid var(--white-line);
-    color: rgba(255, 255, 255, .36);
-    font-size: 9px;
-    letter-spacing: .03em;
-  }
-
-  .site-footer__bottom a {
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    color: var(--peach);
-    font-weight: 700;
-  }
-
-  /* ------------- Responsive Footer ----------------- */
-  @media (max-width: 570px) {
-    .site-container {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
+    .site-footer {
+        --footer-line: rgba(255, 255, 255, .14);
+        background: var(--ink);
+        /* unchanged colour */
+        color: #fff;
     }
 
-    .footer-brand img {
-      padding-left: 40px;
+    /* ---- Call-to-action band ---- */
+
+    .site-footer .footer-cta {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 40px;
+        padding: 56px 0 50px;
+        border-bottom: 1px solid var(--footer-line);
+        text-align: left;
     }
 
-    .footer-links {
-      gap: 5px;
+    .footer-cta__eyebrow {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 14px;
+        color: var(--peach);
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: .16em;
+        text-transform: uppercase;
     }
-  }
 
-  /* =========================== END FOOTER============================== */
+    .footer-cta__eyebrow::before {
+        content: "";
+        width: 30px;
+        height: 1px;
+        background: var(--coral);
+    }
+
+    .footer-cta h2 {
+        max-width: 640px;
+        font-family: var(--serif);
+        font-size: clamp(26px, 3.2vw, 40px);
+        font-weight: 400;
+        line-height: 1.15;
+        letter-spacing: -.03em;
+    }
+
+    .footer-cta h2 em {
+        color: #f28a78;
+    }
+
+    .footer-cta__actions {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 12px;
+    }
+
+    .footer-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        min-height: 48px;
+        padding: 0 24px;
+        border: 1.5px solid transparent;
+        border-radius: 999px;
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: .02em;
+        white-space: nowrap;
+        transition: background .25s ease, color .25s ease, border-color .25s ease,
+            transform .25s ease, box-shadow .25s ease;
+    }
+
+    .footer-btn:hover {
+        transform: translateY(-2px);
+    }
+
+    .footer-btn--primary {
+        background: var(--coral);
+        color: #fff;
+    }
+
+    .footer-btn--primary:hover {
+        background: var(--coral-dark);
+        box-shadow: 0 8px 22px rgba(242, 93, 77, .3);
+    }
+
+    .footer-btn--outline {
+        border-color: rgba(255, 255, 255, .38);
+        color: #fff;
+    }
+
+    .footer-btn--outline:hover {
+        background: #fff;
+        border-color: #fff;
+        color: var(--ink);
+    }
+
+    /* ---- Main area ---- */
+
+    .site-footer .site-footer__top {
+        display: grid;
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 2fr);
+        gap: 72px;
+        padding: 56px 0 52px;
+        text-align: left;
+    }
+
+    .site-footer .brand--footer {
+        display: inline-flex;
+        align-items: center;
+        gap: 14px;
+    }
+
+    .site-footer .brand--footer img {
+        height: 54px;
+        width: auto;
+    }
+
+    .site-footer .brand--footer .brand__text {
+        display: block;
+        font-size: 1.25rem;
+        line-height: 1.1;
+    }
+
+    .site-footer .brand--footer .brand__text strong {
+        display: block;
+        color: #fff;
+        font-family: Fraunces, Georgia, serif;
+        font-size: 1.35rem;
+        letter-spacing: .03em;
+    }
+
+    .site-footer .brand--footer .brand__text small {
+        margin-top: 4px;
+        color: rgba(255, 255, 255, .6);
+        font-size: .72rem;
+        line-height: 1.35;
+    }
+
+    .footer-brand>p {
+        max-width: 300px;
+        margin: 24px 0 0;
+        color: rgba(255, 255, 255, .62);
+        font-family: var(--serif);
+        font-size: 18px;
+        line-height: 1.4;
+    }
+
+    .footer-social {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 26px;
+    }
+
+    .footer-social a {
+        display: grid;
+        place-items: center;
+        width: 42px;
+        height: 42px;
+        border: 1px solid rgba(255, 255, 255, .24);
+        border-radius: 50%;
+        color: #fff;
+        font-size: 17px;
+        transition: background .25s ease, border-color .25s ease, transform .25s ease;
+    }
+
+    .footer-social a:hover {
+        background: var(--coral);
+        border-color: var(--coral);
+        transform: translateY(-3px);
+    }
+
+    .site-footer .footer-links {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 40px;
+    }
+
+    .footer-links h3 {
+        margin-bottom: 20px;
+        color: var(--peach);
+        font-family: var(--sans);
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: .14em;
+        text-transform: uppercase;
+    }
+
+    .footer-links ul {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        list-style: none;
+    }
+
+    .footer-links a,
+    .footer-links li>span {
+        color: rgba(255, 255, 255, .72);
+        font-size: 14px;
+        line-height: 1.5;
+        overflow-wrap: anywhere;
+        transition: color .2s ease;
+    }
+
+    .footer-links a:hover {
+        color: #fff;
+    }
+
+    .footer-links ul:not(.footer-contact) a {
+        display: inline-block;
+        transition: color .2s ease, transform .2s ease;
+    }
+
+    .footer-links ul:not(.footer-contact) a:hover {
+        transform: translateX(4px);
+    }
+
+    .footer-contact li {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .footer-contact i {
+        flex: none;
+        width: 16px;
+        margin-top: 4px;
+        color: var(--coral);
+        font-size: 13px;
+        text-align: center;
+    }
+
+    /* ---- Bottom bar ---- */
+
+    .site-footer .site-footer__bottom {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px 24px;
+        padding: 20px 0 24px;
+        border-top: 1px solid var(--footer-line);
+        color: rgba(255, 255, 255, .5);
+        font-size: 12px;
+        letter-spacing: .02em;
+        text-align: left;
+    }
+
+    .footer-top-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        color: var(--peach);
+        font-size: 12px;
+        font-weight: 700;
+        transition: color .2s ease;
+    }
+
+    .footer-top-btn span {
+        display: grid;
+        place-items: center;
+        width: 36px;
+        height: 36px;
+        border: 1px solid rgba(255, 255, 255, .26);
+        border-radius: 50%;
+        color: #fff;
+        font-size: 12px;
+        transition: background .25s ease, border-color .25s ease, transform .25s ease;
+    }
+
+    .footer-top-btn:hover {
+        color: #fff;
+    }
+
+    .footer-top-btn:hover span {
+        background: var(--coral);
+        border-color: var(--coral);
+        transform: translateY(-3px);
+    }
+
+    /* ------------- Responsive Footer ----------------- */
+
+    @media (max-width: 1000px) {
+        .site-footer .footer-cta {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 28px;
+        }
+
+        .footer-cta__actions {
+            justify-content: flex-start;
+        }
+
+        .site-footer .site-footer__top {
+            grid-template-columns: 1fr;
+            gap: 44px;
+        }
+    }
+
+    @media (max-width: 640px) {
+        .site-footer .footer-cta {
+            padding: 44px 0 40px;
+        }
+
+        .footer-cta__actions {
+            width: 100%;
+            flex-direction: column;
+        }
+
+        .footer-btn {
+            width: 100%;
+        }
+
+        .site-footer .site-footer__top {
+            padding: 44px 0 40px;
+        }
+
+        .site-footer .footer-links {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 36px 24px;
+        }
+
+        .footer-links>div:last-child {
+            grid-column: 1 / -1;
+        }
+
+        .site-footer .site-footer__bottom {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+    }
+
+    @media (max-width: 380px) {
+        .site-footer .footer-links {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    /* Existing rule kept as-is: below 570px every .site-container becomes a centred flex row.
+       The footer opts out above (via .site-footer .xxx selectors). */
+    @media (max-width: 570px) {
+        .site-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+    }
+
+    /* =========================== END FOOTER============================== */
   /* =========================== HERO SECTION ============================== */
   .hero {
     position: relative;
@@ -2850,35 +3099,82 @@
     </section>
   </main>
   <footer class="site-footer">
-    <div class="site-container site-footer__top">
-      <div class="footer-brand"><a class="brand brand--footer" href="#top"><span class="brand__mark"><img
-              src="/logo2.png" alt="" /></span><span class="brand__text"><strong>WAFAA</strong><small>Women &amp;
-              Families<br />Ascending
-              Association</small></span></a>
-        <p>Strengthening families. Building connection. Making room for the next right step.</p>
-      </div>
-      <div class="footer-links">
-        <div>
-          <span>Explore</span><a href="#work">Our work</a><a href="#about">Who we are</a><a
-            href="#programs">Programs</a>
+
+        <!-- Call to action -->
+        <div class="site-container footer-cta">
+            <div class="footer-cta__text">
+                <div class="footer-cta__eyebrow">We're here for you</div>
+                <h2>Need support today, <em>or want to help another family?</em></h2>
+            </div>
+            <div class="footer-cta__actions">
+                <a class="footer-btn footer-btn--primary" href="#contact"><i class="fa-solid fa-hand-holding-heart"
+                        aria-hidden="true"></i> Get help now</a>
+                <a class="footer-btn footer-btn--outline" href="#support"><i class="fa-solid fa-heart"
+                        aria-hidden="true"></i> Donate</a>
+                <a class="footer-btn footer-btn--outline" href="tel:9737662406"><i class="fa-solid fa-phone"
+                        aria-hidden="true"></i> Call us</a>
+            </div>
         </div>
-        <div>
-          <span>Get involved</span><a href="#support">Donate</a><a href="#contact"
-            data-form-kind="volunteer">Volunteer</a><a href="https://www.wafaaorganization.org/pdf/brochure.pdf"
-            target="_blank">Brochure ↗</a>
+
+        <!-- Brand + links -->
+        <div class="site-container site-footer__top">
+            <div class="footer-brand">
+                <a class="brand brand--footer" href="#top"><span class="brand__mark"><img src="../../../logo2.png"
+                            alt="WAFAA logo" /></span><span class="brand__text"><strong>WAFAA</strong><small>Women
+                            &amp; Families<br />Ascending Association</small></span></a>
+                <p>Strengthening families. Building connection. Making room for the next right step.</p>
+
+                <div class="footer-social" aria-label="WAFAA on social media">
+                    <a href="https://www.facebook.com/WomenandFamilyAscendingAssociation" target="_blank"
+                        rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/wafaaorganization/" target="_blank" rel="noopener"
+                        aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.youtube.com/@wafaasaad5965" target="_blank" rel="noopener"
+                        aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#support" aria-label="Snapchat"><i class="fa-brands fa-snapchat"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <div>
+                    <h3>Explore</h3>
+                    <ul>
+                        <li><a href="#work">Our work</a></li>
+                        <li><a href="#about">Who we are</a></li>
+                        <li><a href="#programs">Programs</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Get involved</h3>
+                    <ul>
+                        <li><a href="#support">Donate</a></li>
+                        <li><a href="#contact" data-form-kind="volunteer">Volunteer</a></li>
+                        <li><a href="https://www.wafaaorganization.org/pdf/brochure.pdf" target="_blank"
+                                rel="noopener">Brochure ↗</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Contact</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:9737662406">973 – 766 –
+                                2406</a></li>
+                        <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><a
+                                href="mailto:wafaa@wafaaorganization.org">wafaa@wafaaorganization.org</a></li>
+                        <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Paterson &amp; Wayne,
+                                NJ</span></li>
+                    </ul>
+                </div>
+            </div>
         </div>
-        <div>
-          <span>Contact</span><a href="tel:9737662406">973 – 766 – 2406</a><a
-            href="mailto:wafaa@wafaaorganization.org">wafaa@wafaaorganization.org</a><span>Paterson &amp; Wayne,
-            NJ</span>
+
+        <!-- Bottom bar -->
+        <div class="site-container site-footer__bottom">
+            <span>© <span id="current-year"></span> Women And Families Ascending Association</span>
+            <span>Content adapted from WAFAA’s published information</span>
+            <a class="footer-top-btn" href="#top" aria-label="Back to top">Back to top <span><i
+                        class="fa-solid fa-arrow-up" aria-hidden="true"></i></span></a>
         </div>
-      </div>
-    </div>
-    <div class="site-container site-footer__bottom"><span>© <span id="current-year"></span> Women And Families Ascending
-        Association</span><span>Content adapted from WAFAA’s published information</span><a href="#top">Back to top
-        ↗</a>
-    </div>
-  </footer>
+    </footer>
 
   <script>
     document.getElementById('current-year').textContent = new Date().getFullYear();
