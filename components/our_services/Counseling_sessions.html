@@ -72,7 +72,6 @@
     h3 {
       font-family: Fraunces, Georgia, serif;
       line-height: 1.15;
-      color: var(--ink);
     }
 
     .wrap {
@@ -909,80 +908,7 @@
     @media (max-width: 960px) { .rel-grid { grid-template-columns: 1fr 1fr; } }
     @media (max-width: 760px) { .cta { padding: 44px 24px; } .rel-grid { grid-template-columns: 1fr; } }
 
-    /* FOOTER */
-
-    footer {
-      background: #171b35;
-      color: #d5d4e5;
-      padding: 65px 0 28px;
-    }
-
-    .footer-grid {
-      display: grid;
-      grid-template-columns: 1.4fr 1fr 1fr;
-      gap: 40px;
-      padding-bottom: 40px;
-      border-bottom: 1px solid rgba(255, 255, 255, .1);
-    }
-
-    footer h4 {
-      color: white;
-      font-size: .98rem;
-      margin-bottom: 16px;
-      font-weight: 600;
-      letter-spacing: .04em;
-    }
-
-    footer p {
-      font-size: .93rem;
-      max-width: 43ch;
-    }
-
-    footer ul {
-      list-style: none;
-      display: grid;
-      gap: 10px;
-      font-size: .93rem;
-    }
-
-    footer a:hover {
-      color: white;
-    }
-
-    .socials {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 9px;
-      margin-top: 20px;
-    }
-
-    .socials a {
-      padding: 7px 13px;
-      border: 1px solid rgba(255, 255, 255, .2);
-      border-radius: 999px;
-      font-size: .82rem;
-      transition: .25s;
-    }
-
-    .socials a:hover {
-      background: var(--soft);
-      color: var(--primary-dark);
-      transform: translateY(-3px);
-    }
-
-    .copy {
-      padding-top: 25px;
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 10px;
-      font-size: .84rem;
-    }
-
-    .copy a:hover {
-      color: white;
-    }
-
+   
     /* ANIMATIONS */
 
     @keyframes fadeUp {
@@ -1888,6 +1814,38 @@
 
       transition: .2s ease;
     }
+
+    /* =========================== ACTIVE PAGE (dropdowns + submenu) ============================== */
+
+/* the button of the dropdown / submenu that contains the current page */
+.nav-dropdown__toggle.active,
+.submenu__toggle.active {
+    background: var(--lavender);
+    color: var(--ink);
+    font-weight: 600;
+}
+
+/* the current page inside the dropdown / submenu */
+.nav-dropdown__menu>a.active,
+.submenu__menu a.active {
+    position: relative;
+    background: var(--lavender-soft);
+    color: var(--coral-dark);
+    font-weight: 700;
+}
+
+.nav-dropdown__menu>a.active::before,
+.submenu__menu a.active::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 3px;
+    height: 55%;
+    border-radius: 3px;
+    background: var(--coral);
+    transform: translateY(-50%);
+}
 
     /* =========================== MOBILE DROPDOWNS ============================== */
 
@@ -3357,114 +3315,6 @@
 
 
 
-    /* =========================== SITE FOOTER============================== */
-
-    .site-footer {
-      background: var(--ink);
-      color: #fff;
-    }
-
-    .site-footer__top {
-      display: grid;
-      grid-template-columns: .78fr 1.22fr;
-      gap: 100px;
-      padding: 69px 0 60px;
-    }
-
-    .brand--footer .brand__text strong {
-      color: #fff;
-    }
-
-    .brand--footer .brand__text small {
-      color: rgba(255, 255, 255, .54);
-    }
-
-    .footer-brand>p {
-      max-width: 245px;
-      margin: 23px 0 0;
-      color: rgba(255, 255, 255, .48);
-      font-family: var(--serif);
-      font-size: 18px;
-      line-height: 1.12;
-    }
-
-    .footer-links {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 26px;
-    }
-
-    .footer-links>div {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      gap: 10px;
-    }
-
-    .footer-links span:first-child {
-      margin-bottom: 6px;
-      color: var(--peach);
-      font-size: 10px;
-      font-weight: 800;
-      letter-spacing: .13em;
-      text-transform: uppercase;
-    }
-
-    .footer-links a,
-    .footer-links span:not(:first-child) {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      color: rgba(255, 255, 255, .57);
-      font-size: 11px;
-      line-height: 1.4;
-      transition: color .2s ease;
-    }
-
-    .footer-links a:hover {
-      color: #fff;
-    }
-
-    .site-footer__bottom {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 20px;
-      padding: 17px 0 21px;
-      border-top: 1px solid var(--white-line);
-      color: rgba(255, 255, 255, .36);
-      font-size: 9px;
-      letter-spacing: .03em;
-    }
-
-    .site-footer__bottom a {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      color: var(--peach);
-      font-weight: 700;
-    }
-
-    /* ------------- Responsive Footer ----------------- */
-    @media (max-width: 570px) {
-      .site-container {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        align-items: center;
-        text-align: center;
-      }
-
-      .footer-brand img {
-        padding-left: 40px;
-      }
-
-      .footer-links {
-        gap: 5px;
-      }
-    }
-
-    /* =========================== END FOOTER============================== */
     /* =========================== HERO SECTION ============================== */
 
 
@@ -5321,7 +5171,7 @@
 
     /* =========================== SITE FOOTER============================== */
 
-    .site-footer {
+ .site-footer {
         --footer-line: rgba(255, 255, 255, .14);
         background: var(--ink);
         /* unchanged colour */
@@ -6541,6 +6391,65 @@ if (reduceMotion || !('IntersectionObserver' in window)) {
       });
     }
 
+    /* Counseling service-card tilt */
+    if (!reduceMotion && window.matchMedia('(hover: hover)').matches) {
+      document.querySelectorAll('.service-card').forEach(function (card) {
+        card.addEventListener('mousemove', function (event) {
+          const rect = card.getBoundingClientRect();
+          const x = (event.clientX - rect.left) / rect.width;
+          const y = (event.clientY - rect.top) / rect.height;
+          const rotateY = (x - 0.5) * 7;
+          const rotateX = (0.5 - y) * 7;
+          card.style.transform =
+            `perspective(900px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-5px)`;
+        });
+        card.addEventListener('mouseleave', function () {
+          card.style.transform = '';
+        });
+      });
+    }
+
+    /* Highlight current page
+   - the page link itself (dropdown or "More Services" submenu)
+   - the "More Services" button, if the page is inside that submenu
+   - the top-level dropdown button (Our Services, About Us, ...)      */
+
+function normalizePath(path) {
+    try { path = decodeURIComponent(path); } catch (e) { }
+    path = path.toLowerCase()
+        .replace(/\/index\.html?$/, '/')   // /index.html  -> /
+        .replace(/\.html?$/, '')            // /page.html   -> /page
+        .replace(/\/+$/, '');               // trailing slash
+    return path || '/';
+}
+
+const currentPath = normalizePath(window.location.pathname);
+
+// first matching link only (some menu items may share the same URL)
+const currentLink = Array.from(
+    nav.querySelectorAll('a.link, .nav-dropdown__menu a, .submenu__menu a')
+).find(function (link) {
+    return normalizePath(new URL(link.href, window.location.origin).pathname) === currentPath;
+});
+
+if (currentLink) {
+
+    currentLink.classList.add('active');
+    currentLink.setAttribute('aria-current', 'page');
+
+    const parentSubmenu = currentLink.closest('.submenu');
+    if (parentSubmenu) {
+        const submenuButton = parentSubmenu.querySelector(':scope > .submenu__toggle');
+        if (submenuButton) submenuButton.classList.add('active');
+    }
+
+    const parentDropdown = currentLink.closest('.nav-dropdown');
+    if (parentDropdown) {
+        const parentButton = parentDropdown.querySelector(':scope > .nav-dropdown__toggle');
+        if (parentButton) parentButton.classList.add('active');
+    }
+}
+
     /* Smooth anchors with sticky-header offset */
     document.querySelectorAll('a[href^="#"]').forEach(function (link) {
       link.addEventListener('click', function (event) {
@@ -6564,24 +6473,6 @@ if (reduceMotion || !('IntersectionObserver' in window)) {
     initPage();
   }
 })();
-
-  // Preserve the 3D tilt interaction on counseling service cards.
-  if (!reduceMotion && hoverQuery.matches) {
-    document.querySelectorAll('.service-card').forEach(function (card) {
-      card.addEventListener('mousemove', function (event) {
-        const rect = card.getBoundingClientRect();
-        const x = (event.clientX - rect.left) / rect.width;
-        const y = (event.clientY - rect.top) / rect.height;
-        const rotateY = (x - 0.5) * 7;
-        const rotateX = (0.5 - y) * 7;
-        card.style.transform =
-          `perspective(900px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-5px)`;
-      });
-      card.addEventListener('mouseleave', function () {
-        card.style.transform = '';
-      });
-    });
-  }
 
 
 </script>

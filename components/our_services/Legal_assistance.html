@@ -605,6 +605,38 @@
     transition: .2s ease;
   }
 
+  /* =========================== ACTIVE PAGE (dropdowns + submenu) ============================== */
+
+/* the button of the dropdown / submenu that contains the current page */
+.nav-dropdown__toggle.active,
+.submenu__toggle.active {
+    background: var(--lavender);
+    color: var(--ink);
+    font-weight: 600;
+}
+
+/* the current page inside the dropdown / submenu */
+.nav-dropdown__menu>a.active,
+.submenu__menu a.active {
+    position: relative;
+    background: var(--lavender-soft);
+    color: var(--coral-dark);
+    font-weight: 700;
+}
+
+.nav-dropdown__menu>a.active::before,
+.submenu__menu a.active::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 3px;
+    height: 55%;
+    border-radius: 3px;
+    background: var(--coral);
+    transform: translateY(-50%);
+}
+
   /* =========================== MOBILE DROPDOWNS ============================== */
 
   @media (max-width: 760px) {
@@ -2253,6 +2285,8 @@
       }, { threshold: .12, rootMargin: '0px 0px -48px 0px' });
       revealItems.forEach(function (element) { revealObserver.observe(element); });
     }
+
+   
 
   </script>
 </body>

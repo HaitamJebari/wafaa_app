@@ -605,6 +605,37 @@
     transition: .2s ease;
   }
 
+  /* =========================== ACTIVE PAGE (dropdowns + submenu) ============================== */
+
+/* the button of the dropdown / submenu that contains the current page */
+.nav-dropdown__toggle.active,
+.submenu__toggle.active {
+    background: var(--lavender);
+    color: var(--ink);
+    font-weight: 600;
+}
+
+/* the current page inside the dropdown / submenu */
+.nav-dropdown__menu>a.active,
+.submenu__menu a.active {
+    position: relative;
+    background: var(--lavender-soft);
+    color: var(--coral-dark);
+    font-weight: 700;
+}
+
+.nav-dropdown__menu>a.active::before,
+.submenu__menu a.active::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 3px;
+    height: 55%;
+    border-radius: 3px;
+    background: var(--coral);
+    transform: translateY(-50%);
+}
   /* =========================== MOBILE DROPDOWNS ============================== */
 
   @media (max-width: 760px) {
@@ -3137,6 +3168,46 @@
       revealItems.forEach(function (element) { revealObserver.observe(element); });
     }
 
+    /* Highlight current page
+   - the page link itself (dropdown or "More Services" submenu)
+   - the "More Services" button, if the page is inside that submenu
+   - the top-level dropdown button (Our Services, About Us, ...)      */
+
+function normalizePath(path) {
+    try { path = decodeURIComponent(path); } catch (e) { }
+    path = path.toLowerCase()
+        .replace(/\/index\.html?$/, '/')   // /index.html  -> /
+        .replace(/\.html?$/, '')            // /page.html   -> /page
+        .replace(/\/+$/, '');               // trailing slash
+    return path || '/';
+}
+
+const currentPath = normalizePath(window.location.pathname);
+
+// first matching link only (some menu items may share the same URL)
+const currentLink = Array.from(
+    nav.querySelectorAll('a.link, .nav-dropdown__menu a, .submenu__menu a')
+).find(function (link) {
+    return normalizePath(new URL(link.href, window.location.origin).pathname) === currentPath;
+});
+
+if (currentLink) {
+
+    currentLink.classList.add('active');
+    currentLink.setAttribute('aria-current', 'page');
+
+    const parentSubmenu = currentLink.closest('.submenu');
+    if (parentSubmenu) {
+        const submenuButton = parentSubmenu.querySelector(':scope > .submenu__toggle');
+        if (submenuButton) submenuButton.classList.add('active');
+    }
+
+    const parentDropdown = currentLink.closest('.nav-dropdown');
+    if (parentDropdown) {
+        const parentButton = parentDropdown.querySelector(':scope > .nav-dropdown__toggle');
+        if (parentButton) parentButton.classList.add('active');
+    }
+}
   </script>
 </body>
 

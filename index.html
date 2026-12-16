@@ -2102,7 +2102,8 @@
 
         transition:
             background .4s ease,
-            transform .4s ease;
+            opacity .8s ease,
+            transform .8s cubic-bezier(.2, .8, .2, 1);
     }
 
     /* Hover background */
@@ -4849,6 +4850,163 @@
     }
 
     /* =========================== END FOOTER============================== */
+
+    /* =========================================================
+       PHOTOS FROM "OUR FOUNDER" DOWNWARDS — TABLET & PHONE ONLY
+       (everything here is inside max-width:1000px, so the desktop
+        layout above 1000px is not touched)
+    ========================================================= */
+    @media (max-width: 1000px) {
+
+        /* Founder: remove the 100px outer margin that squeezed the photo */
+        .founder {
+            margin: 0;
+            padding: 80px 0;
+        }
+
+        .founder__grid {
+            display: grid;
+            text-align: left;
+        }
+
+        .founder-portrait {
+            max-width: 470px;
+        }
+
+        .founder-portrait__frame {
+            aspect-ratio: 4 / 5;
+        }
+
+        /* Recognition: less side padding + stacked layout with a proper landscape photo */
+        .proof {
+            padding: 85px 0;
+        }
+
+        .proof__grid {
+            grid-template-columns: 1fr;
+            gap: 40px;
+        }
+
+        .proof__image,
+        .proof__image img {
+            min-height: 0;
+        }
+
+        .proof__image {
+            aspect-ratio: 3 / 2;
+        }
+
+        .proof__image img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+        }
+    }
+
+    @media (max-width: 900px) {
+
+        /* Media cards: photos keep a real aspect ratio instead of a fixed short height */
+        .media-card--featured .media-card__image {
+            height: auto;
+            aspect-ratio: 16 / 10;
+        }
+
+        .media-card__image {
+            height: auto;
+            aspect-ratio: 4 / 3;
+        }
+
+        .media-card__image img {
+            position: absolute;
+            inset: 0;
+        }
+
+        /* President's letter: show the document big and centred */
+        .president-letter__document {
+            width: 100%;
+            max-width: 640px;
+            margin-inline: auto;
+        }
+
+        .president-letter__preview {
+            height: auto;
+            aspect-ratio: 17 / 22;
+        }
+    }
+
+    @media (max-width: 900px) {
+
+        /* tablet portrait: stack, so the founder photo can be big */
+        .founder__grid {
+            grid-template-columns: 1fr;
+            gap: 55px;
+        }
+
+        .founder-portrait {
+            width: min(100%, 540px);
+            max-width: none;
+            padding-right: 18px;
+        }
+
+        .founder__content {
+            max-width: 100%;
+        }
+    }
+
+    @media (max-width: 760px) {
+
+        .founder {
+            padding: 65px 0;
+        }
+    }
+
+    @media (max-width: 600px) {
+
+        .media-card--featured .media-card__image {
+            aspect-ratio: 4 / 3.4;
+        }
+
+        .media-card__image {
+            aspect-ratio: 4 / 3.2;
+        }
+
+        .president-letter__preview {
+            aspect-ratio: 17 / 21;
+        }
+    }
+
+    @media (max-width: 570px) {
+
+        /* use more of the screen width for the founder photo and the recognition photo */
+        .founder .site-container,
+        .proof .site-container {
+            width: calc(100% - 36px);
+        }
+
+        .founder__grid {
+            display: grid;
+            text-align: left;
+        }
+
+        .founder-portrait {
+            padding-right: 12px;
+            padding-bottom: 70px;
+        }
+
+        .founder-portrait__frame {
+            aspect-ratio: 4 / 5;
+            border-radius: 180px 180px 16px 16px;
+        }
+
+        .founder-portrait__caption {
+            width: 80%;
+        }
+
+        .proof__image {
+            aspect-ratio: 4 / 3.6;
+        }
+    }
 </style>
 
 <body>
@@ -5377,7 +5535,7 @@
 
                 <div class="services-grid" id="services"></div>
 
-                <div class="work__footer">
+                <div class="work__footer" data-reveal="up" data-delay="2">
                     <span>Need help finding the right starting point?</span>
 
                     <a class="text-link text-link--light" href="#contact">
@@ -6642,6 +6800,11 @@
                             entry.target.classList.add("is-visible");
 
                             observer.unobserve(entry.target);
+
+                            // remove the stagger delay after the reveal so hover effects stay instant
+                            setTimeout(() => {
+                                entry.target.style.transitionDelay = "";
+                            }, 1300);
 
                         }
 

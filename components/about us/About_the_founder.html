@@ -369,6 +369,10 @@
       padding: 8px 0;
       gap: 8px;
     }
+
+    .nav-dropdown__menu a {
+      width: 100%;
+    }
   }
 
   @media (max-width: 420px) {
@@ -603,6 +607,38 @@
 
     transition: .2s ease;
   }
+
+  /* =========================== ACTIVE PAGE (dropdowns + submenu) ============================== */
+
+/* the button of the dropdown / submenu that contains the current page */
+.nav-dropdown__toggle.active,
+.submenu__toggle.active {
+    background: var(--lavender);
+    color: var(--ink);
+    font-weight: 600;
+}
+
+/* the current page inside the dropdown / submenu */
+.nav-dropdown__menu>a.active,
+.submenu__menu a.active {
+    position: relative;
+    background: var(--lavender-soft);
+    color: var(--coral-dark);
+    font-weight: 700;
+}
+
+.nav-dropdown__menu>a.active::before,
+.submenu__menu a.active::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 3px;
+    height: 55%;
+    border-radius: 3px;
+    background: var(--coral);
+    transform: translateY(-50%);
+}
 
   /* =========================== MOBILE DROPDOWNS ============================== */
 
@@ -2429,34 +2465,38 @@
 
       /* 9. Highlight current page */
 
-      const currentPath =
-        window.location.pathname.replace(/\/+$/, '') || '/';
+      function normalizePath(path) {
+        try { path = decodeURIComponent(path); } catch (e) { }
+        path = path.toLowerCase()
+          .replace(/\/index\.html?$/, '/')
+          .replace(/\.html?$/, '')
+          .replace(/\/+$/, '');
+        return path || '/';
+      }
 
-      nav.querySelectorAll('a.link, .nav-dropdown__menu a, .submenu__menu a')
-        .forEach(function (link) {
+      const currentPath = normalizePath(window.location.pathname);
+      const currentLink = Array.from(
+        nav.querySelectorAll('a.link, .nav-dropdown__menu a, .submenu__menu a')
+      ).find(function (link) {
+        return normalizePath(new URL(link.href, window.location.origin).pathname) === currentPath;
+      });
 
-          const linkPath = new URL(link.href, window.location.origin)
-            .pathname.replace(/\/+$/, '') || '/';
+      if (currentLink) {
+        currentLink.classList.add('active');
+        currentLink.setAttribute('aria-current', 'page');
 
-          if (linkPath === currentPath) {
+        const parentSubmenu = currentLink.closest('.submenu');
+        if (parentSubmenu) {
+          const submenuButton = parentSubmenu.querySelector(':scope > .submenu__toggle');
+          if (submenuButton) submenuButton.classList.add('active');
+        }
 
-            link.classList.add('active');
-            link.setAttribute('aria-current', 'page');
-
-            const parentDropdown = link.closest('.nav-dropdown');
-
-            if (parentDropdown) {
-              const parentButton =
-                parentDropdown.querySelector(':scope > .nav-dropdown__toggle');
-
-              if (parentButton) {
-                parentButton.classList.add('active');
-              }
-            }
-
-          }
-
-        });
+        const parentDropdown = currentLink.closest('.nav-dropdown');
+        if (parentDropdown) {
+          const parentButton = parentDropdown.querySelector(':scope > .nav-dropdown__toggle');
+          if (parentButton) parentButton.classList.add('active');
+        }
+      }
     });
 
 
@@ -2472,6 +2512,9 @@
       }, { threshold: .12, rootMargin: '0px 0px -48px 0px' });
       revealItems.forEach(function (element) { revealObserver.observe(element); });
     }
+
+
+
 
   </script>
 </body>
