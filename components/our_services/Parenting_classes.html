@@ -661,7 +661,8 @@
 
     .nav-dropdown__menu {
       position: static;
-
+      
+      width:auto;
       min-width: 0;
       max-height: none;
       overflow: visible;
@@ -698,20 +699,47 @@
     }
 
     .submenu {
-      margin-top: 5px;
+      border-top: 1px solid var(--line);
+      padding-top: 5px;
     }
 
-    .submenu__toggle {
-      padding: 12px 13px;
-      font-size: .9rem;
-    }
-
+    /* submenu opens INSIDE the list (under its button), not as a floating box on the right */
     .submenu__menu {
-      padding-left: 12px;
+      position: static;
+      display: none;
+
+      width: auto;
+      min-width: 0;
+      margin: 4px 0 6px 12px;
+      padding: 2px 0 2px 12px;
+
+      background: transparent;
+      border: 0;
+      border-left: 2px solid var(--coral);
+      border-radius: 0;
+      box-shadow: none;
+
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+
+      transform: none;
+      transition: none;
+    }
+
+    .submenu.open>.submenu__menu {
+      display: block;
+      transform: none;
     }
 
     .submenu__menu a {
       padding: 11px 12px;
+      border-bottom: 1px solid var(--line);
+      border-radius: 0;
+    }
+
+    .submenu__menu a:last-child {
+      border-bottom: 0;
     }
 
   }
