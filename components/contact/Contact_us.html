@@ -4,7 +4,6 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="icon" type="image/png" sizes="16x16" href="../../../logo2.png">
 
     <title>Contact Us | WAFAA &ndash; Women and Families Ascending Association</title>
     <meta name="description" content="Contact WAFAA. Call our 24/7 support line, email the team, or send us a message. Serving northern New Jersey from Paterson and Wayne.">
@@ -1755,6 +1754,273 @@
         overflow-x: clip;
     }
 
+
+    /* ---------- Brochures ---------- */
+
+    .ct-broch {
+        padding: 96px 0;
+        background: var(--paper);
+    }
+
+    .ct-broch__grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 22px;
+    }
+
+    .ct-bro {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        padding: 30px 28px 28px;
+        border: 1px solid rgba(26, 35, 92, .1);
+        border-radius: 22px;
+        background: var(--cream);
+        transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+    }
+
+    .ct-bro:hover {
+        transform: translateY(-6px);
+        border-color: rgba(242, 93, 77, .4);
+        box-shadow: var(--shadow);
+    }
+
+    .ct-bro__badge {
+        display: grid;
+        place-items: center;
+        width: 62px;
+        height: 62px;
+        margin-bottom: 22px;
+        border-radius: 18px;
+        background: var(--ink);
+        color: #fff;
+        font-family: var(--serif);
+        font-size: 24px;
+        letter-spacing: .02em;
+    }
+
+    .ct-bro:nth-child(2) .ct-bro__badge {
+        background: var(--coral);
+    }
+
+    .ct-bro:nth-child(3) .ct-bro__badge {
+        background: var(--lavender);
+        color: var(--ink);
+    }
+
+    .ct-bro small {
+        display: block;
+        margin-bottom: 6px;
+        color: var(--coral-dark);
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: .15em;
+        text-transform: uppercase;
+    }
+
+    .ct-bro h3 {
+        margin-bottom: 10px;
+        font-family: var(--serif);
+        font-size: 24px;
+        font-weight: 400;
+        letter-spacing: -.02em;
+    }
+
+    .ct-bro p {
+        margin-bottom: 24px;
+        color: var(--ink-soft);
+        font-size: 14.5px;
+        line-height: 1.75;
+    }
+
+    .ct-bro[dir="rtl"] {
+        text-align: right;
+    }
+
+    .ct-bro[dir="rtl"] h3 {
+        font-family: "Segoe UI", Tahoma, "Noto Naskh Arabic", "Geeza Pro", sans-serif;
+        font-weight: 700;
+        letter-spacing: 0;
+    }
+
+    .ct-bro[dir="rtl"] small {
+        letter-spacing: 0;
+    }
+
+    .ct-bro .btn {
+        margin-top: auto;
+        align-self: flex-start;
+        min-height: 48px;
+    }
+
+    .ct-bro[dir="rtl"] .btn {
+        align-self: flex-start;
+        /* start = right edge in RTL */
+    }
+
+    .ct-bro__meta {
+        margin-top: 12px;
+        color: var(--muted);
+        font-size: 12px;
+    }
+
+    /* ---------- Map ---------- */
+
+    .ct-map {
+        padding: 96px 0 100px;
+        background: var(--cream);
+    }
+
+    .ct-map__grid {
+        display: grid;
+        grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+        gap: 56px;
+        align-items: stretch;
+    }
+
+    .ct-map__info {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .ct-locs {
+        display: grid;
+        gap: 12px;
+        margin: 30px 0 26px;
+    }
+
+    .ct-loc {
+        position: relative;
+    }
+
+    .ct-loc input {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        opacity: 0;
+        cursor: pointer;
+    }
+
+    .ct-loc>span {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        padding: 18px 20px;
+        border: 1.5px solid rgba(26, 35, 92, .14);
+        border-radius: 16px;
+        background: #fff;
+        transition: border-color .2s ease, background .2s ease, box-shadow .2s ease;
+    }
+
+    .ct-loc:hover>span {
+        border-color: var(--coral);
+    }
+
+    .ct-loc input:checked+span {
+        border-color: var(--ink);
+        box-shadow: 0 10px 26px rgba(26, 35, 92, .12);
+    }
+
+    .ct-loc input:focus-visible+span {
+        outline: 3px solid var(--coral);
+        outline-offset: 2px;
+    }
+
+    .ct-loc i {
+        flex: none;
+        display: grid;
+        place-items: center;
+        width: 44px;
+        height: 44px;
+        border-radius: 13px;
+        background: var(--lavender-soft);
+        color: var(--coral-dark);
+        font-size: 17px;
+        transition: background .2s ease, color .2s ease;
+    }
+
+    .ct-loc input:checked+span i {
+        background: var(--ink);
+        color: #fff;
+    }
+
+    .ct-loc strong {
+        display: block;
+        font-family: var(--serif);
+        font-size: 20px;
+        font-weight: 400;
+    }
+
+    .ct-loc small {
+        color: var(--muted);
+        font-size: 13px;
+    }
+
+    .ct-map__actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: auto;
+    }
+
+    .ct-map__frame {
+        position: relative;
+        min-height: 460px;
+        overflow: hidden;
+        border: 1px solid rgba(26, 35, 92, .1);
+        border-radius: 26px;
+        background: var(--lavender-soft);
+        box-shadow: var(--shadow);
+    }
+
+    .ct-map__frame iframe {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        border: 0;
+    }
+
+    @media (max-width: 1000px) {
+
+        .ct-broch__grid {
+            grid-template-columns: minmax(0, 1fr);
+        }
+
+        .ct-map__grid {
+            grid-template-columns: minmax(0, 1fr);
+            gap: 36px;
+        }
+
+        .ct-map__frame {
+            min-height: 380px;
+        }
+    }
+
+    @media (max-width: 640px) {
+
+        .ct-broch,
+        .ct-map {
+            padding: 64px 0;
+        }
+
+        .ct-map__frame {
+            min-height: 320px;
+            border-radius: 20px;
+        }
+
+        .ct-map__actions .btn {
+            width: 100%;
+        }
+    }
+
+    .ct-broch,
+    .ct-map {
+        overflow-x: clip;
+    }
+
     /* =========================== END CONTACT PAGE ============================== */
 
 
@@ -2190,13 +2456,13 @@
                                     <a href="/components/our_services/more_services/Senior_care_services.html">
                                         Senior Care Services
                                     </a>
-                                    <a href="/components/our_services/more_services/Senior_care_services.html">
+                                    <a href="/components/our_services/more_services/Anger_management.html">
                                         Anger Management
                                     </a>
-                                    <a href="/components/our_services/more_services/Senior_care_services.html">
+                                    <a href="/components/our_services/more_services/Referrals_for_assistance.html">
                                         Referrals for Assistance
                                     </a>
-                                    <a href="/components/our_services/more_services/Senior_care_services.html">
+                                    <a href="/components/our_services/more_services/Community_service.html">
                                         Community Service
                                     </a>
 
@@ -2505,6 +2771,96 @@
         </section>
 
 
+
+        <!-- ============ BROCHURES ============ -->
+        <section class="ct-broch" id="brochures">
+            <div class="site-container">
+
+                <div class="vsec__head" data-reveal>
+                    <div class="v-eyebrow">Brochures</div>
+                    <h2 class="vtitle">Learn more about <em>WAFAA</em></h2>
+                    <p class="vtext">Download our brochure to share our services with family, friends and neighbors
+                        &mdash; available in English, Arabic and Spanish.</p>
+                </div>
+
+                <div class="ct-broch__grid">
+
+                    <article class="ct-bro" lang="en" data-reveal>
+                        <div class="ct-bro__badge" aria-hidden="true">EN</div>
+                        <small>English</small>
+                        <h3>WAFAA brochure</h3>
+                        <p>Our mission, services and how to reach us &mdash; in English.</p>
+                        <a class="btn btn-accent" href="/assets/Brochure_for_WAFAA.pdf"
+                            target="_blank" rel="noopener"><i class="fa-solid fa-download" aria-hidden="true"></i>
+                            Download brochure</a>
+                    </article>
+
+                    <article class="ct-bro" lang="ar" dir="rtl" data-reveal data-delay="1">
+                        <div class="ct-bro__badge" aria-hidden="true">ع</div>
+                        <small>العربية</small>
+                        <h3>كُتيّب WAFAA</h3>
+                        <p>رسالتنا وخدماتنا وكيفية التواصل معنا &mdash; باللغة العربية.</p>
+                        <a class="btn btn-accent" href="/assets/Arabic_Brochure.pdf"
+                            target="_blank" rel="noopener"><i class="fa-solid fa-download" aria-hidden="true"></i>
+                            تحميل الكُتيّب</a>
+                    </article>
+
+                    <article class="ct-bro" lang="es" data-reveal data-delay="2" id="bro-es">
+                        <div class="ct-bro__badge" aria-hidden="true">ES</div>
+                        <small>Espa&ntilde;ol</small>
+                        <h3>Folleto de WAFAA</h3>
+                        <p>Nuestra misi&oacute;n, nuestros servicios y c&oacute;mo contactarnos &mdash; en espa&ntilde;ol.</p>
+                        <a class="btn btn-accent" href="/assets/Spanish_Brochure_WAFAA.pdf"
+                            target="_blank" rel="noopener"><i class="fa-solid fa-download" aria-hidden="true"></i>
+                            Descargar folleto</a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ============ MAP ============ -->
+        <section class="ct-map" id="map">
+            <div class="site-container ct-map__grid">
+
+                <div class="ct-map__info" data-reveal="left">
+                    <div class="v-eyebrow">Find us</div>
+                    <h2 class="vtitle">Serving <em>northern New Jersey</em></h2>
+                    <p class="vtext">WAFAA is based in Paterson and Wayne and serves families across the region. Choose
+                        a location to see it on the map.</p>
+
+                    <div class="ct-locs" role="radiogroup" aria-label="Choose a location">
+                        <label class="ct-loc">
+                            <input type="radio" name="loc" value="Paterson, NJ" checked>
+                            <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                                <span><strong>Paterson, NJ</strong><small>Passaic County</small></span></span>
+                        </label>
+                        <label class="ct-loc">
+                            <input type="radio" name="loc" value="Wayne, NJ">
+                            <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                                <span><strong>Wayne, NJ</strong><small>Passaic County</small></span></span>
+                        </label>
+                    </div>
+
+                    <div class="ct-map__actions">
+                        <a class="btn btn-accent" id="map-open" target="_blank" rel="noopener"
+                            href="https://www.google.com/maps/search/?api=1&amp;query=Paterson%2C%20NJ"><i
+                                class="fa-solid fa-diamond-turn-right" aria-hidden="true"></i> Get directions</a>
+                        <a class="btn btn-outline" href="tel:9737662406"><i class="fa-solid fa-phone"
+                                aria-hidden="true"></i> Call us first</a>
+                    </div>
+                </div>
+
+                <div class="ct-map__frame" data-reveal="right" data-delay="1">
+                    <iframe id="map-frame" title="Map of WAFAA locations in Paterson and Wayne, New Jersey"
+                        loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                        src="https://www.google.com/maps?q=Paterson%2C%20NJ&amp;z=12&amp;output=embed"></iframe>
+                </div>
+
+            </div>
+        </section>
+
         <!-- ============ MORE WAYS ============ -->
         <section class="ct-more">
             <div class="site-container">
@@ -2598,8 +2954,12 @@
                     <ul>
                         <li><a href="/components/contribute/Visit_paypal.html">Donate</a></li>
                         <li><a href="/components/contribute/Volunteer.html">Volunteer</a></li>
-                        <li><a href="https://www.wafaaorganization.org/pdf/brochure.pdf" target="_blank"
-                                rel="noopener">Brochure ↗</a></li>
+                        <li><a href="/assets/Arabic_Brochure.pdf" target="_blank"
+                                rel="noopener">Arabic Brochure ↗</a></li>
+                        <li><a href="/assets/Brochure_for_WAFAA.pdf" target="_blank"
+                                rel="noopener">English Brochure ↗</a></li>
+                        <li><a href="/assets/Spanish_Brochure_WAFAA.pdf" target="_blank"
+                                rel="noopener">Spanish Brochure ↗</a></li>        
                     </ul>
                 </div>
                 <div>
@@ -3041,6 +3401,20 @@
                 form.querySelector('input[name="kind"][value="' + q + '"]').checked = true;
             }
             applyTab();
+        })();
+
+        /* ---------- Contact page: map switcher ---------- */
+        (function () {
+            const frame = document.getElementById('map-frame');
+            const open = document.getElementById('map-open');
+            if (!frame) return;
+            document.querySelectorAll('input[name="loc"]').forEach(function (r) {
+                r.addEventListener('change', function () {
+                    const q = encodeURIComponent(r.value);
+                    frame.src = 'https://www.google.com/maps?q=' + q + '&z=12&output=embed';
+                    open.href = 'https://www.google.com/maps/search/?api=1&query=' + q;
+                });
+            });
         })();
     </script>
 </body>
