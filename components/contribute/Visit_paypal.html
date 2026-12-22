@@ -1,140 +1,3240 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#171b35" />
-  <meta name="description"
-    content="WAFAA strengthens families and the community through education, connection and practical support across northern New Jersey." />
-  <link rel="stylesheet" href="../../styles.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
-  <title>WAFAA — Stronger families. Safer tomorrows.</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Donate | WAFAA &ndash; Women and Families Ascending Association</title>
+    <meta name="description" content="Donate to WAFAA securely with PayPal. Give once or monthly to support women, families and individuals across Northern New Jersey.">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="WAFAA – Women and Families Ascending Association">
+    <meta property="og:title" content="Donate | WAFAA">
+    <meta property="og:description"
+        content="Your gift supports counseling, housing, food assistance and more for families across Northern New Jersey.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
+<style>
+    /* =========================== VARIABLES ============================== */
+
+    :root {
+        --ink: #1a235c;
+        --ink-soft: #293052;
+        --cream: #f8f5ef;
+        --paper: #fffdf9;
+
+        --lavender: #ded9f5;
+        --lavender-soft: #eeebfb;
+
+        --coral: #f25d4d;
+        --coral-dark: #d94c3e;
+        --peach: #f7c2a8;
+
+        --muted: #77788b;
+        --line: rgba(23, 27, 53, .14);
+
+        --serif: Georgia, "Times New Roman", serif;
+        --sans: Inter, ui-sans-serif, system-ui, sans-serif;
+
+        --radius: 22px;
+        --shadow: 0 14px 40px rgba(23, 27, 53, .10);
+    }
+
+    /* =========================== GLOBAL ============================== */
+
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        background: var(--cream);
+        color: var(--ink);
+        font-family: var(--sans);
+        -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+        color: inherit;
+        text-decoration: none;
+    }
+
+    img {
+        max-width: 100%;
+        display: block;
+    }
+
+    .wrap,
+    .site-container {
+        width: min(1180px, calc(100% - 64px));
+        margin-inline: auto;
+    }
+
+    /* =========================== TOPLINE ============================== */
+
+    .topline {
+        background: var(--coral);
+        color: #fff;
+        font-size: 12px;
+        letter-spacing: .05em;
+        text-transform: uppercase;
+    }
+
+    .topline__inner {
+        min-height: 34px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+    }
+
+    .topline span {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .topline a {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        font-weight: 700;
+        transition: opacity .2s ease;
+    }
+
+    .topline a:hover {
+        opacity: .75;
+    }
+
+    .topline__pulse {
+        width: 7px;
+        height: 7px;
+        display: inline-block;
+        border-radius: 50%;
+        background: #fff;
+        box-shadow: 0 0 0 5px rgba(255, 255, 255, .16);
+    }
+
+    /* =========================== HEADER ============================== */
+
+    header.site {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        background: rgba(248, 245, 239, .94);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        transition: box-shadow .3s ease;
+    }
+
+    header.site.scrolled {
+        box-shadow: 0 8px 24px rgba(23, 27, 53, .10);
+    }
+
+    /* =========================== NAVBAR ============================== */
+
+    .nav {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        padding: 14px 0;
+        transition: padding .3s ease;
+    }
+
+    header.site.scrolled .nav {
+        padding: 8px 0;
+    }
+
+    /* Logo */
+
+    .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        flex-shrink: 0;
+    }
+
+    .brand img {
+        height: 46px;
+        width: auto;
+        border-radius: 8px;
+        transition: height .3s ease;
+    }
+
+    header.site.scrolled .brand img {
+        height: 38px;
+    }
+
+    .brand span {
+        font-family: Fraunces, Georgia, serif;
+        font-weight: 700;
+        font-size: 1.25rem;
+        letter-spacing: .02em;
+        color: var(--ink);
+    }
+
+    .brand small {
+        display: block;
+        font-family: var(--sans);
+        font-weight: 500;
+        font-size: .68rem;
+        letter-spacing: .04em;
+        color: var(--muted);
+        line-height: 1.3;
+    }
+
+    /* Navigation links */
+
+    nav#nav ul {
+        list-style: none;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+    }
+
+    nav#nav a.link {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px 14px;
+        border-radius: 999px;
+        font-weight: 500;
+        font-size: .92rem;
+        color: var(--ink);
+        transition:
+            background .25s ease,
+            color .25s ease,
+            transform .25s ease;
+    }
+
+    nav#nav a.link:hover {
+        background: var(--lavender-soft);
+        color: var(--ink);
+        transform: translateY(-2px);
+    }
+
+    nav#nav a.link.active {
+        background: var(--lavender);
+        color: var(--ink);
+    }
+
+    /* Donate button */
+
+    .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 12px 23px;
+        border-radius: 999px;
+        font-weight: 700;
+        font-size: .92rem;
+        border: 2px solid transparent;
+        transition: all .25s ease;
+        cursor: pointer;
+    }
+
+    .btn-accent {
+        background: var(--coral);
+        color: #fff;
+    }
+
+    .btn-accent:hover {
+        background: var(--coral-dark);
+        transform: translateY(-2px);
+        box-shadow: 0 6px 18px rgba(242, 93, 77, .22);
+    }
+
+    .btn-paypal {
+        background: #1a235c;
+        color: #fff;
+    }
+
+    .btn-paypal:hover {
+        background: var(--ink-soft);
+        transform: translateY(-2px);
+        box-shadow: 0 6px 18px rgba(242, 93, 77, .22);
+    }
+
+    /* Mobile menu button */
+
+    .menu-btn {
+        display: none;
+        background: transparent;
+        color: var(--ink);
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        padding: 9px 12px;
+        font-size: 1.15rem;
+        cursor: pointer;
+        transition: background .2s ease;
+    }
+
+    .menu-btn:hover {
+        background: var(--lavender-soft);
+    }
+
+    /* =========================== MOBILE NAVBAR ============================== */
+
+    @media (max-width: 900px) {
+
+        .wrap,
+        .site-container {
+            width: calc(100% - 40px);
+        }
+
+        .nav {
+            gap: 12px;
+        }
+
+        nav#nav a.link {
+            padding: 9px 10px;
+            font-size: .85rem;
+        }
+
+        .brand span {
+            font-size: 1.1rem;
+        }
+    }
+
+
+    @media (max-width: 870px) {
+
+        .wrap,
+        .site-container {
+            width: calc(100% - 32px);
+        }
+
+        .menu-btn {
+            display: block;
+            position: relative;
+            z-index: 1002;
+        }
+
+        .brand small {
+            display: none;
+        }
+
+        nav#nav {
+            display: block;
+            position: absolute;
+            top: 100%;
+            left: -16px;
+            right: -16px;
+            z-index: 1001;
+
+            padding: 12px 16px 20px;
+            background: var(--paper);
+            border-bottom: 1px solid var(--line);
+            box-shadow: var(--shadow);
+
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+            transform: translateY(-10px);
+
+            transition:
+                opacity .25s ease,
+                transform .25s ease,
+                visibility .25s ease;
+        }
+
+        nav#nav.open {
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+            transform: translateY(0);
+        }
+
+        nav#nav ul {
+            flex-direction: column;
+            align-items: stretch;
+            gap: 8px;
+        }
+
+        nav#nav a.link {
+            display: flex;
+            justify-content: center;
+            width: 100%;
+            padding: 13px;
+            font-size: .95rem;
+        }
+
+        nav#nav .btn {
+            display: flex;
+            width: 100%;
+            margin-top: 5px;
+        }
+
+        .topline__inner {
+            justify-content: center;
+            text-align: center;
+            flex-wrap: wrap;
+            padding: 8px 0;
+            gap: 8px;
+        }
+    }
+
+    @media (max-width: 420px) {
+        .brand img {
+            height: 40px;
+        }
+
+        .brand span {
+            font-size: 1rem;
+        }
+
+        .topline {
+            font-size: 10px;
+        }
+    }
+
+    /* =========================== END NAVBAR ============================== */
+
+    /* Accessibility */
+
+    @media (prefers-reduced-motion: reduce) {
+
+        *,
+        *::before,
+        *::after {
+            scroll-behavior: auto !important;
+            transition-duration: .01ms !important;
+            animation-duration: .01ms !important;
+        }
+    }
+
+
+    /* =========================== DROPDOWN NAVIGATION ============================== */
+
+    .nav-dropdown {
+        position: relative;
+    }
+
+    .nav-dropdown__toggle,
+    .submenu__toggle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+
+        padding: 10px 14px;
+
+        border: none;
+        border-radius: 999px;
+
+        background: transparent;
+        color: var(--ink);
+
+        font-family: var(--sans);
+        font-size: .92rem;
+        font-weight: 500;
+
+        cursor: pointer;
+
+        transition:
+            background .25s ease,
+            color .25s ease;
+    }
+
+    .nav-dropdown__toggle:hover,
+    .nav-dropdown__toggle[aria-expanded="true"] {
+        background: var(--lavender-soft);
+        color: var(--ink);
+    }
+
+    .nav-dropdown__toggle i,
+    .submenu__toggle i {
+        font-size: .75rem;
+        transition: transform .25s ease;
+    }
+
+    .nav-dropdown__toggle[aria-expanded="true"]>i,
+    .submenu__toggle[aria-expanded="true"]>i {
+        transform: rotate(180deg);
+    }
+
+    /* Main dropdown */
+
+    .nav-dropdown__menu {
+        position: absolute;
+        top: calc(100% + 12px);
+        left: 0;
+
+        width: 250px;
+        min-width: 250px;
+        max-height: none;
+
+        overflow: visible;
+
+        padding: 10px;
+
+        background: var(--paper);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        box-shadow: var(--shadow);
+
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+
+        transform: translateY(10px);
+
+        transition:
+            opacity .25s ease,
+            transform .25s ease,
+            visibility .25s ease;
+
+        z-index: 1000;
+    }
+
+    /* Small dropdown arrow */
+
+    .nav-dropdown__menu::before {
+        content: "";
+        position: absolute;
+        top: -7px;
+        left: 24px;
+
+        width: 13px;
+        height: 13px;
+
+        background: var(--paper);
+        border-top: 1px solid var(--line);
+        border-left: 1px solid var(--line);
+
+        transform: rotate(45deg);
+    }
+
+    /* Open dropdown */
+
+    .nav-dropdown.open>.nav-dropdown__menu {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+        transform: translateY(0);
+    }
+
+    /* Dropdown links */
+
+    .nav-dropdown__menu>a {
+        display: block;
+
+        padding: 11px 13px;
+        border-radius: 9px;
+
+        color: var(--ink);
+        font-size: .88rem;
+        font-weight: 500;
+
+
+        transition:
+            background .2s ease,
+            color .2s ease,
+            padding .2s ease;
+    }
+
+    .nav-dropdown__menu>a:hover,
+    .submenu__menu a:hover {
+        background: var(--lavender-soft);
+        color: var(--coral-dark);
+    }
+
+    /* =========================== SUBMENU ============================== */
+
+    .submenu {
+        position: relative;
+        margin-top: 5px;
+        border-top: 1px solid var(--line);
+        padding-top: 5px;
+    }
+
+    .submenu__toggle {
+        width: 100%;
+        justify-content: space-between;
+        padding: 11px 13px;
+        border-radius: 9px;
+        font-size: .88rem;
+    }
+
+    .submenu__toggle:hover,
+    .submenu__toggle[aria-expanded="true"] {
+        background: var(--lavender-soft);
+    }
+
+    .submenu__menu {
+        position: absolute;
+        top: 0;
+        left: calc(100% + 5px);
+
+        width: 230px;
+        min-width: 230px;
+
+        padding: 10px;
+
+        background: var(--paper);
+        border: 1px solid var(--line);
+        box-shadow: var(--shadow);
+        border-radius: 9px;
+
+        display: block;
+
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+
+        transform: translateX(8px);
+        transition: .25s ease;
+
+        z-index: 1002;
+    }
+
+
+    .submenu.open>.submenu__menu {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+        transform: translateX(4px);
+    }
+
+    .submenu__menu a {
+        display: block;
+        padding: 10px 12px;
+        border-radius: 9px;
+
+        color: var(--ink);
+        font-size: .85rem;
+
+        transition: .2s ease;
+    }
+
+    /* =========================== ACTIVE PAGE (dropdowns + submenu) ============================== */
+
+    /* the button of the dropdown / submenu that contains the current page */
+    .nav-dropdown__toggle.active,
+    .submenu__toggle.active {
+        background: var(--lavender);
+        color: var(--ink);
+        font-weight: 600;
+    }
+
+    /* the current page inside the dropdown / submenu */
+    .nav-dropdown__menu>a.active,
+    .submenu__menu a.active {
+        position: relative;
+        background: var(--lavender-soft);
+        color: var(--coral-dark);
+        font-weight: 700;
+    }
+
+    .nav-dropdown__menu>a.active::before,
+    .submenu__menu a.active::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 50%;
+        width: 3px;
+        height: 55%;
+        border-radius: 3px;
+        background: var(--coral);
+        transform: translateY(-50%);
+    }
+
+    /* =========================== MOBILE DROPDOWNS ============================== */
+
+    @media (max-width: 760px) {
+
+        nav#nav {
+            max-height: calc(100vh - 90px);
+            overflow-y: auto;
+        }
+
+        nav#nav ul {
+            align-items: stretch;
+        }
+
+        .nav-dropdown {
+            width: 100%;
+        }
+
+        .nav-dropdown__toggle {
+            width: 100%;
+            justify-content: space-between;
+            padding: 13px 14px;
+            border-radius: 10px;
+            font-size: .95rem;
+        }
+
+        .nav-dropdown__menu {
+            position: static;
+
+            min-width: 0;
+            max-height: none;
+            overflow: visible;
+
+            display: none;
+
+            padding: 5px 0 5px 12px;
+            margin: 0;
+
+            background: transparent;
+            border: none;
+            border-radius: 0;
+            box-shadow: none;
+
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+
+            transform: none;
+            transition: none;
+        }
+
+        .nav-dropdown__menu::before {
+            display: none;
+        }
+
+        .nav-dropdown.open>.nav-dropdown__menu {
+            display: block;
+        }
+
+        .nav-dropdown__menu>a {
+            padding: 11px 13px;
+            font-size: .9rem;
+        }
+
+        .submenu {
+            margin-top: 5px;
+        }
+
+        .submenu__toggle {
+            padding: 12px 13px;
+            font-size: .9rem;
+        }
+
+        .submenu__menu {
+            padding-left: 12px;
+        }
+
+        .submenu__menu a {
+            padding: 11px 12px;
+        }
+
+    }
+
+
+
+    /* Reveal animation remains compatible with the existing observer */
+    [data-reveal] {
+        opacity: 0;
+        transform: translateY(24px);
+        transition: opacity .8s ease, transform .8s cubic-bezier(.2, .8, .2, 1);
+    }
+
+    [data-reveal="left"] {
+        transform: translateX(-30px);
+    }
+
+    [data-reveal="right"] {
+        transform: translateX(30px);
+    }
+
+    [data-reveal].is-visible {
+        opacity: 1;
+        transform: translate(0);
+    }
+
+    [data-delay="1"] {
+        transition-delay: .11s;
+    }
+
+    [data-delay="2"] {
+        transition-delay: .19s;
+    }
+
+    [data-delay="3"] {
+        transition-delay: .27s;
+    }
+
+
+    /* =========================== VOLUNTEER PAGE ============================== */
+
+    html {
+        scroll-padding-top: 96px;
+    }
+
+    .btn-outline {
+        border-color: rgba(26, 35, 92, .25);
+        color: var(--ink);
+    }
+
+    .btn-outline:hover {
+        background: var(--ink);
+        border-color: var(--ink);
+        color: #fff;
+        transform: translateY(-2px);
+    }
+
+    .btn-ghost-light {
+        border-color: rgba(255, 255, 255, .5);
+        color: #fff;
+    }
+
+    .btn-ghost-light:hover {
+        background: #fff;
+        border-color: #fff;
+        color: var(--ink);
+        transform: translateY(-2px);
+    }
+
+    .btn-lg {
+        min-height: 52px;
+        padding: 0 28px;
+        font-size: .88rem;
+    }
+
+    .v-eyebrow {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 16px;
+        color: var(--coral);
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: .16em;
+        text-transform: uppercase;
+    }
+
+    .v-eyebrow::before {
+        content: "";
+        width: 30px;
+        height: 1px;
+        background: var(--coral);
+    }
+
+    /* ---------- Page hero ---------- */
+
+    .page-hero {
+        position: relative;
+        isolation: isolate;
+        overflow: hidden;
+        padding: 40px 0 88px;
+        color: #fff;
+        background:
+            radial-gradient(900px 420px at 88% -8%, rgba(242, 93, 77, .24), transparent 62%),
+            linear-gradient(135deg, #1a235c 0%, #11182f 100%);
+    }
+
+    .page-hero::before {
+        content: "";
+        position: absolute;
+        z-index: -1;
+        width: 560px;
+        height: 560px;
+        right: -190px;
+        bottom: -300px;
+        border: 1px solid rgba(222, 217, 245, .1);
+        border-radius: 50%;
+        box-shadow: 0 0 0 46px rgba(222, 217, 245, .03), 0 0 0 102px rgba(222, 217, 245, .02);
+    }
+
+    .crumbs {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 56px;
+        color: rgba(255, 255, 255, .6);
+        font-size: 12px;
+        letter-spacing: .04em;
+    }
+
+    .crumbs a:hover {
+        color: #fff;
+    }
+
+    .crumbs i {
+        font-size: 9px;
+        opacity: .6;
+    }
+
+    .crumbs [aria-current] {
+        color: var(--peach);
+        font-weight: 600;
+    }
+
+    .page-hero__grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr);
+        gap: 64px;
+        align-items: center;
+    }
+
+    .page-hero .v-eyebrow {
+        color: var(--peach);
+    }
+
+    .page-hero h1 {
+        margin: 0 0 24px;
+        font-family: Fraunces, Georgia, serif;
+        font-size: clamp(42px, 5.4vw, 76px);
+        font-weight: 500;
+        line-height: 1;
+        letter-spacing: -.05em;
+        text-wrap: balance;
+    }
+
+    .page-hero h1 em {
+        color: #f28a78;
+        font-style: italic;
+    }
+
+    .page-hero__lede {
+        max-width: 560px;
+        color: rgba(255, 255, 255, .82);
+        font-size: 17px;
+        line-height: 1.8;
+    }
+
+    .page-hero__actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+        margin-top: 34px;
+    }
+
+    .page-hero__aside {
+        padding: 30px 30px 24px;
+        border: 1px solid rgba(255, 255, 255, .14);
+        border-radius: 22px;
+        background: rgba(255, 255, 255, .05);
+    }
+
+    .page-hero__aside h2 {
+        margin-bottom: 14px;
+        color: var(--peach);
+        font-family: var(--sans);
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: .16em;
+        text-transform: uppercase;
+    }
+
+    .page-hero__aside ol {
+        list-style: none;
+        counter-reset: way;
+    }
+
+    .page-hero__aside li {
+        counter-increment: way;
+        border-top: 1px solid rgba(255, 255, 255, .12);
+    }
+
+    .page-hero__aside li:first-child {
+        border-top: 0;
+    }
+
+    .page-hero__aside a {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        padding: 14px 0;
+        font-size: 15px;
+        font-weight: 500;
+        transition: color .2s ease, transform .2s ease;
+    }
+
+    .page-hero__aside a::before {
+        content: "0" counter(way);
+        color: var(--coral);
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: .12em;
+    }
+
+    .page-hero__aside a i {
+        margin-left: auto;
+        font-size: 12px;
+        color: var(--peach);
+        transition: transform .25s ease;
+    }
+
+    .page-hero__aside a:hover {
+        color: var(--peach);
+    }
+
+    .page-hero__aside a:hover i {
+        transform: translateX(4px);
+    }
+
+    /* ---------- Generic sections ---------- */
+
+    .vsec {
+        padding: 96px 0;
+    }
+
+    .vsec--cream {
+        background: var(--cream);
+    }
+
+    .vsec--paper {
+        background: var(--paper);
+    }
+
+    .vsec--dark {
+        position: relative;
+        overflow: hidden;
+        background: var(--ink);
+        color: #fff;
+    }
+
+    .vsec--lavender {
+        background: var(--lavender-soft);
+    }
+
+    .vsec__head {
+        max-width: 700px;
+        margin-bottom: 48px;
+    }
+
+    .vtitle {
+        font-family: var(--serif);
+        font-size: clamp(32px, 4vw, 54px);
+        font-weight: 400;
+        line-height: 1.08;
+        letter-spacing: -.04em;
+    }
+
+    .vtitle em {
+        color: var(--coral);
+        font-style: italic;
+    }
+
+    .vtext {
+        margin-top: 18px;
+        color: var(--ink-soft);
+        font-size: 16px;
+        line-height: 1.85;
+    }
+
+    .vtext a,
+    .vcard p a {
+        color: var(--coral-dark);
+        font-weight: 600;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+    }
+
+    .vsec--dark .vtext {
+        color: rgba(255, 255, 255, .74);
+    }
+
+    .vsec--dark .vtext a {
+        color: var(--peach);
+    }
+
+    .vsec--dark .v-eyebrow {
+        color: var(--peach);
+    }
+
+
+    /* =========================== DONATE PAGE ============================== */
+
+    .dn-hero {
+        position: relative;
+        isolation: isolate;
+        overflow: hidden;
+        padding: 40px 0 110px;
+        color: #fff;
+        background:
+            radial-gradient(900px 460px at 92% -10%, rgba(242, 93, 77, .26), transparent 62%),
+            linear-gradient(135deg, #1a235c 0%, #11182f 100%);
+    }
+
+    .dn-hero::before {
+        content: "";
+        position: absolute;
+        z-index: -1;
+        width: 620px;
+        height: 620px;
+        left: -260px;
+        bottom: -360px;
+        border: 1px solid rgba(222, 217, 245, .1);
+        border-radius: 50%;
+        box-shadow: 0 0 0 50px rgba(222, 217, 245, .03), 0 0 0 110px rgba(222, 217, 245, .02);
+    }
+
+    .dn-hero .crumbs {
+        margin-bottom: 52px;
+    }
+
+    .dn-hero__grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 480px);
+        gap: 72px;
+        align-items: start;
+    }
+
+    .dn-hero .v-eyebrow {
+        color: var(--peach);
+    }
+
+    .dn-hero h1 {
+        margin: 0 0 24px;
+        font-family: Fraunces, Georgia, serif;
+        font-size: clamp(40px, 5vw, 70px);
+        font-weight: 500;
+        line-height: 1.02;
+        letter-spacing: -.05em;
+        text-wrap: balance;
+    }
+
+    .dn-hero h1 em {
+        color: #f28a78;
+        font-style: italic;
+    }
+
+    .dn-hero__lede {
+        max-width: 540px;
+        color: rgba(255, 255, 255, .82);
+        font-size: 17px;
+        line-height: 1.8;
+    }
+
+    .dn-points {
+        display: grid;
+        gap: 16px;
+        margin-top: 38px;
+        list-style: none;
+    }
+
+    .dn-points li {
+        display: flex;
+        align-items: flex-start;
+        gap: 14px;
+        max-width: 520px;
+        color: rgba(255, 255, 255, .86);
+        font-size: 14.5px;
+        line-height: 1.65;
+    }
+
+    .dn-points i {
+        flex: none;
+        display: grid;
+        place-items: center;
+        width: 36px;
+        height: 36px;
+        border: 1px solid rgba(255, 255, 255, .2);
+        border-radius: 50%;
+        background: rgba(255, 255, 255, .06);
+        color: var(--peach);
+        font-size: 14px;
+    }
+
+    .dn-points strong {
+        display: block;
+        color: #fff;
+        font-weight: 600;
+    }
+
+    /* ---------- Donation card ---------- */
+
+    .dn-card {
+        position: relative;
+        padding: 34px 32px 28px;
+        border-radius: 26px;
+        background: var(--paper);
+        color: var(--ink);
+        box-shadow: 0 30px 70px rgba(5, 8, 25, .38);
+    }
+
+    .dn-card__title {
+        margin-bottom: 4px;
+        font-family: var(--serif);
+        font-size: 28px;
+        font-weight: 400;
+        letter-spacing: -.03em;
+    }
+
+    .dn-card__sub {
+        margin-bottom: 24px;
+        color: var(--muted);
+        font-size: 13.5px;
+        line-height: 1.6;
+    }
+
+    .dn-label {
+        display: block;
+        margin-bottom: 10px;
+        color: var(--ink-soft);
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: .14em;
+        text-transform: uppercase;
+    }
+
+    .dn-card [hidden] {
+        display: none !important;
+    }
+
+    .dn-field {
+        margin-bottom: 22px;
+        padding: 0;
+        border: 0;
+        min-width: 0;
+    }
+
+    /* radio chips (real radio inputs = keyboard + screen-reader friendly) */
+    .dn-choice {
+        position: relative;
+    }
+
+    .dn-choice input {
+        position: absolute;
+        opacity: 0;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        cursor: pointer;
+    }
+
+    .dn-choice span {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        min-height: 52px;
+        padding: 0 10px;
+        border: 1.5px solid rgba(26, 35, 92, .16);
+        border-radius: 14px;
+        background: #fff;
+        color: var(--ink);
+        font-size: 16px;
+        font-weight: 700;
+        transition: border-color .2s ease, background .2s ease, color .2s ease, transform .2s ease, box-shadow .2s ease;
+    }
+
+    .dn-choice:hover span {
+        border-color: var(--coral);
+        transform: translateY(-2px);
+    }
+
+    .dn-choice input:checked+span {
+        border-color: var(--ink);
+        background: var(--ink);
+        color: #fff;
+        box-shadow: 0 8px 20px rgba(26, 35, 92, .22);
+    }
+
+    .dn-choice input:focus-visible+span {
+        outline: 3px solid var(--coral);
+        outline-offset: 2px;
+    }
+
+    .dn-freq {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .dn-freq .dn-choice span {
+        min-height: 46px;
+        font-size: 14px;
+    }
+
+    .dn-amounts {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+    }
+
+    .dn-custom {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        margin-top: 10px;
+        padding: 0 16px;
+        min-height: 54px;
+        border: 1.5px solid rgba(26, 35, 92, .16);
+        border-radius: 14px;
+        background: #fff;
+        transition: border-color .2s ease, box-shadow .2s ease;
+    }
+
+    .dn-custom:focus-within,
+    .dn-custom.is-active {
+        border-color: var(--ink);
+    }
+
+    .dn-custom:focus-within {
+        box-shadow: 0 0 0 3px rgba(242, 93, 77, .25);
+    }
+
+    .dn-custom.has-error {
+        border-color: var(--coral-dark);
+    }
+
+    .dn-custom__cur {
+        color: var(--muted);
+        font-size: 20px;
+        font-weight: 700;
+    }
+
+    .dn-custom input {
+        flex: 1;
+        min-width: 0;
+        border: 0;
+        outline: 0;
+        background: transparent;
+        color: var(--ink);
+        font: 700 20px/1 var(--sans);
+    }
+
+    .dn-custom input::placeholder {
+        color: #a3a5b5;
+        font-weight: 500;
+        font-size: 15px;
+    }
+
+    .dn-custom__code {
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: .1em;
+    }
+
+    .dn-error {
+        min-height: 20px;
+        margin-top: 8px;
+        color: var(--coral-dark);
+        font-size: 13px;
+        font-weight: 600;
+    }
+
+    .dn-summary {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 12px;
+        margin: 4px 0 16px;
+        padding: 14px 0 0;
+        border-top: 1px dashed rgba(26, 35, 92, .2);
+        font-size: 14px;
+        color: var(--ink-soft);
+    }
+
+    .dn-summary strong {
+        font-family: var(--serif);
+        font-size: 30px;
+        font-weight: 400;
+        letter-spacing: -.03em;
+        color: var(--ink);
+    }
+
+    .dn-submit {
+        width: 100%;
+        min-height: 58px;
+        font-size: 1rem;
+        border-radius: 16px;
+    }
+
+    .dn-submit[disabled] {
+        opacity: .55;
+        cursor: not-allowed;
+        transform: none;
+        box-shadow: none;
+    }
+
+    #paypal-button-container {
+        min-height: 58px;
+    }
+
+    .dn-secure {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        margin-top: 16px;
+        color: var(--muted);
+        font-size: 12px;
+        line-height: 1.5;
+        text-align: center;
+    }
+
+    .dn-secure i {
+        color: #3f8a63;
+    }
+
+    /* hosted-button fallback: amount is chosen on PayPal, so hide our picker */
+    [data-mode="hosted"] .dn-picker {
+        display: none;
+    }
+
+    [data-mode="hosted"] .dn-summary {
+        display: none;
+    }
+
+    .dn-hosted-note {
+        display: none;
+        margin-bottom: 18px;
+        padding: 14px 16px;
+        border-radius: 14px;
+        background: var(--lavender-soft);
+        color: var(--ink-soft);
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    [data-mode="hosted"] .dn-hosted-note {
+        display: block;
+    }
+
+    /* thank-you / cancelled states */
+    .dn-state {
+        display: none;
+        text-align: center;
+        padding: 18px 6px 8px;
+    }
+
+    .dn-card.is-done .dn-form {
+        display: none;
+    }
+
+    .dn-card.is-done .dn-state--thanks {
+        display: block;
+    }
+
+    .dn-state__icon {
+        display: grid;
+        place-items: center;
+        width: 72px;
+        height: 72px;
+        margin: 0 auto 20px;
+        border-radius: 50%;
+        background: #e6f3ec;
+        color: #3f8a63;
+        font-size: 30px;
+    }
+
+    .dn-state h2 {
+        margin-bottom: 10px;
+        font-family: var(--serif);
+        font-size: 30px;
+        font-weight: 400;
+        letter-spacing: -.03em;
+    }
+
+    .dn-state p {
+        margin-bottom: 22px;
+        color: var(--ink-soft);
+        font-size: 15px;
+        line-height: 1.75;
+    }
+
+    .dn-state .btn {
+        margin: 4px;
+    }
+
+    .dn-banner {
+        display: none;
+        align-items: flex-start;
+        gap: 10px;
+        margin-bottom: 20px;
+        padding: 13px 15px;
+        border-radius: 12px;
+        background: #fdeeea;
+        color: var(--coral-dark);
+        font-size: 13.5px;
+        font-weight: 600;
+        line-height: 1.5;
+    }
+
+    .dn-banner.is-visible {
+        display: flex;
+    }
+
+    /* ---------- Impact cards ---------- */
+
+    .dn-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 22px;
+    }
+
+    .dn-impact {
+        display: flex;
+        flex-direction: column;
+        padding: 30px 28px 26px;
+        border: 1px solid rgba(26, 35, 92, .1);
+        border-radius: 20px;
+        background: var(--paper);
+        transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+    }
+
+    .dn-impact:hover {
+        transform: translateY(-6px);
+        border-color: rgba(242, 93, 77, .4);
+        box-shadow: var(--shadow);
+    }
+
+    .dn-impact__icon {
+        display: grid;
+        place-items: center;
+        width: 54px;
+        height: 54px;
+        margin-bottom: 22px;
+        border-radius: 16px;
+        background: var(--lavender-soft);
+        color: var(--ink);
+        font-size: 21px;
+    }
+
+    .dn-impact h3 {
+        margin-bottom: 10px;
+        font-family: var(--serif);
+        font-size: 22px;
+        font-weight: 400;
+        letter-spacing: -.02em;
+    }
+
+    .dn-impact p {
+        margin-bottom: 20px;
+        color: var(--ink-soft);
+        font-size: 14.5px;
+        line-height: 1.75;
+    }
+
+    .dn-impact a {
+        margin-top: auto;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        color: var(--coral-dark);
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: .1em;
+        text-transform: uppercase;
+    }
+
+    .dn-impact a i {
+        transition: transform .25s ease;
+    }
+
+    .dn-impact a:hover i {
+        transform: translateX(4px);
+    }
+
+    /* ---------- Trust strip ---------- */
+
+    .dn-trust {
+        padding: 34px 0;
+        border-bottom: 1px solid var(--line);
+        background: var(--paper);
+    }
+
+    .dn-trust__grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 24px;
+    }
+
+    .dn-trust__item {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        font-size: 13.5px;
+        line-height: 1.5;
+        color: var(--ink-soft);
+    }
+
+    .dn-trust__item i {
+        flex: none;
+        color: var(--coral);
+        font-size: 22px;
+    }
+
+    .dn-trust__item strong {
+        display: block;
+        color: var(--ink);
+        font-size: 14px;
+    }
+
+    /* ---------- Other ways ---------- */
+
+    .dn-ways {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 22px;
+    }
+
+    .dn-way {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        padding: 24px;
+        border: 1px solid rgba(26, 35, 92, .1);
+        border-radius: 18px;
+        background: #fff;
+        transition: transform .3s ease, box-shadow .3s ease;
+    }
+
+    .dn-way:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--shadow);
+    }
+
+    .dn-way i.dn-way__icon {
+        flex: none;
+        display: grid;
+        place-items: center;
+        width: 48px;
+        height: 48px;
+        border-radius: 14px;
+        background: var(--lavender);
+        font-size: 19px;
+    }
+
+    .dn-way strong {
+        display: block;
+        margin-bottom: 3px;
+        font-family: var(--serif);
+        font-size: 18px;
+        font-weight: 400;
+    }
+
+    .dn-way span {
+        color: var(--muted);
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    .dn-way .dn-way__arrow {
+        margin-left: auto;
+        color: var(--coral);
+        font-size: 13px;
+    }
+
+    /* ---------- FAQ ---------- */
+
+    .dn-faq {
+        display: grid;
+        grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+        gap: 72px;
+        align-items: start;
+    }
+
+    .dn-faq__list {
+        border-top: 1px solid var(--line);
+    }
+
+    .dn-faq details {
+        border-bottom: 1px solid var(--line);
+    }
+
+    .dn-faq summary {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        padding: 22px 0;
+        cursor: pointer;
+        font-family: var(--serif);
+        font-size: 19px;
+        line-height: 1.35;
+        list-style: none;
+    }
+
+    .dn-faq summary::-webkit-details-marker {
+        display: none;
+    }
+
+    .dn-faq summary::after {
+        content: "+";
+        flex: none;
+        display: grid;
+        place-items: center;
+        width: 32px;
+        height: 32px;
+        border: 1px solid rgba(26, 35, 92, .2);
+        border-radius: 50%;
+        color: var(--coral);
+        font: 400 20px/1 var(--sans);
+        transition: transform .25s ease, background .25s ease;
+    }
+
+    .dn-faq details[open] summary::after {
+        content: "\2212";
+        background: var(--lavender-soft);
+    }
+
+    .dn-faq details p {
+        padding: 0 52px 24px 0;
+        color: var(--ink-soft);
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .dn-faq details a {
+        color: var(--coral-dark);
+        font-weight: 600;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+    }
+
+    /* ---------- Responsive ---------- */
+
+    @media (max-width: 1000px) {
+        .dn-hero__grid {
+            grid-template-columns: minmax(0, 1fr);
+            gap: 48px;
+        }
+
+        .dn-card {
+            width: min(100%, 560px);
+            min-width: 0;
+        }
+
+        .dn-grid,
+        .dn-ways {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .dn-trust__grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .dn-faq {
+            grid-template-columns: minmax(0, 1fr);
+            gap: 36px;
+        }
+    }
+
+    @media (max-width: 640px) {
+        .dn-hero {
+            padding: 28px 0 70px;
+        }
+
+        .dn-hero .crumbs {
+            margin-bottom: 34px;
+        }
+
+        .dn-card {
+            width: 100%;
+            padding: 26px 20px 22px;
+            border-radius: 22px;
+        }
+
+        .dn-amounts {
+            grid-template-columns: repeat(3, 1fr);
+            gap: 8px;
+        }
+
+        .dn-choice span {
+            font-size: 15px;
+        }
+
+        .dn-grid,
+        .dn-ways,
+        .dn-trust__grid {
+            grid-template-columns: minmax(0, 1fr);
+        }
+
+        .dn-faq details p {
+            padding-right: 0;
+        }
+
+        .dn-faq summary {
+            font-size: 17px;
+        }
+    }
+
+    .page-dn,
+    .dn-hero,
+    .vsec {
+        overflow-x: clip;
+    }
+
+    /* =========================== END DONATE PAGE ============================== */
+
+
+    /* =========================== SITE FOOTER============================== */
+
+    .site-footer {
+        --footer-line: rgba(255, 255, 255, .14);
+        background: var(--ink);
+        /* unchanged colour */
+        color: #fff;
+    }
+
+    /* ---- Call-to-action band ---- */
+
+    .site-footer .footer-cta {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 40px;
+        padding: 56px 0 50px;
+        border-bottom: 1px solid var(--footer-line);
+        text-align: left;
+    }
+
+    .footer-cta__eyebrow {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 14px;
+        color: var(--peach);
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: .16em;
+        text-transform: uppercase;
+    }
+
+    .footer-cta__eyebrow::before {
+        content: "";
+        width: 30px;
+        height: 1px;
+        background: var(--coral);
+    }
+
+    .footer-cta h2 {
+        max-width: 640px;
+        font-family: var(--serif);
+        font-size: clamp(26px, 3.2vw, 40px);
+        font-weight: 400;
+        line-height: 1.15;
+        letter-spacing: -.03em;
+    }
+
+    .footer-cta h2 em {
+        color: #f28a78;
+    }
+
+    .footer-cta__actions {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 12px;
+    }
+
+    .footer-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        min-height: 48px;
+        padding: 0 24px;
+        border: 1.5px solid transparent;
+        border-radius: 999px;
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: .02em;
+        white-space: nowrap;
+        transition: background .25s ease, color .25s ease, border-color .25s ease,
+            transform .25s ease, box-shadow .25s ease;
+    }
+
+    .footer-btn:hover {
+        transform: translateY(-2px);
+    }
+
+    .footer-btn--primary {
+        background: var(--coral);
+        color: #fff;
+    }
+
+    .footer-btn--primary:hover {
+        background: var(--coral-dark);
+        box-shadow: 0 8px 22px rgba(242, 93, 77, .3);
+    }
+
+    .footer-btn--outline {
+        border-color: rgba(255, 255, 255, .38);
+        color: #fff;
+    }
+
+    .footer-btn--outline:hover {
+        background: #fff;
+        border-color: #fff;
+        color: var(--ink);
+    }
+
+    /* ---- Main area ---- */
+
+    .site-footer .site-footer__top {
+        display: grid;
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 2fr);
+        gap: 72px;
+        padding: 56px 0 52px;
+        text-align: left;
+    }
+
+    .site-footer .brand--footer {
+        display: inline-flex;
+        align-items: center;
+        gap: 14px;
+    }
+
+    .site-footer .brand--footer img {
+        height: 54px;
+        width: auto;
+    }
+
+    .site-footer .brand--footer .brand__text {
+        display: block;
+        font-size: 1.25rem;
+        line-height: 1.1;
+    }
+
+    .site-footer .brand--footer .brand__text strong {
+        display: block;
+        color: #fff;
+        font-family: Fraunces, Georgia, serif;
+        font-size: 1.35rem;
+        letter-spacing: .03em;
+    }
+
+    .site-footer .brand--footer .brand__text small {
+        margin-top: 4px;
+        color: rgba(255, 255, 255, .6);
+        font-size: .72rem;
+        line-height: 1.35;
+    }
+
+    .footer-brand>p {
+        max-width: 300px;
+        margin: 24px 0 0;
+        color: rgba(255, 255, 255, .62);
+        font-family: var(--serif);
+        font-size: 18px;
+        line-height: 1.4;
+    }
+
+    .footer-social {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 26px;
+    }
+
+    .footer-social a {
+        display: grid;
+        place-items: center;
+        width: 42px;
+        height: 42px;
+        border: 1px solid rgba(255, 255, 255, .24);
+        border-radius: 50%;
+        color: #fff;
+        font-size: 17px;
+        transition: background .25s ease, border-color .25s ease, transform .25s ease;
+    }
+
+    .footer-social a:hover {
+        background: var(--coral);
+        border-color: var(--coral);
+        transform: translateY(-3px);
+    }
+
+    .site-footer .footer-links {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 40px;
+    }
+
+    .footer-links h3 {
+        margin-bottom: 20px;
+        color: var(--peach);
+        font-family: var(--sans);
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: .14em;
+        text-transform: uppercase;
+    }
+
+    .footer-links ul {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        list-style: none;
+    }
+
+    .footer-links a,
+    .footer-links li>span {
+        color: rgba(255, 255, 255, .72);
+        font-size: 14px;
+        line-height: 1.5;
+        overflow-wrap: anywhere;
+        transition: color .2s ease;
+    }
+
+    .footer-links a:hover {
+        color: #fff;
+    }
+
+    .footer-links ul:not(.footer-contact) a {
+        display: inline-block;
+        transition: color .2s ease, transform .2s ease;
+    }
+
+    .footer-links ul:not(.footer-contact) a:hover {
+        transform: translateX(4px);
+    }
+
+    .footer-contact li {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .footer-contact i {
+        flex: none;
+        width: 16px;
+        margin-top: 4px;
+        color: var(--coral);
+        font-size: 13px;
+        text-align: center;
+    }
+
+    /* ---- Bottom bar ---- */
+
+    .site-footer .site-footer__bottom {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px 24px;
+        padding: 20px 0 24px;
+        border-top: 1px solid var(--footer-line);
+        color: rgba(255, 255, 255, .5);
+        font-size: 12px;
+        letter-spacing: .02em;
+        text-align: left;
+    }
+
+    .footer-top-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        color: var(--peach);
+        font-size: 12px;
+        font-weight: 700;
+        transition: color .2s ease;
+    }
+
+    .footer-top-btn span {
+        display: grid;
+        place-items: center;
+        width: 36px;
+        height: 36px;
+        border: 1px solid rgba(255, 255, 255, .26);
+        border-radius: 50%;
+        color: #fff;
+        font-size: 12px;
+        transition: background .25s ease, border-color .25s ease, transform .25s ease;
+    }
+
+    .footer-top-btn:hover {
+        color: #fff;
+    }
+
+    .footer-top-btn:hover span {
+        background: var(--coral);
+        border-color: var(--coral);
+        transform: translateY(-3px);
+    }
+
+    /* ------------- Responsive Footer ----------------- */
+
+    @media (max-width: 1000px) {
+        .site-footer .footer-cta {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 28px;
+        }
+
+        .footer-cta__actions {
+            justify-content: flex-start;
+        }
+
+        .site-footer .site-footer__top {
+            grid-template-columns: 1fr;
+            gap: 44px;
+        }
+    }
+
+    @media (max-width: 640px) {
+        .site-footer .footer-cta {
+            padding: 44px 0 40px;
+        }
+
+        .footer-cta__actions {
+            width: 100%;
+            flex-direction: column;
+        }
+
+        .footer-btn {
+            width: 100%;
+        }
+
+        .site-footer .site-footer__top {
+            padding: 44px 0 40px;
+        }
+
+        .site-footer .footer-links {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 36px 24px;
+        }
+
+        .footer-links>div:last-child {
+            grid-column: 1 / -1;
+        }
+
+        .site-footer .site-footer__bottom {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+    }
+
+    @media (max-width: 380px) {
+        .site-footer .footer-links {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    /* =========================== END FOOTER============================== */
+</style>
 </head>
 
-<body>
+<body id="top">
     <div class="topline">
-      <div class="site-container topline__inner"><span><span class="topline__pulse"></span></i> Available 24 hours / 7
-          days
-          a week</span><a href="tel:9737662406">Call for immediate support ↗</a></div>
+    <div class="site-container topline__inner">
+      <span>
+        <span class="topline__pulse"></span>
+        </i> Available 24 hours
+        / 7 days a week</span>
+      <a href="tel:9737662406">Call for immediate support <i class="fa-solid fa-phone"></i></a>
     </div>
-    
-    <header class="site-header">
-      <div class="site-container site-header__inner">
-        <a class="brand" href="#top">
-          <span class="brand__mark">
-            <img src="../../assets/wafaa-logo.png" alt="" />
-          </span>
-          <span class="brand__text">
-            <strong>WAFAA</strong>
-            <small>Women &amp; Families<br />Ascending Association</small>
-          </span></a>
-        <nav class="site-nav" id="site-nav">
-          <a href="/">Home</a>
+  </div>
+    <header class="site">
+        <div class="wrap nav">
 
-          <div class="nav-dropdown">    
-            <button class="nav-dropdown__toggle" aria-expanded="false">
-              Our Services <span class="dropdown-arrow">⌄</span>
+            <!-- WAFAA Logo -->
+            <a class="brand" href="/" aria-label="WAFAA home">
+                <img src="../../logo.png" alt="WAFAA logo">
+            </a>
+
+            <!-- Mobile Menu Button -->
+            <button class="menu-btn" id="menu-btn" type="button" aria-label="Open navigation menu" aria-controls="nav"
+                aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
             </button>
-            <div class="nav-dropdown__menu">
-              <a href="/components/our_services/Parenting_classes.html">Parenting Classes</a>
-              <a href="/components/our_services/Insurance_assistance.html">Insurance Assistance</a>
-              <a href="/components/our_services/Counseling_sessions.html">Counseling Sessions</a>
-              <a href="/components/our_services/Crisis_intervention_therapy.html">Crisis Intervention Therapy</a>
-              <a href="/components/our_services/Emergency_housing.html">Emergency Housing</a>
-              <a href="/components/our_services/Food_pantry_shelter.html">Food Pantry & Shelter</a>
-              <a href="/components/our_services/Immigration_services.html">Immigration Services</a>
-              <a href="/components/our_services/Legal_assistance.html">Legal Assistance</a>
-              <a href="/components/our_services/Notary_public.html">Notary Public</a>
-              
-              
-              <div class="submenu">
-                <button class="submenu__toggle" aria-expanded="false">
-                  More Services
-                  <span class="submenu-arrow">›</span>
-                </button>
-              
-                <div class="submenu__menu">
-                  <a href="/components/our_services/more_services/Senior_care_services.html">Senior Care Services</a>
-                  <a href="/components/our_services/more_services/More_services.html">Other Services</a>
-                </div>
-              </div>
-            </div>
-          </div>
 
+            <!-- Main Navigation -->
+            <nav id="nav" aria-label="Main navigation">
+                <ul>
+                    <!-- Home -->
+                    <li>
+                        <a class="link" href="/">
+                            Home
+                        </a>
+                    </li>
 
-          <div class="nav-dropdown">    
-            <button class="nav-dropdown__toggle" aria-expanded="false">
-              About Us <span class="dropdown-arrow">⌄</span>
-            </button>
-            <div class="nav-dropdown__menu">
-              <a href="../about us/Our_history.html">Our History</a>
-              <a href="">About The Founder</a>
-              <a href="">Our Supporters</a>
-              <a href="">Partnerships</a>
-              <a href="">Client Testimory</a>
-              <a href="">Our Work</a>
-            </div>
-          </div>>
+                    <!-- Our Services Dropdown -->
+                    <li class="nav-dropdown">
+                        <button class="nav-dropdown__toggle" type="button" aria-expanded="false">
+                            Our Services
+                            <i class="fa-solid fa-angle-down"></i>
+                        </button>
 
+                        <div class="nav-dropdown__menu">
 
-          <div class="nav-dropdown">    
-            <button class="nav-dropdown__toggle" aria-expanded="false">
-              Contribute <span class="dropdown-arrow">⌄</span>
-            </button>
-            <div class="nav-dropdown__menu">
-              <a href="#programs">Visit Paypal</a>
-              <a href="#education">Volunteer</a>
-            </div>
-          </div>
-    
-    
-          <div class="nav-dropdown">    
-            <button class="nav-dropdown__toggle" aria-expanded="false">
-              Contact <span class="dropdown-arrow">⌄</span>
-            </button>
-            <div class="nav-dropdown__menu">
-              <a href="#programs">Contact Us</a>
-              <a href="#education">Client Intake Application</a>
-              <a href="#women">Membership Application</a>
-            </div>
-          </div>
+                            <a href="/components/our_services/Parenting_classes.html">
+                                Parenting Classes
+                            </a>
+                            <a href="/components/our_services/Bill_insurance_assistance.html">
+                                Insurance Assistance
+                            </a>
+                            <a href="/components/our_services/Counseling_sessions.html">
+                                Counseling Sessions
+                            </a>
+                            <a href="/components/our_services/Crisis_intervention_therapy.html">
+                                Crisis Intervention Therapy
+                            </a>
+                            <a href="/components/our_services/Emergency_housing.html">
+                                Emergency Housing
+                            </a>
+                            <a href="/components/our_services/Food_pantry_shelter.html">
+                                Food Pantry &amp; Shelter
+                            </a>
+                            <a href="/components/our_services/Immigration_services.html">
+                                Immigration Services
+                            </a>
+                            <a href="/components/our_services/Legal_assistance.html">
+                                Legal Assistance
+                            </a>
+                            <a href="/components/our_services/Notary_public.html">
+                                Notary Public
+                            </a>
+                            <!-- Nested More Services -->
+                            <div class="submenu">
 
+                                <button class="submenu__toggle" type="button" aria-expanded="false">
+                                    More Services
+                                    <i class="fa-solid fa-angle-right"></i>
+                                </button>
 
-          <a class="button button--small button-nav" href="#support">Support WAFAA ↗</a>
-        </nav>
-        <button class="menu-toggle" id="menu-toggle" aria-label="Open menu">☰</button>
-      </div>
+                                <div class="submenu__menu">
+
+                                    <a href="/components/our_services/more_services/Senior_care_services.html">
+                                        Senior Care Services
+                                    </a>
+                                    <a href="/components/our_services/more_services/Senior_care_services.html">
+                                        Anger Management
+                                    </a>
+                                    <a href="/components/our_services/more_services/Senior_care_services.html">
+                                        Referrals for Assistance
+                                    </a>
+                                    <a href="/components/our_services/more_services/Senior_care_services.html">
+                                        Community Service
+                                    </a>
+
+                                    <a href="/components/our_services/more_services/More_services.html">
+                                        More Services &amp; Workshops
+                                    </a>
+
+                                </div>
+                            </div>
+
+                        </div>
+                    </li>
+
+                    <!-- About Us Dropdown -->
+                    <li class="nav-dropdown">
+
+                        <button class="nav-dropdown__toggle" type="button" aria-expanded="false">
+                            About Us
+                            <i class="fa-solid fa-angle-down"></i>
+                        </button>
+
+                        <div class="nav-dropdown__menu">
+
+                            <a href="/components/about%20us/Our_history.html">
+                                Our History
+                            </a>
+
+                            <a href="/components/about%20us/About_the_founder.html">
+                                About The Founder
+                            </a>
+
+                            <a href="/components/about%20us/Our_supporters.html">
+                                Our Supporters
+                            </a>
+
+                            <a href="/components/about%20us/Partnerships.html">
+                                Partnerships
+                            </a>
+
+                            <a href="/components/about%20us/Client_testimory.html">
+                                Client Testimony
+                            </a>
+
+                            <a href="/components/about%20us/Our_work.html">
+                                Our Work
+                            </a>
+
+                        </div>
+                    </li>
+
+                    <!-- Contribute Dropdown -->
+                    <li class="nav-dropdown">
+
+                        <button class="nav-dropdown__toggle" type="button" aria-expanded="false">
+                            Contribute
+                            <i class="fa-solid fa-angle-down"></i>
+                        </button>
+
+                        <div class="nav-dropdown__menu">
+
+                            <a href="/components/contribute/Visit_paypal.html">
+                                Visit PayPal
+                            </a>
+
+                            <a href="/components/contribute/Volunteer.html">
+                                Volunteer
+                            </a>
+
+                        </div>
+                    </li>
+
+                    <!-- Contact Dropdown -->
+                    <li class="nav-dropdown">
+
+                        <button class="nav-dropdown__toggle" type="button" aria-expanded="false">
+                            Contact
+                            <i class="fa-solid fa-angle-down"></i>
+                        </button>
+
+                        <div class="nav-dropdown__menu">
+
+                            <a href="/components/contact/Contact_us.html">
+                                Contact Us
+                            </a>
+
+                            <a href="/components/contact/Client_intake.html">
+                                Client Intake Application
+                            </a>
+
+                            <a href="/components/contact/Membership_application.html">
+                                Membership Application
+                            </a>
+
+                        </div>
+                    </li>
+
+                    <!-- Support -->
+                    <li>
+                        <a class="btn btn-accent" href="#donate">
+                            Donate
+                        </a>
+                    </li>
+
+                </ul>
+            </nav>
+
+        </div>
     </header>
 
 
-    <h1>paypal Page</h1>
+    <main class="page-dn">
+
+        <!-- ============ HERO + DONATION CARD ============ -->
+        <section class="dn-hero">
+            <div class="site-container">
+
+                <nav class="crumbs" aria-label="Breadcrumb">
+                    <a href="/">Home</a>
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                    <span>Contribute</span>
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                    <span aria-current="page">Donate</span>
+                </nav>
+
+                <div class="dn-hero__grid">
+
+                    <div data-reveal>
+                        <div class="v-eyebrow">Contribute</div>
+                        <h1>Give hope, <em>change a family&rsquo;s story</em></h1>
+                        <p class="dn-hero__lede">Your donation helps WAFAA provide counseling, housing support, food
+                            assistance and more to women, families and individuals across Northern New Jersey.</p>
+
+                        <ul class="dn-points">
+                            <li>
+                                <i class="fa-solid fa-lock" aria-hidden="true"></i>
+                                <span><strong>Secure checkout</strong>Powered by PayPal &mdash; pay with PayPal or a
+                                    debit / credit card.</span>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-rotate" aria-hidden="true"></i>
+                                <span><strong>Every gift counts</strong>Give once or every month, in any amount that
+                                    feels right for you.</span>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-envelope-circle-check" aria-hidden="true"></i>
+                                <span><strong>Instant receipt</strong>PayPal emails you a receipt for your records
+                                    right after your gift.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- ---------- Donation card ---------- -->
+                    <div class="dn-card" id="donate" data-mode="hosted" data-reveal="right" data-delay="1">
+
+                        <form class="dn-form" id="donation-form" novalidate>
+
+                            <h2 class="dn-card__title">Make a donation</h2>
+                            <p class="dn-card__sub">Choose your gift, then complete it securely on PayPal.</p>
+
+                            <div class="dn-banner" id="dn-banner" role="alert">
+                                <i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i>
+                                <span id="dn-banner-text"></span>
+                            </div>
+
+                            <p class="dn-hosted-note">
+                                You&rsquo;ll choose your amount on PayPal&rsquo;s secure donation page.
+                            </p>
+
+                            <div class="dn-picker">
+
+                                <fieldset class="dn-field" id="dn-freq-field">
+                                    <legend class="dn-label">Frequency</legend>
+                                    <div class="dn-freq">
+                                        <label class="dn-choice">
+                                            <input type="radio" name="freq" value="once" checked>
+                                            <span>One-time</span>
+                                        </label>
+                                        <label class="dn-choice">
+                                            <input type="radio" name="freq" value="monthly">
+                                            <span><i class="fa-solid fa-heart" aria-hidden="true"></i> Monthly</span>
+                                        </label>
+                                    </div>
+                                </fieldset>
+
+                                <fieldset class="dn-field">
+                                    <legend class="dn-label">Amount (USD)</legend>
+                                    <div class="dn-amounts">
+                                        <label class="dn-choice"><input type="radio" name="amount" value="10"><span>$10</span></label>
+                                        <label class="dn-choice"><input type="radio" name="amount" value="25" checked><span>$25</span></label>
+                                        <label class="dn-choice"><input type="radio" name="amount" value="50"><span>$50</span></label>
+                                        <label class="dn-choice"><input type="radio" name="amount" value="100"><span>$100</span></label>
+                                        <label class="dn-choice"><input type="radio" name="amount" value="250"><span>$250</span></label>
+                                        <label class="dn-choice"><input type="radio" name="amount" value="500"><span>$500</span></label>
+                                    </div>
+
+                                    <div class="dn-custom" id="dn-custom">
+                                        <span class="dn-custom__cur" aria-hidden="true">$</span>
+                                        <input type="text" id="dn-custom-input" inputmode="decimal" autocomplete="off"
+                                            placeholder="Other amount" aria-label="Other amount in US dollars"
+                                            aria-describedby="dn-error">
+                                        <span class="dn-custom__code" aria-hidden="true">USD</span>
+                                    </div>
+                                    <div class="dn-error" id="dn-error" aria-live="polite"></div>
+                                </fieldset>
+
+                            </div>
+
+                            <div class="dn-summary">
+                                <span id="dn-summary-label">Your one-time gift</span>
+                                <strong id="dn-summary-amount">$25.00</strong>
+                            </div>
+
+                            <!-- Smart Buttons render here when a PayPal Client ID is configured -->
+                            <div id="paypal-button-container" hidden></div>
+
+                            <button class="btn btn-accent dn-submit" id="dn-submit" type="submit">
+                                <i class="fa-brands fa-paypal" aria-hidden="true"></i>
+                                <span id="dn-submit-label">Donate with PayPal</span>
+                            </button>
+
+                            <p class="dn-secure">
+                                <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+                                <span>Payments are processed securely by PayPal. WAFAA never sees or stores your card
+                                    details.</span>
+                            </p>
+                        </form>
+
+                        <!-- Thank-you state -->
+                        <div class="dn-state dn-state--thanks" role="status" aria-live="polite" tabindex="-1" id="dn-thanks">
+                            <div class="dn-state__icon"><i class="fa-solid fa-heart" aria-hidden="true"></i></div>
+                            <h2>Thank you<span id="dn-donor"></span>!</h2>
+                            <p id="dn-thanks-text">Your generosity helps women and families in our community move
+                                forward. PayPal has emailed you a receipt for your records.</p>
+                            <a class="btn btn-accent" href="/">Back to home</a>
+                            <a class="btn btn-outline" href="/components/contribute/Volunteer.html">Other ways to help</a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ============ TRUST STRIP ============ -->
+        <section class="dn-trust" aria-label="Why donate with confidence">
+            <div class="site-container dn-trust__grid">
+                <div class="dn-trust__item" data-reveal>
+                    <i class="fa-solid fa-lock" aria-hidden="true"></i>
+                    <span><strong>Secure checkout</strong>Handled by PayPal</span>
+                </div>
+                <div class="dn-trust__item" data-reveal data-delay="1">
+                    <i class="fa-solid fa-receipt" aria-hidden="true"></i>
+                    <span><strong>Receipt by email</strong>Sent by PayPal after your gift</span>
+                </div>
+                <div class="dn-trust__item" data-reveal data-delay="2">
+                    <i class="fa-solid fa-calendar-xmark" aria-hidden="true"></i>
+                    <span><strong>Cancel monthly gifts</strong>Anytime, from your PayPal account</span>
+                </div>
+                <div class="dn-trust__item" data-reveal data-delay="3">
+                    <i class="fa-solid fa-building-columns" aria-hidden="true"></i>
+                    <span><strong>Nonprofit organization</strong>EIN 46-2711683</span>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ============ WHAT YOUR GIFT SUPPORTS ============ -->
+        <section class="vsec vsec--cream" id="impact">
+            <div class="site-container">
+
+                <div class="vsec__head" data-reveal>
+                    <div class="v-eyebrow">Where your gift goes</div>
+                    <h2 class="vtitle">Support that reaches <em>real families</em></h2>
+                    <p class="vtext">Your donation helps keep WAFAA&rsquo;s programs open to the women, families and
+                        individuals who need them.</p>
+                </div>
+
+                <div class="dn-grid">
+
+                    <article class="dn-impact" data-reveal>
+                        <div class="dn-impact__icon"><i class="fa-solid fa-comments" aria-hidden="true"></i></div>
+                        <h3>Counseling &amp; crisis support</h3>
+                        <p>Caring, confidential support for people facing hard moments, abuse, or a crisis at home.</p>
+                        <a href="/components/our_services/Counseling_sessions.html">Learn more <i
+                                class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </article>
+
+                    <article class="dn-impact" data-reveal data-delay="1">
+                        <div class="dn-impact__icon"><i class="fa-solid fa-house-chimney-user" aria-hidden="true"></i>
+                        </div>
+                        <h3>Emergency housing</h3>
+                        <p>Help for families who need a safe place to stay while they get back on their feet.</p>
+                        <a href="/components/our_services/Emergency_housing.html">Learn more <i
+                                class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </article>
+
+                    <article class="dn-impact" data-reveal data-delay="2">
+                        <div class="dn-impact__icon"><i class="fa-solid fa-bowl-food" aria-hidden="true"></i></div>
+                        <h3>Food pantry &amp; shelter</h3>
+                        <p>Groceries and essentials for neighbors who are struggling to put food on the table.</p>
+                        <a href="/components/our_services/Food_pantry_shelter.html">Learn more <i
+                                class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </article>
+
+                    <article class="dn-impact" data-reveal>
+                        <div class="dn-impact__icon"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i></div>
+                        <h3>Immigration &amp; legal help</h3>
+                        <p>Guidance with immigration, legal questions and paperwork, so no one has to face it alone.
+                        </p>
+                        <a href="/components/our_services/Immigration_services.html">Learn more <i
+                                class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </article>
+
+                    <article class="dn-impact" data-reveal data-delay="1">
+                        <div class="dn-impact__icon"><i class="fa-solid fa-children" aria-hidden="true"></i></div>
+                        <h3>Parenting classes</h3>
+                        <p>Practical tools and community for parents who want to raise strong, healthy families.</p>
+                        <a href="/components/our_services/Parenting_classes.html">Learn more <i
+                                class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </article>
+
+                    <article class="dn-impact" data-reveal data-delay="2">
+                        <div class="dn-impact__icon"><i class="fa-solid fa-file-invoice-dollar" aria-hidden="true"></i>
+                        </div>
+                        <h3>Bill &amp; insurance assistance</h3>
+                        <p>Help understanding bills, benefits and insurance, and getting the support families are due.
+                        </p>
+                        <a href="/components/our_services/Bill_insurance_assistance.html">Learn more <i
+                                class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ============ OTHER WAYS TO GIVE ============ -->
+        <section class="vsec vsec--lavender">
+            <div class="site-container">
+
+                <div class="vsec__head" data-reveal>
+                    <div class="v-eyebrow">More ways to give</div>
+                    <h2 class="vtitle">Not ready to donate? <em>You can still help.</em></h2>
+                </div>
+
+                <div class="dn-ways">
+                    <a class="dn-way" href="/components/contribute/Volunteer.html" data-reveal>
+                        <i class="dn-way__icon fa-solid fa-hand-holding-heart" aria-hidden="true"></i>
+                        <div><strong>Volunteer</strong><span>Give your time and your voice.</span></div>
+                        <i class="dn-way__arrow fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                    <a class="dn-way" href="/components/contact/Membership_application.html" data-reveal data-delay="1">
+                        <i class="dn-way__icon fa-solid fa-id-card" aria-hidden="true"></i>
+                        <div><strong>Become a member</strong><span>Join the WAFAA community.</span></div>
+                        <i class="dn-way__arrow fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                    <a class="dn-way" href="/components/contribute/Volunteer.html#items" data-reveal data-delay="2">
+                        <i class="dn-way__icon fa-solid fa-box-open" aria-hidden="true"></i>
+                        <div><strong>Donate items</strong><span>See what we gratefully accept.</span></div>
+                        <i class="dn-way__arrow fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ============ FAQ ============ -->
+        <section class="vsec vsec--paper" id="faq">
+            <div class="site-container dn-faq">
+
+                <div data-reveal>
+                    <div class="v-eyebrow">Questions</div>
+                    <h2 class="vtitle">Giving, <em>explained</em></h2>
+                    <p class="vtext">Anything else you&rsquo;d like to know? Call us at <a
+                            href="tel:9737662406">973&nbsp;&ndash;&nbsp;766&nbsp;&ndash;&nbsp;2406</a> or write to <a
+                            href="mailto:wafaa@wafaaorganization.org">wafaa@wafaaorganization.org</a>.</p>
+                </div>
+
+                <div class="dn-faq__list" data-reveal data-delay="1">
+                    <details>
+                        <summary>Is my donation secure?</summary>
+                        <p>Yes. Your payment is completed on PayPal&rsquo;s secure checkout. WAFAA never sees or stores
+                            your card or bank details.</p>
+                    </details>
+                    <details>
+                        <summary>Do I need a PayPal account?</summary>
+                        <p>You can pay with your PayPal balance or, where it is offered at checkout, with a debit or
+                            credit card. The options shown depend on your country and PayPal.</p>
+                    </details>
+                    <details>
+                        <summary>Will I get a receipt? Is my gift tax-deductible?</summary>
+                        <p>PayPal emails you a receipt for every donation &mdash; please keep it for your records.
+                            WAFAA is a nonprofit organization (EIN 46-2711683). For questions about deductibility,
+                            please check with your tax advisor.</p>
+                    </details>
+                    <details>
+                        <summary>How do I change or cancel a monthly donation?</summary>
+                        <p>Log in to PayPal, open <strong>Settings &rarr; Payments &rarr; Manage automatic
+                                payments</strong>, choose WAFAA and cancel or update it. You can also email us and we
+                            will help.</p>
+                    </details>
+                    <details>
+                        <summary>Can I give by another method or donate items?</summary>
+                        <p>Absolutely. Please <a href="/components/contact/Contact_us.html">contact us</a>, or see
+                            the <a href="/components/contribute/Volunteer.html#items">items we accept</a> on the
+                            volunteer page.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
 
 
     <footer class="site-footer">
-        <div class="site-container site-footer__top">
-            <div class="footer-brand"><a class="brand brand--footer" href="#top"><span class="brand__mark"><img
-                    src="../../assets/wafaa-logo.png" alt="" /></span><span
-                class="brand__text"><strong>WAFAA</strong><small>Women &amp; Families<br />Ascending
-                    Association</small></span></a>
-            <p>Strengthening families. Building connection. Making room for the next right step.</p>
+
+        <!-- Call to action -->
+        <div class="site-container footer-cta">
+            <div class="footer-cta__text">
+                <div class="footer-cta__eyebrow">We're here for you</div>
+                <h2>Need support today, <em>or want to help another family?</em></h2>
             </div>
-            <div class="footer-links">
-            <div><span>Explore</span><a href="#work">Our work</a><a href="#about">Who we are</a><a
-                href="#programs">Programs</a></div>
-            <div><span>Get involved</span><a href="#support">Donate</a><a href="#contact"
-                data-form-kind="volunteer">Volunteer</a><a href="https://www.wafaaorganization.org/pdf/brochure.pdf"
-                target="_blank">Brochure ↗</a></div>
-            <div><span>Contact</span><a href="tel:9737662406">973 – 766 – 2406</a><a
-                href="mailto:wafaa@wafaaorganization.org">wafaa@wafaaorganization.org</a><span>Paterson &amp; Wayne,
-                NJ</span></div>
+            <div class="footer-cta__actions">
+                <a class="footer-btn footer-btn--primary" href="/components/contact/Client_intake.html"><i class="fa-solid fa-hand-holding-heart"
+                        aria-hidden="true"></i> Get help now</a>
+                <a class="footer-btn footer-btn--outline" href="#donate"><i class="fa-solid fa-heart"
+                        aria-hidden="true"></i> Donate</a>
+                <a class="footer-btn footer-btn--outline" href="tel:9737662406"><i class="fa-solid fa-phone"
+                        aria-hidden="true"></i> Call us</a>
             </div>
         </div>
-        <div class="site-container site-footer__bottom"><span>© 2026 Women And Families Ascending
-            Association</span><span>Content adapted from WAFAA’s published information</span><a href="#top">Back to top
-            ↗</a></div>
+
+        <!-- Brand + links -->
+        <div class="site-container site-footer__top">
+            <div class="footer-brand">
+                <a class="brand brand--footer" href="#top"><span class="brand__mark"><img src="../../logo2.png"
+                            alt="WAFAA logo" /></span><span class="brand__text"><strong>WAFAA</strong><small>Women
+                            &amp; Families<br />Ascending Association</small></span></a>
+                <p>Strengthening families. Building connection. Making room for the next right step.</p>
+
+                <div class="footer-social" aria-label="WAFAA on social media">
+                    <a href="https://www.facebook.com/WomenandFamilyAscendingAssociation" target="_blank"
+                        rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/wafaaorganization/" target="_blank" rel="noopener"
+                        aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.youtube.com/@wafaasaad5965" target="_blank" rel="noopener"
+                        aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="https://www.snapchat.com/@wafaaorg" target="_blank" rel="noopener" aria-label="Snapchat"><i class="fa-brands fa-snapchat"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <div>
+                    <h3>Explore</h3>
+                    <ul>
+                        <li><a href="/#work">Our work</a></li>
+                        <li><a href="/#founder">Who we are</a></li>
+                        <li><a href="/#our-services">Programs</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Get involved</h3>
+                    <ul>
+                        <li><a href="#donate" aria-current="page">Donate</a></li>
+                        <li><a href="/components/contribute/Volunteer.html">Volunteer</a></li>
+                        <li><a href="https://www.wafaaorganization.org/pdf/brochure.pdf" target="_blank"
+                                rel="noopener">Brochure ↗</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Contact</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:9737662406">973 – 766 –
+                                2406</a></li>
+                        <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><a
+                                href="mailto:wafaa@wafaaorganization.org">wafaa@wafaaorganization.org</a></li>
+                        <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Paterson &amp; Wayne,
+                                NJ</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom bar -->
+        <div class="site-container site-footer__bottom">
+            <span>© <span id="current-year"></span> Women And Families Ascending Association</span>
+            <span>Content adapted from WAFAA’s published information</span>
+            <a class="footer-top-btn" href="#top" aria-label="Back to top">Back to top <span><i
+                        class="fa-solid fa-arrow-up" aria-hidden="true"></i></span></a>
+        </div>
     </footer>
-  <!-- <script type="module" src="/script.js"></script> -->
+
+    <script>
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        document.addEventListener('DOMContentLoaded', function () {
+
+            const header = document.querySelector('header.site');
+            const nav = document.getElementById('nav');
+            const menuBtn = document.getElementById('menu-btn');
+
+            /* 1. Sticky header */
+
+            let ticking = false;
+
+            function onScroll() {
+                header.classList.toggle('scrolled', window.scrollY > 30);
+                ticking = false;
+            }
+
+            window.addEventListener('scroll', function () {
+                if (!ticking) {
+                    requestAnimationFrame(onScroll);
+                    ticking = true;
+                }
+            }, { passive: true });
+
+            onScroll();
+
+
+            /* 2. Close all dropdowns */
+
+            function closeDropdowns(except = null) {
+
+                nav.querySelectorAll('.nav-dropdown.open').forEach(function (dropdown) {
+
+                    if (dropdown !== except) {
+                        dropdown.classList.remove('open');
+
+                        const button = dropdown.querySelector(':scope > .nav-dropdown__toggle');
+
+                        if (button) {
+                            button.setAttribute('aria-expanded', 'false');
+                        }
+                    }
+
+                });
+
+                nav.querySelectorAll('.submenu.open').forEach(function (submenu) {
+
+                    submenu.classList.remove('open');
+
+                    const button = submenu.querySelector('.submenu__toggle');
+
+                    if (button) {
+                        button.setAttribute('aria-expanded', 'false');
+                    }
+
+                });
+
+            }
+
+
+            /* 3. Main dropdown buttons */
+
+            nav.querySelectorAll('.nav-dropdown__toggle').forEach(function (button) {
+
+                button.addEventListener('click', function (event) {
+
+                    event.stopPropagation();
+
+                    const dropdown = button.closest('.nav-dropdown');
+                    const isOpen = dropdown.classList.contains('open');
+
+                    closeDropdowns(dropdown);
+
+                    dropdown.classList.toggle('open', !isOpen);
+
+                    button.setAttribute('aria-expanded', String(!isOpen));
+
+                });
+
+            });
+
+
+            /* 4. Nested More Services submenu */
+
+            nav.querySelectorAll('.submenu__toggle').forEach(function (button) {
+
+                button.addEventListener('click', function (event) {
+
+                    event.stopPropagation();
+
+                    const submenu = button.closest('.submenu');
+                    const isOpen = submenu.classList.contains('open');
+
+                    submenu.classList.toggle('open', !isOpen);
+
+                    button.setAttribute('aria-expanded', String(!isOpen));
+
+                });
+
+            });
+
+
+            /* 5. Mobile menu */
+
+            function closeMobileMenu() {
+
+                nav.classList.remove('open');
+
+                menuBtn.setAttribute('aria-expanded', 'false');
+                menuBtn.setAttribute('aria-label', 'Open navigation menu');
+
+                menuBtn.innerHTML = '<i class="fa-solid fa-bars"></i>';
+
+                closeDropdowns();
+
+            }
+
+            menuBtn.addEventListener('click', function (event) {
+
+                event.stopPropagation();
+
+                const isOpen = nav.classList.toggle('open');
+
+                menuBtn.setAttribute('aria-expanded', String(isOpen));
+
+                if (isOpen) {
+                    menuBtn.setAttribute('aria-label', 'Close navigation menu');
+                    menuBtn.innerHTML = '<i class="fa-solid fa-xmark"></i>';
+                } else {
+                    closeMobileMenu();
+                }
+
+            });
+
+
+            /* 6. Close after clicking a link */
+
+            nav.querySelectorAll('a').forEach(function (link) {
+
+                link.addEventListener('click', function () {
+                    closeMobileMenu();
+                });
+
+            });
+
+
+            /* 7. Close when clicking outside */
+
+            document.addEventListener('click', function (event) {
+
+                if (!header.contains(event.target)) {
+                    closeMobileMenu();
+                    closeDropdowns();
+                }
+
+            });
+
+
+            /* 8. Close menus when switching to desktop */
+
+            window.addEventListener('resize', function () {
+
+                if (window.innerWidth > 760) {
+                    nav.classList.remove('open');
+
+                    menuBtn.setAttribute('aria-expanded', 'false');
+                    menuBtn.innerHTML = '<i class="fa-solid fa-bars"></i>';
+
+                }
+
+            });
+
+
+            /* 9. Highlight current page
+                  - the page link itself (dropdown or "More Services" submenu)
+                  - the "More Services" button, if the page is inside that submenu
+                  - the top-level dropdown button (Our Services, About Us, ...)      */
+
+            function normalizePath(path) {
+                try { path = decodeURIComponent(path); } catch (e) { }
+                path = path.toLowerCase()
+                    .replace(/\/index\.html?$/, '/')   // /index.html  -> /
+                    .replace(/\.html?$/, '')            // /page.html   -> /page
+                    .replace(/\/+$/, '');               // trailing slash
+                return path || '/';
+            }
+
+            const currentPath = normalizePath(window.location.pathname);
+
+            // first matching link only (some menu items may share the same URL)
+            const currentLink = Array.from(
+                nav.querySelectorAll('a.link, .nav-dropdown__menu a, .submenu__menu a')
+            ).find(function (link) {
+                return normalizePath(new URL(link.href, window.location.origin).pathname) === currentPath;
+            });
+
+            if (currentLink) {
+
+                currentLink.classList.add('active');
+                currentLink.setAttribute('aria-current', 'page');
+
+                const parentSubmenu = currentLink.closest('.submenu');
+                if (parentSubmenu) {
+                    const submenuButton = parentSubmenu.querySelector(':scope > .submenu__toggle');
+                    if (submenuButton) submenuButton.classList.add('active');
+                }
+
+                const parentDropdown = currentLink.closest('.nav-dropdown');
+                if (parentDropdown) {
+                    const parentButton = parentDropdown.querySelector(':scope > .nav-dropdown__toggle');
+                    if (parentButton) parentButton.classList.add('active');
+                }
+
+            }
+        });
+
+
+        // -------- Reveal on scroll --------
+        const revealObserver = new IntersectionObserver(entries => entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible'); revealObserver.unobserve(entry.target);
+            }
+        }), { threshold: .12, rootMargin: '0px 0px -48px 0px' });
+        document.querySelectorAll('[data-reveal]').forEach(element => revealObserver.observe(element));
+
+        /* =====================================================================
+           DONATION WIDGET
+           ---------------------------------------------------------------------
+           Fill in ONE of these (see the notes I sent you):
+
+           clientId  -> PayPal "Smart Buttons" checkout right on this page
+                        (one-time gifts). Get it at developer.paypal.com >
+                        Apps & Credentials > Live > your app > Client ID.
+           business  -> your PayPal business e-mail OR Merchant ID. Enables
+                        the PayPal donation page (one-time) AND monthly gifts.
+
+           If both are empty the page falls back to your existing PayPal
+           button, so it is never broken.
+        ===================================================================== */
+        (function () {
+
+            const CONFIG = {
+                clientId: '',          // e.g. 'AbC123...'  (PayPal Live Client ID)
+                business: '',          // e.g. 'donations@wafaaorganization.org' or Merchant ID
+                hostedButtonId: '8Z5WPGJKAR2CW',   // your existing PayPal button (fallback)
+                currency: 'USD',
+                itemName: 'Donation to WAFAA',
+                min: 1,
+                max: 10000
+            };
+
+            const $ = (s, r) => (r || document).querySelector(s);
+            const card = $('#donate');
+            const form = $('#donation-form');
+            if (!card || !form) return;
+
+            const customWrap = $('#dn-custom');
+            const customInput = $('#dn-custom-input');
+            const errorBox = $('#dn-error');
+            const banner = $('#dn-banner');
+            const bannerText = $('#dn-banner-text');
+            const submitBtn = $('#dn-submit');
+            const submitLabel = $('#dn-submit-label');
+            const smartBox = $('#paypal-button-container');
+            const sumLabel = $('#dn-summary-label');
+            const sumAmount = $('#dn-summary-amount');
+
+            const hasSmart = !!CONFIG.clientId.trim();
+            const hasBusiness = !!CONFIG.business.trim();
+            const mode = (hasSmart || hasBusiness) ? 'live' : 'hosted';
+            card.dataset.mode = mode;
+
+            // Monthly gifts need the "business" setting (PayPal subscription form)
+            if (!hasBusiness) {
+                const f = $('#dn-freq-field');
+                if (f) f.hidden = true;
+            }
+
+            const money = n => '$' + n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+            const freq = () => (form.elements.freq && form.elements.freq.value) || 'once';
+            const pageUrl = () => location.href.split(/[?#]/)[0];
+
+            /* ---------- amount handling ---------- */
+
+            function readAmount() {
+                const raw = customInput.value.trim().replace(/,/g, '');
+                if (raw !== '') {
+                    if (!/^\d+(\.\d{1,2})?$/.test(raw)) return { error: 'Please enter a valid amount, like 35 or 35.50.' };
+                    return check(parseFloat(raw));
+                }
+                const checked = form.querySelector('input[name="amount"]:checked');
+                if (!checked) return { error: 'Please choose an amount.' };
+                return check(parseFloat(checked.value));
+            }
+
+            function check(n) {
+                if (!(n >= CONFIG.min)) return { error: 'The minimum donation is ' + money(CONFIG.min).replace('.00', '') + '.' };
+                if (n > CONFIG.max) return { error: 'For gifts over ' + money(CONFIG.max).replace('.00', '') + ', please contact us and we will gladly help.' };
+                return { value: Math.round(n * 100) / 100 };
+            }
+
+            function setError(msg) {
+                errorBox.textContent = msg || '';
+                customWrap.classList.toggle('has-error', !!msg && customInput.value.trim() !== '');
+            }
+
+            function refresh() {
+                const r = readAmount();
+                const monthly = freq() === 'monthly' && hasBusiness;
+                sumLabel.textContent = monthly ? 'Your monthly gift' : 'Your one-time gift';
+                if (r.error) {
+                    sumAmount.textContent = '$0.00';
+                    // only nag about typed text, not about an empty custom field
+                    setError(customInput.value.trim() ? r.error : '');
+                } else {
+                    sumAmount.textContent = money(r.value) + (monthly ? ' / mo' : '');
+                    setError('');
+                }
+                submitLabel.textContent = mode === 'hosted'
+                    ? 'Donate with PayPal'
+                    : (r.error ? 'Donate with PayPal'
+                        : (monthly ? 'Give ' + money(r.value) + ' monthly' : 'Donate ' + money(r.value) + ' with PayPal'));
+                submitBtn.disabled = mode === 'live' && !!r.error;
+
+                // Smart Buttons only handle one-time gifts; monthly uses the redirect button
+                const useSmart = hasSmart && smartReady && !monthly;
+                smartBox.hidden = !useSmart;
+                submitBtn.hidden = useSmart;
+            }
+
+            form.querySelectorAll('input[name="amount"]').forEach(function (r) {
+                r.addEventListener('change', function () {
+                    customInput.value = '';
+                    customWrap.classList.remove('is-active');
+                    refresh();
+                });
+            });
+
+            form.querySelectorAll('input[name="freq"]').forEach(function (r) {
+                r.addEventListener('change', refresh);
+            });
+
+            customInput.addEventListener('focus', function () {
+                form.querySelectorAll('input[name="amount"]').forEach(r => r.checked = false);
+                customWrap.classList.add('is-active');
+                refresh();
+            });
+
+            customInput.addEventListener('input', function () {
+                customInput.value = customInput.value.replace(/[^\d.,]/g, '');
+                if (customInput.value) {
+                    form.querySelectorAll('input[name="amount"]').forEach(r => r.checked = false);
+                    customWrap.classList.add('is-active');
+                }
+                refresh();
+            });
+
+            customInput.addEventListener('blur', function () {
+                if (!customInput.value.trim()) {
+                    customWrap.classList.remove('is-active');
+                    if (!form.querySelector('input[name="amount"]:checked')) {
+                        const d = form.querySelector('input[name="amount"][value="25"]');
+                        if (d) d.checked = true;
+                    }
+                    refresh();
+                }
+            });
+
+            /* ---------- banners & thank-you ---------- */
+
+            function showBanner(msg) {
+                bannerText.textContent = msg;
+                banner.classList.add('is-visible');
+            }
+
+            function hideBanner() { banner.classList.remove('is-visible'); }
+
+            function showThanks(name) {
+                const el = $('#dn-donor');
+                if (el) el.textContent = name ? ', ' + name : '';
+                card.classList.add('is-done');
+                const t = $('#dn-thanks');
+                if (t) { t.focus({ preventScroll: true }); }
+                card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+
+            /* ---------- redirect checkout (works for one-time + monthly) ---------- */
+
+            function postToPayPal(fields) {
+                const f = document.createElement('form');
+                f.method = 'POST';
+                f.action = 'https://www.paypal.com/cgi-bin/webscr';
+                Object.keys(fields).forEach(function (k) {
+                    const i = document.createElement('input');
+                    i.type = 'hidden'; i.name = k; i.value = fields[k];
+                    f.appendChild(i);
+                });
+                document.body.appendChild(f);
+                f.submit();
+            }
+
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+                hideBanner();
+
+                if (mode === 'hosted') {
+                    window.location.href = 'https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=' +
+                        encodeURIComponent(CONFIG.hostedButtonId);
+                    return;
+                }
+
+                const r = readAmount();
+                if (r.error) { setError(r.error); customInput.focus(); return; }
+
+                if (!hasBusiness) {
+                    showBanner('Online checkout is not available right now. Please call us at 973-766-2406.');
+                    return;
+                }
+
+                const common = {
+                    business: CONFIG.business.trim(),
+                    item_name: CONFIG.itemName,
+                    currency_code: CONFIG.currency,
+                    no_shipping: '1',
+                    charset: 'utf-8',
+                    rm: '1',
+                    'return': pageUrl() + '?status=thanks',
+                    cancel_return: pageUrl() + '?status=canceled#donate'
+                };
+
+                if (freq() === 'monthly') {
+                    postToPayPal(Object.assign({
+                        cmd: '_xclick-subscriptions',
+                        a3: r.value.toFixed(2),   // amount
+                        p3: '1',                  // every 1 ...
+                        t3: 'M',                  // ... month
+                        src: '1',                 // recurring
+                        sra: '1',                 // retry on failure
+                        no_note: '1'
+                    }, common));
+                } else {
+                    postToPayPal(Object.assign({
+                        cmd: '_donations',
+                        amount: r.value.toFixed(2),
+                        no_note: '0'
+                    }, common));
+                }
+            });
+
+            /* ---------- PayPal Smart Buttons (one-time, on this page) ---------- */
+
+            let smartReady = false;
+
+            function loadSmartButtons() {
+                const s = document.createElement('script');
+                s.src = 'https://www.paypal.com/sdk/js?client-id=' + encodeURIComponent(CONFIG.clientId.trim()) +
+                    '&currency=' + CONFIG.currency + '&components=buttons&disable-funding=paylater';
+                s.onload = function () {
+                    if (!window.paypal || !window.paypal.Buttons) { s.onerror(); return; }
+                    window.paypal.Buttons({
+                        style: { layout: 'vertical', shape: 'rect', color: 'gold', height: 50 },
+
+                        onClick: function (data, actions) {
+                            hideBanner();
+                            const r = readAmount();
+                            if (r.error) { setError(r.error); return actions.reject(); }
+                            return actions.resolve();
+                        },
+
+                        createOrder: function (data, actions) {
+                            const r = readAmount();
+                            return actions.order.create({
+                                intent: 'CAPTURE',
+                                purchase_units: [{
+                                    description: CONFIG.itemName,
+                                    amount: { currency_code: CONFIG.currency, value: r.value.toFixed(2) }
+                                }],
+                                application_context: { shipping_preference: 'NO_SHIPPING' }
+                            });
+                        },
+
+                        onApprove: function (data, actions) {
+                            return actions.order.capture().then(function (details) {
+                                const n = details && details.payer && details.payer.name && details.payer.name.given_name;
+                                showThanks(n || '');
+                            });
+                        },
+
+                        onCancel: function () {
+                            showBanner('Your donation was cancelled. No payment was made.');
+                        },
+
+                        onError: function () {
+                            showBanner('Something went wrong with PayPal. No payment was made. Please try again.');
+                        }
+                    }).render('#paypal-button-container').then(function () {
+                        smartReady = true;
+                        refresh();
+                    });
+                };
+                s.onerror = function () {
+                    // SDK blocked or offline: fall back to the redirect button
+                    smartReady = false;
+                    refresh();
+                };
+                document.head.appendChild(s);
+            }
+
+            if (hasSmart) loadSmartButtons();
+
+            /* ---------- coming back from PayPal ---------- */
+
+            const status = new URLSearchParams(location.search).get('status');
+            if (status === 'thanks') {
+                showThanks('');
+            } else if (status === 'canceled') {
+                showBanner('Your donation was cancelled. No payment was made.');
+            }
+            if (status) {
+                try { history.replaceState(null, '', pageUrl() + '#donate'); } catch (e) { }
+            }
+
+            refresh();
+        })();
+
+    </script>
 </body>
 
 </html>
