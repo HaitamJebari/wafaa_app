@@ -2564,6 +2564,7 @@
     border-radius: 18px;
   }
   .community-gallery-section .gallery .item::before { display: none; }
+  .community-gallery-section .gallery .item[hidden] { display: none; }
   .community-gallery-section .gallery .item img {
     display: block;
     width: 100%;
@@ -2635,6 +2636,65 @@
     .gallery-lightbox { padding: 16px; }
     .gallery-lightbox__close { top: -12px; right: -8px; }
   }
+
+  /* photos revealed by "See more" slide up and fade in, one after another */
+  .gallery .item.gallery-appear {
+    animation: galleryAppear .7s cubic-bezier(.2, .7, .2, 1) both;
+    animation-delay: var(--appear-delay, 0s);
+  }
+  @keyframes galleryAppear {
+    from { opacity: 0; transform: translateY(46px) scale(.96); }
+    to   { opacity: 1; transform: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .gallery .item.gallery-appear { animation: none; }
+  }
+
+  /* Gallery: "See more / See less" */
+  .gallery-more {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-top: 36px;
+  }
+  .gallery-more[hidden] { display: none; }
+  .gallery-more__count {
+    color: var(--muted);
+    font-size: .82rem;
+  }
+  .gallery-more__btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 48px;
+    padding: 0 28px;
+    border: 2px solid var(--coral);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--coral-dark);
+    font: inherit;
+    font-size: .92rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background .25s ease, color .25s ease, transform .25s ease, box-shadow .25s ease;
+  }
+  .gallery-more__btn:hover {
+    background: var(--coral);
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px rgba(242, 93, 77, .25);
+  }
+  .gallery-more__btn:focus-visible {
+    outline: 3px solid var(--coral);
+    outline-offset: 4px;
+  }
+  .gallery-more__btn i {
+    font-size: .75rem;
+    transition: transform .25s ease;
+  }
+  .gallery-more__btn[aria-expanded="true"] i { transform: rotate(180deg); }
 
 </style>
 <body>
@@ -2872,47 +2932,124 @@
       <div class="filter" aria-label="Community gallery filters">
         <ul class="switcher" role="tablist">
           <li class="active" data-cat="all" role="tab" aria-selected="true" tabindex="0">All Work</li>
-          <li data-cat="web" role="tab" aria-selected="false" tabindex="0">Law Day Workshop</li>
-          <li data-cat="gfx" role="tab" aria-selected="false" tabindex="0">Anti-Discrimination Housing Workshop</li>
-          <li data-cat="marketing" role="tab" aria-selected="false" tabindex="0">Health Fair</li>
         </ul>
-        <div class="gallery">
+        <div class="gallery" id="gallery-grid">
           <button type="button" class="item all web" data-cat="web">
-            <img src="/assets/food_pantry_img11.jpg" alt="Law Day Workshop">
+            <img src="/assets/food_pantry_img11.jpg">
           </button>      
           <button type="button" class="item all web" data-cat="web">
-            <img src="/assets/food_pantry_img16.jpg" alt="Law Day Workshop">
+            <img src="/assets/food_pantry_img7.jpg">
+          </button>      
+          <button type="button" class="item all web" data-cat="web">
+            <img src="/assets/food_pantry_img19.jpg">
+          </button>      
+          <button type="button" class="item all web" data-cat="web">
+            <img src="/assets/food_pantry_img27.jpg">
+          </button>      
+          <button type="button" class="item all web" data-cat="web">
+            <img src="/assets/food_pantry_img28.jpg">
+          </button>      
+          <button type="button" class="item all web" data-cat="web">
+            <img src="/assets/food_pantry_img29.jpg">
+          </button>      
+          <button type="button" class="item all web" data-cat="web">
+            <img src="/assets/food_pantry_img30.jpg">
+          </button>      
+          <button type="button" class="item all web" data-cat="web">
+            <img src="/assets/food_pantry_img31.jpg">
+          </button>      
+          <button type="button" class="item all web" data-cat="web">
+            <img src="/assets/food_pantry_img32.jpg">
+          </button>      
+          <button type="button" class="item all web" data-cat="web">
+            <img src="/assets/food_pantry_img33.jpg">
+          </button>      
+          <button type="button" class="item all web" data-cat="web">
+            <img src="/assets/food_pantry_img34.jpg">
+          </button>      
+          <button type="button" class="item all web" data-cat="web">
+            <img src="/assets/food_pantry_img22.jpg">
+          </button>      
+          <button type="button" class="item all web" data-cat="web">
+            <img src="/assets/food_pantry_img23.jpg">
+          </button>      
+          <button type="button" class="item all web" data-cat="web">
+            <img src="/assets/food_pantry_img24.jpg">
+          </button>      
+          <button type="button" class="item all web" data-cat="web">
+            <img src="/assets/food_pantry_img25.jpg">
+          </button>      
+          <button type="button" class="item all web" data-cat="web">
+            <img src="/assets/food_pantry_img26.jpg">
+          </button>      
+          <button type="button" class="item all web" data-cat="web">
+            <img src="/assets/food_pantry_img20.jpg">
+          </button>      
+          <button type="button" class="item all web" data-cat="web">
+            <img src="/assets/food_pantry_img21.jpg">
+          </button>      
+          <button type="button" class="item all web" data-cat="web">
+            <img src="/assets/food_pantry_img14.jpg">
+          </button>      
+          <button type="button" class="item all web" data-cat="web">
+            <img src="/assets/food_pantry_img15.jpg">
+          </button>      
+          <button type="button" class="item all web" data-cat="web">
+            <img src="/assets/food_pantry_img18.jpg">
+          </button>      
+          <button type="button" class="item all web" data-cat="web">
+            <img src="/assets/food_pantry_img10.jpg">
+          </button>      
+          <button type="button" class="item all web" data-cat="web">
+            <img src="/assets/food_pantry_img12.jpg">
+          </button>      
+          <button type="button" class="item all web" data-cat="web">
+            <img src="/assets/food_pantry_img13.jpg">
+          </button>      
+          <button type="button" class="item all web" data-cat="web">
+            <img src="/assets/food_pantry_img8.jpg">
+          </button>      
+          <button type="button" class="item all web" data-cat="web">
+            <img src="/assets/food_pantry_img9.jpg">
+          </button>      
+          <button type="button" class="item all web" data-cat="web">
+            <img src="/assets/food_pantry_img16.jpg">
           </button>
           <button type="button" class="item all gfx" data-cat="gfx">
-            <img src="/assets/food_pantry_img4.jpg" alt="Anti-Discrimination Housing Workshop">
+            <img src="/assets/food_pantry_img4.jpg">
           </button>     
           <button type="button" class="item all gfx" data-cat="gfx">
-            <img src="/assets/food_pantry_img17.jpg" alt="Anti-Discrimination Housing Workshop">
+            <img src="/assets/food_pantry_img17.jpg">
           </button>
           <button type="button" class="item all marketing" data-cat="marketing">
-            <img src="/assets/food_pantry_img20.jpg" alt="Health Fair">
+            <img src="/assets/food_pantry_img20.jpg">
           </button>
           <button type="button" class="item all web" data-cat="web">
-            <img src="/assets/food_pantry_img1.jpg" alt="Law Day Workshop">
+            <img src="/assets/food_pantry_img1.jpg">
           </button>
           <button type="button" class="item all marketing" data-cat="marketing">
-            <img src="/assets/food_pantry_img2.jpg" alt="Health Fair">
+            <img src="/assets/food_pantry_img2.jpg">
           </button>
           <button type="button" class="item all gfx" data-cat="gfx">
-            <img src="/assets/food_pantry_img18.jpg" alt="Anti-Discrimination Housing Workshop">
+            <img src="/assets/food_pantry_img18.jpg">
           </button>
           <button type="button" class="item all gfx" data-cat="gfx">
-            <img src="/assets/food_pantry_img19.jpg" alt="Anti-Discrimination Housing Workshop">
+            <img src="/assets/food_pantry_img19.jpg">
           </button>
           <button type="button" class="item all web" data-cat="web">
-            <img src="/assets/food_pantry_img4.jpg" alt="Law Day Workshop">
+            <img src="/assets/food_pantry_img4.jpg">
           </button>
           <button type="button" class="item all web" data-cat="web">
-            <img src="/assets/food_pantry_img6.jpg" alt="Law Day Workshop">
+            <img src="/assets/food_pantry_img6.jpg">
           </button>
           <button type="button" class="item all marketing" data-cat="marketing">
-            <img src="/assets/food_pantry_img3.jpg" alt="Health Fair">
+            <img src="/assets/food_pantry_img3.jpg">
           </button>
+        </div>
+        <div class="gallery-more" id="gallery-more" hidden>
+          <p class="gallery-more__count" id="gallery-more-count" aria-live="polite"></p>
+          <button type="button" class="gallery-more__btn" id="gallery-more-btn" aria-expanded="false"
+            aria-controls="gallery-grid"><span>See more</span> <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
         </div>
         </div>
     </div>
@@ -3285,28 +3422,93 @@
     });
 
 
-    // -------- Community gallery filters --------
-    document.querySelectorAll('.switcher li').forEach(function (button) {
-      function selectCategory() {
-        const category = button.dataset.cat;
-        document.querySelectorAll('.switcher li').forEach(function (item) {
+    // -------- Community gallery: filters + "See more / See less" (9 photos at a time) --------
+    (function () {
+      const PAGE_SIZE = 9;
+      const grid = document.querySelector('.community-gallery-section .gallery');
+      if (!grid) return;
+      const items = Array.from(grid.querySelectorAll('.item'));
+      const tabs = Array.from(document.querySelectorAll('.switcher li'));
+      const moreBox = document.getElementById('gallery-more');
+      const moreBtn = document.getElementById('gallery-more-btn');
+      const moreLabel = moreBtn.querySelector('span');
+      const moreCount = document.getElementById('gallery-more-count');
+      let category = 'all';
+      let visible = PAGE_SIZE;
+
+      function matchingItems() {
+        return items.filter(function (item) {
+          return category === 'all' || item.dataset.cat === category;
+        });
+      }
+
+      function reveal(item, order) {
+        item.classList.add('in');
+        item.classList.remove('gallery-appear');
+        void item.offsetWidth;
+        item.style.setProperty('--appear-delay', (order * 0.12) + 's');
+        item.classList.add('gallery-appear');
+        item.addEventListener('animationend', function done() {
+          item.classList.remove('gallery-appear');
+          item.style.removeProperty('--appear-delay');
+          item.removeEventListener('animationend', done);
+        });
+      }
+
+      function render(animateNew) {
+        const matching = matchingItems();
+        const total = matching.length;
+        const shown = Math.min(visible, total);
+        let order = 0;
+        items.forEach(function (item) {
+          const index = matching.indexOf(item);
+          const show = index !== -1 && index < shown;
+          const wasHidden = item.hidden;
+          item.hidden = !show;
+          if (show && wasHidden && animateNew) reveal(item, order++);
+        });
+        moreBox.hidden = total <= PAGE_SIZE;
+        const allShown = shown >= total;
+        moreLabel.textContent = allShown ? 'See less' : 'See more';
+        moreBtn.setAttribute('aria-expanded', String(allShown));
+        moreCount.textContent = 'Showing ' + shown + ' of ' + total + ' photos';
+      }
+
+      function selectCategory(button) {
+        category = button.dataset.cat;
+        visible = PAGE_SIZE;
+        tabs.forEach(function (item) {
           const selected = item === button;
           item.classList.toggle('active', selected);
           item.setAttribute('aria-selected', String(selected));
         });
-        document.querySelectorAll('.gallery .item').forEach(function (item) {
-          item.hidden = category !== 'all' && item.dataset.cat !== category;
-          if (!item.hidden) {
-            item.classList.remove('in');
-            requestAnimationFrame(function () { item.classList.add('in'); });
-          }
-        });
+        render(true);
       }
-      button.addEventListener('click', selectCategory);
-      button.addEventListener('keydown', function (event) {
-        if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); selectCategory(); }
+
+      tabs.forEach(function (button) {
+        button.addEventListener('click', function () { selectCategory(button); });
+        button.addEventListener('keydown', function (event) {
+          if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); selectCategory(button); }
+        });
       });
-    });
+
+      moreBtn.addEventListener('click', function () {
+        const total = matchingItems().length;
+        if (visible >= total) {
+          // See less: back to the first 9 and return to the top of the gallery
+          visible = PAGE_SIZE;
+          render(false);
+          const top = grid.getBoundingClientRect().top + window.scrollY - 120;
+          window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+        } else {
+          // See more: the next 9 photos appear below the ones already shown
+          visible += PAGE_SIZE;
+          render(true);
+        }
+      });
+
+      render(false);
+    })();
 
     // -------- Scroll reveal with reduced-motion and no-observer fallback --------
     const revealItems = document.querySelectorAll('.food-reveal, .gallery .item');

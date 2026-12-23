@@ -860,6 +860,29 @@
         background: var(--coral);
     }
 
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,.14);
+      border: 1px solid rgba(255,255,255,.2);
+      padding: 7px 15px;
+      border-radius: 999px;
+      font-size: .77rem;
+      font-weight: 600;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #f25d4d;
+    }
+
     /* ---------- Page hero ---------- */
 
     .page-hero {
@@ -2373,7 +2396,7 @@
                 <div class="dn-hero__grid">
 
                     <div data-reveal>
-                        <div class="v-eyebrow">Contribute</div>
+                        <div class="eyebrow">Donate</div>
                         <h1>Give hope, <em>change a family&rsquo;s story</em></h1>
                         <p class="dn-hero__lede">Your donation helps WAFAA provide counseling, housing support, food
                             assistance and more to women, families and individuals across Northern New Jersey.</p>

@@ -910,6 +910,28 @@
         background: var(--coral);
     }
 
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,.14);
+      border: 1px solid rgba(255,255,255,.2);
+      padding: 7px 15px;
+      border-radius: 999px;
+      font-size: .77rem;
+      font-weight: 600;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #f25d4d;
+    }
     /* ---------- Page hero ---------- */
 
     .page-hero {
@@ -2080,16 +2102,16 @@
 
                 <div class="page-hero__grid">
                     <div data-reveal>
-                        <div class="v-eyebrow">Contribute</div>
+                        <div class="eyebrow">Volunteer</div>
                         <h1>Volunteer &amp; <em>support our mission</em></h1>
                         <p class="page-hero__lede">We are always in need of volunteers with the same passion and drive as
                             we do. Give your time, your voice, or a donation &mdash; every bit of support helps WAFAA
                             reach another family.</p>
                         <div class="page-hero__actions">
-                            <a class="btn btn-accent btn-lg" href="mailto:wafaa@wafaaorganization.org"><i
+                            <a class="btn btn-accent btn-lg" href="../contact/Membership_application.html"><i
                                     class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i> Yes, sign me up</a>
                             <a class="btn btn-ghost-light btn-lg"
-                                href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=8Z5WPGJKAR2CW"
+                                href="./Visit_paypal.html"
                                 target="_blank" rel="noopener"><i class="fa-solid fa-heart" aria-hidden="true"></i>
                                 Donate now</a>
                         </div>
@@ -2142,7 +2164,7 @@
                         <p>As a nonprofit, WAFAA relies on donations to expand its outreach, build a safe haven and
                             provide aid to those who need it most.</p>
                         <a class="btn btn-accent"
-                            href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=8Z5WPGJKAR2CW"
+                            href="./Visit_paypal.html"
                             target="_blank" rel="noopener">Go to donation page <i class="fa-solid fa-arrow-right"
                                 aria-hidden="true"></i></a>
                     </article>
@@ -2266,10 +2288,10 @@
                         <blockquote class="vquote">We are always in need of volunteers with the same passion and drive
                             as we do.</blockquote>
                         <div class="vactions">
-                            <a class="btn btn-accent btn-lg" href="mailto:wafaa@wafaaorganization.org"><i
+                            <a class="btn btn-accent btn-lg" href="../contact/Membership_application.html"><i
                                     class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i> Yes, sign me up</a>
-                            <a class="btn btn-outline btn-lg" href="mailto:wafaa@wafaaorganization.org">Please click
-                                here for details!</a>
+                            <!-- <a class="btn btn-outline btn-lg" href="mailto:wafaa@wafaaorganization.org">Please click
+                                here for details!</a> -->
                         </div>
                     </div>
                     <div class="vstudent" data-reveal="right" data-delay="1">
@@ -2309,7 +2331,7 @@
                         <span class="vicon vicon--navy"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i></span>
                         <h3>Download our brochure</h3>
                         <p>Download and pass along our brochure so more families learn about the help available.</p>
-                        <a class="btn btn-outline" href="https://www.wafaaorganization.org/pdf/brochure.pdf"
+                        <a class="btn btn-outline" href="../../assets/Brochure_for_WAFAA.pdf"
                             target="_blank" rel="noopener">Brochure (PDF) <i class="fa-solid fa-arrow-up-right-from-square"
                                 aria-hidden="true"></i></a>
                     </article>
@@ -2400,7 +2422,7 @@
             <div class="footer-cta__actions">
                 <a class="footer-btn footer-btn--primary" href="/components/contact/Client_intake.html"><i class="fa-solid fa-hand-holding-heart"
                         aria-hidden="true"></i> Get help now</a>
-                <a class="footer-btn footer-btn--outline" href="/#support"><i class="fa-solid fa-heart"
+                <a class="footer-btn footer-btn--outline" href="../contribute/Visit_paypal.html"><i class="fa-solid fa-heart"
                         aria-hidden="true"></i> Donate</a>
                 <a class="footer-btn footer-btn--outline" href="tel:9737662406"><i class="fa-solid fa-phone"
                         aria-hidden="true"></i> Call us</a>
