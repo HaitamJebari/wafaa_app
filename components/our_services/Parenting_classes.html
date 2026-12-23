@@ -1184,13 +1184,30 @@
     transition: transform .15s linear;
   }
 
-  .hero .crumbs {
-    font-size: .88rem;
-    opacity: .85;
-    margin-bottom: 18px;
-  }
+  .crumbs {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 56px;
+        color: rgba(255, 255, 255, .6);
+        font-size: 12px;
+        letter-spacing: .04em;
+    }
 
-  .hero .crumbs a:hover { text-decoration: underline; }
+    .crumbs a:hover {
+        color: #fff;
+    }
+
+    .crumbs i {
+        font-size: 9px;
+        opacity: .6;
+    }
+
+    .crumbs [aria-current] {
+        color: var(--peach);
+        font-weight: 600;
+    }
 
     .eyebrow {
       display: inline-flex;
@@ -2607,9 +2624,15 @@ html.js .intro .reveal.is-visible {
     <div class="hero">
       <div class="wrap">
         <div>
-          <div class="crumbs"><a
-              href="https://www.wafaaorganization.org/our-services/">Our Services </a> &nbsp;/&nbsp; Parenting Classes
-          </div>
+          <nav class="crumbs" aria-label="Breadcrumb">
+                    <a href="/">Home</a>
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                    <span>Our services</span>
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                    <span aria-current="page">Parenting classes</span>
+          </nav>
+
+
           <span class="eyebrow">Parenting Classes</span>
           <h1>Confident parents build stronger families.</h1>
           <p class="lead">At WAFAA, we understand the pressure that comes with parenthood, especially during times of

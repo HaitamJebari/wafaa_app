@@ -1738,16 +1738,30 @@
     padding: 84px 0 92px;
   }
 
-  .food-crumbs {
-    margin-bottom: 18px;
-    color: rgba(255, 255, 255, .82);
-    font-size: .88rem;
-  }
+    .crumbs {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 56px;
+        color: rgba(255, 255, 255, .6);
+        font-size: 12px;
+        letter-spacing: .04em;
+    }
 
-  .food-crumbs a:hover {
-    text-decoration: underline;
-  }
+    .crumbs a:hover {
+        color: #fff;
+    }
 
+    .crumbs i {
+        font-size: 9px;
+        opacity: .6;
+    }
+
+    .crumbs [aria-current] {
+        color: var(--peach);
+        font-weight: 600;
+    }
   .food-eyebrow {
     display: inline-flex;
     align-items: center;
@@ -2732,7 +2746,13 @@
   <section class="food-hero" aria-labelledby="food-title">
     <div class="wrap">
       <div class="food-reveal left">
-        <div class="food-crumbs"><a href="/">Home</a> &nbsp;/&nbsp; Food Pantry &amp; Shelter</div>
+        <nav class="crumbs" aria-label="Breadcrumb">
+                    <a href="/">Home</a>
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                    <span>Our services</span>
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                    <span aria-current="page">Food pantry shelter</span>
+          </nav>
         <span class="food-eyebrow">Food Pantry &amp; Shelter</span>
         <h1 id="food-title">Food support for the <span>next few days.</span></h1>
         <p class="lead">WAFAA’s community Food Pantry &amp; Shelter program collects and stores food to distribute it free of charge to low-income families and individuals.</p>

@@ -1738,15 +1738,30 @@
     padding: 84px 0 92px;
   }
 
-  .immigration-crumbs {
-    margin-bottom: 18px;
-    color: rgba(255, 255, 255, .82);
-    font-size: .88rem;
-  }
+    .crumbs {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 56px;
+        color: rgba(255, 255, 255, .6);
+        font-size: 12px;
+        letter-spacing: .04em;
+    }
 
-  .immigration-crumbs a:hover {
-    text-decoration: underline;
-  }
+    .crumbs a:hover {
+        color: #fff;
+    }
+
+    .crumbs i {
+        font-size: 9px;
+        opacity: .6;
+    }
+
+    .crumbs [aria-current] {
+        color: var(--peach);
+        font-weight: 600;
+    }
 
   .immigration-eyebrow {
     display: inline-flex;
@@ -2440,7 +2455,13 @@
   <section class="immigration-hero" aria-labelledby="immigration-title">
     <div class="wrap">
       <div class="immigration-reveal left">
-        <div class="immigration-crumbs"><a href="/">Home</a> &nbsp;/&nbsp; Immigration Services</div>
+        <nav class="crumbs" aria-label="Breadcrumb">
+                    <a href="/">Home</a>
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                    <span>Our services</span>
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                    <span aria-current="page">Immigration services</span>
+          </nav>
         <span class="immigration-eyebrow">Immigration Services</span>
         <h1 id="immigration-title">Support for your <span>immigration journey.</span></h1>
         <p class="lead">WAFAA offers immigration legal services, including representation, assistance and legal consultation for members of the New Jersey community.</p>

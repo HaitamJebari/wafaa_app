@@ -1192,13 +1192,30 @@
     transition: transform .15s linear;
   }
 
-  .hero .crumbs {
-    font-size: .88rem;
-    opacity: .85;
-    margin-bottom: 18px;
-  }
+    .crumbs {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 56px;
+        color: rgba(255, 255, 255, .6);
+        font-size: 12px;
+        letter-spacing: .04em;
+    }
 
-  .hero .crumbs a:hover { text-decoration: underline; }
+    .crumbs a:hover {
+        color: #fff;
+    }
+
+    .crumbs i {
+        font-size: 9px;
+        opacity: .6;
+    }
+
+    .crumbs [aria-current] {
+        color: var(--peach);
+        font-weight: 600;
+    }
 
     .eyebrow {
       display: inline-flex;
@@ -2068,7 +2085,13 @@
   <section class="hero" aria-labelledby="page-title">
     <div class="wrap">
       <div>
-        <div class="crumbs"><a href="/">Home</a> &nbsp;/&nbsp; Crisis Intervention Therapy</div>
+        <nav class="crumbs" aria-label="Breadcrumb">
+                    <a href="/">Home</a>
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                    <span>Our services</span>
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                    <span aria-current="page">Crisis intervention therapy</span>
+          </nav>
         <span class="eyebrow">Crisis Intervention Therapy</span>
         <h1 id="page-title">Support when a difficult moment needs care.</h1>
         <p class="lead">WAFAA provides immediate support and resources for people and families facing an imminent crisis, stressful situation or difficult transition.</p>

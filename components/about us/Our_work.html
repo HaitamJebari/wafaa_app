@@ -1699,8 +1699,30 @@
   .notary-hero::before { width: 430px; height: 430px; top: -160px; right: -100px; background: rgba(242,93,77,.18); animation: notary-float-a 14s ease-in-out infinite; }
   .notary-hero::after { width: 340px; height: 340px; bottom: -180px; left: -90px; background: rgba(222,217,245,.12); animation: notary-float-b 17s ease-in-out infinite; }
   .notary-hero .wrap { position: relative; z-index: 1; display: grid; grid-template-columns: 1.1fr .9fr; gap: 56px; align-items: center; padding: 84px 0 92px; }
-  .notary-crumbs { margin-bottom: 18px; color: rgba(255,255,255,.82); font-size: .88rem; }
-  .notary-crumbs a:hover { text-decoration: underline; }
+    .crumbs {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 56px;
+        color: rgba(255, 255, 255, .6);
+        font-size: 12px;
+        letter-spacing: .04em;
+    }
+
+    .crumbs a:hover {
+        color: #fff;
+    }
+
+    .crumbs i {
+        font-size: 9px;
+        opacity: .6;
+    }
+
+    .crumbs [aria-current] {
+        color: var(--peach);
+        font-weight: 600;
+    }
   .notary-eyebrow { display: inline-flex; align-items: center; gap: 8px; padding: 7px 15px; margin-bottom: 22px; border: 1px solid rgba(255,255,255,.2); border-radius: 999px; background: rgba(255,255,255,.14); font-size: .77rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
   .notary-eyebrow::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--coral); }
   .notary-hero h1 { max-width: 700px; margin-bottom: 20px; color: #fff; font-family: Fraunces, Georgia, serif; font-size: clamp(2.5rem, 5vw, 4.2rem); line-height: 1.08; }
@@ -2531,182 +2553,224 @@
   </div>
 </header>
 <main class="work-page">
-  <section class="notary-hero" aria-labelledby="work-title"><div class="wrap"><div class="notary-reveal left"><div class="notary-crumbs"><a href="/">Home</a> &nbsp;/&nbsp; Our Work</div><span class="notary-eyebrow">What We Do</span><h1 id="work-title">One door. <span>Many ways forward.</span></h1><p class="lead">From counseling and crisis response to food access and translation, our work is designed to remove the next barrier.</p><div class="notary-actions"><a class="btn btn-accent" href="#work-services">Explore our services</a><a class="btn btn-ghost" href="#work-gallery">See the gallery</a></div></div><aside class="work-hero-card notary-reveal right" aria-label="WAFAA mission"><div class="card-icon"><i class="fa-solid fa-hands-holding-circle"></i></div><h2>Strengthening families and community</h2><p>Education, connection and practical support for women, families and individuals across Northern New Jersey.</p></aside></div></section>
+  <section class="notary-hero" aria-labelledby="work-title">
+    <div class="wrap">
+      <div class="notary-reveal left">
+        <nav class="crumbs" aria-label="Breadcrumb">
+                    <a href="/">Home</a>
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                    <span>About us</span>
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                    <span aria-current="page">Our work</span>
+          </nav>
+        <span class="notary-eyebrow">What We
+          Do</span>
+        <h1 id="work-title">One door. <span>Many ways forward.</span></h1>
+        <p class="lead">From counseling and crisis response to food access and translation, our work is designed to
+          remove the next barrier.</p>
+        <div class="notary-actions"><a class="btn btn-accent" href="#work-services">Explore our services</a><a
+            class="btn btn-ghost" href="#work-gallery">See the gallery</a></div>
+      </div>
+      <aside class="work-hero-card notary-reveal right" aria-label="WAFAA mission">
+        <div class="card-icon"><i class="fa-solid fa-hands-holding-circle"></i></div>
+        <h2>Strengthening families and community</h2>
+        <p>Education, connection and practical support for women, families and individuals across Northern New Jersey.
+        </p>
+      </aside>
+    </div>
+  </section>
 
-  <section class="work-intro section-padding" aria-labelledby="work-intro-title"><div class="wrap work-intro-grid"><aside class="work-mission-card notary-reveal left"><div class="mission-icon"><i class="fa-solid fa-people-roof"></i></div><h2>Support that meets people where they are.</h2><p>WAFAA works to reduce isolation and build connections within and between families, and throughout the community.</p></aside><div class="work-copy notary-reveal right"><div class="section-label">Our approach</div><h2 id="work-intro-title">Practical help, guidance and <span>connection.</span></h2><p>Our mission is to strengthen families and the community through education in order to reduce isolation, build connections within and between families, and throughout the community.</p><p>From immediate crisis support to referrals and everyday resources, our work is organized around helping people find a safer, more supported next step.</p></div></div></section>
+  <section class="work-intro section-padding" aria-labelledby="work-intro-title">
+    <div class="wrap work-intro-grid">
+      <aside class="work-mission-card notary-reveal left">
+        <div class="mission-icon"><i class="fa-solid fa-people-roof"></i></div>
+        <h2>Support that meets people where they are.</h2>
+        <p>WAFAA works to reduce isolation and build connections within and between families, and throughout the
+          community.</p>
+      </aside>
+      <div class="work-copy notary-reveal right">
+        <div class="section-label">Our approach</div>
+        <h2 id="work-intro-title">Practical help, guidance and <span>connection.</span></h2>
+        <p>Our mission is to strengthen families and the community through education in order to reduce isolation, build
+          connections within and between families, and throughout the community.</p>
+        <p>From immediate crisis support to referrals and everyday resources, our work is organized around helping
+          people find a safer, more supported next step.</p>
+      </div>
+    </div>
+  </section>
 
   <section class="services-carousel-section" id="our-services">
 
-      <div class="site-container">
+    <div class="site-container">
 
-        <div class="services-carousel-heading">
-          <div>
-            <span class="services-eyebrow">
-              <span></span> WHAT WE DO
-            </span>
-            <h2>Services that make a <em>difference.</em></h2>
-            <p>
-              Practical support, guidance and resources to help
-              individuals and families build a stronger future.
-            </p>
-          </div>
-
-          <div class="services-carousel-controls">
-            <button class="services-prev" aria-label="Previous services">
-              <i class="fa-solid fa-arrow-left"></i>
-            </button>
-
-            <button class="services-next" aria-label="Next services">
-              <i class="fa-solid fa-arrow-right"></i>
-            </button>
-          </div>
+      <div class="services-carousel-heading">
+        <div>
+          <span class="services-eyebrow">
+            <span></span> WHAT WE DO
+          </span>
+          <h2>Services that make a <em>difference.</em></h2>
+          <p>
+            Practical support, guidance and resources to help
+            individuals and families build a stronger future.
+          </p>
         </div>
 
-        <div class="services-carousel">
-          <div class="services-track">
+        <div class="services-carousel-controls">
+          <button class="services-prev" aria-label="Previous services">
+            <i class="fa-solid fa-arrow-left"></i>
+          </button>
 
-            <article class="service-card">
-              <div class="service-card__visual visual-coral">
-                <i class="fa-solid fa-phone-volume"></i>
-              </div>
-              <span class="service-card__number">01</span>
-              <h3>24/7 Hotline for Support Counseling</h3>
-              <span class="service-card__link">WAFAA SUPPORT <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-            </article>
-
-            <article class="service-card">
-              <div class="service-card__visual visual-blue">
-                <i class="fa-solid fa-people-arrows-left-right"></i>
-              </div>
-              <span class="service-card__number">02</span>
-              <h3>Referrals for Assistance</h3>
-              <span class="service-card__link">FAMILY SUPPORT <i
-                  class="fa-solid fa-arrow-up-right-from-square"></i></span>
-            </article>
-
-            <article class="service-card">
-              <div class="service-card__visual visual-lavender">
-                <i class="fa-solid fa-child-reaching"></i>
-              </div>
-              <span class="service-card__number">03</span>
-              <h3>Children's Therapy</h3>
-              <span class="service-card__link">CHILD WELLNESS <i
-                  class="fa-solid fa-arrow-up-right-from-square"></i></span>
-            </article>
-
-            <article class="service-card">
-              <div class="service-card__visual visual-navy">
-                <i class="fa-solid fa-hands-holding-child"></i>
-              </div>
-              <span class="service-card__number">04</span>
-              <h3>Crisis Intervention</h3>
-              <span class="service-card__link">URGENT SUPPORT <i
-                  class="fa-solid fa-arrow-up-right-from-square"></i></span>
-            </article>
-
-            <article class="service-card">
-              <div class="service-card__visual visual-blue">
-                <i class="fa-solid fa-route"></i>
-              </div>
-              <span class="service-card__number">05</span>
-              <h3>Career Development</h3>
-              <span class="service-card__link">CAREER GUIDANCE <i
-                  class="fa-solid fa-arrow-up-right-from-square"></i></span>
-            </article>
-
-            <article class="service-card">
-              <div class="service-card__visual visual-coral">
-                <i class="fa-solid fa-scale-balanced"></i>
-              </div>
-              <span class="service-card__number">06</span>
-              <h3>Court Assistance</h3>
-              <span class="service-card__link">PRACTICAL SUPPORT <i
-                  class="fa-solid fa-arrow-up-right-from-square"></i></span>
-            </article>
-
-            <article class="service-card">
-              <div class="service-card__visual visual-lavender">
-                <i class="fa-solid fa-globe"></i>
-              </div>
-              <span class="service-card__number">07</span>
-              <h3>Cultural Sensitivity Training</h3>
-              <span class="service-card__link">COMMUNITY <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-            </article>
-
-            <article class="service-card">
-              <div class="service-card__visual visual-green">
-                <i class="fa-solid fa-basket-shopping"></i>
-              </div>
-              <span class="service-card__number">08</span>
-              <h3>Food Pantry</h3>
-              <span class="service-card__link">BASIC NEEDS <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-            </article>
-
-            <article class="service-card">
-              <div class="service-card__visual visual-coral">
-                <i class="fa-solid fa-hands-holding-circle"></i>
-              </div>
-              <span class="service-card__number">09</span>
-              <h3>Foster Parent Assistance</h3>
-              <span class="service-card__link">FAMILY CARE <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-            </article>
-
-            <article class="service-card">
-              <div class="service-card__visual visual-blue">
-                <i class="fa-solid fa-file-lines"></i>
-              </div>
-              <span class="service-card__number">10</span>
-              <h3>Immigration Paperwork</h3>
-              <span class="service-card__link">DOCUMENTATION <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-            </article>
-
-            <article class="service-card">
-              <div class="service-card__visual visual-lavender">
-                <i class="fa-solid fa-language"></i>
-              </div>
-              <span class="service-card__number">11</span>
-              <h3>Translation Assistance</h3>
-              <span class="service-card__link">ACCESSIBILITY <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-            </article>
-
-            <article class="service-card">
-              <div class="service-card__visual visual-navy">
-                <i class="fa-solid fa-comments"></i>
-              </div>
-              <span class="service-card__number">12</span>
-              <h3>Anger Management</h3>
-              <span class="service-card__link">PERSONAL GROWTH <i
-                  class="fa-solid fa-arrow-up-right-from-square"></i></span>
-            </article>
-
-            <article class="service-card">
-              <div class="service-card__visual visual-green">
-                <i class="fa-solid fa-house-chimney"></i>
-              </div>
-              <span class="service-card__number">13</span>
-              <h3>Social Services, Housing, Medical Insurance & Food Stamps</h3>
-              <span class="service-card__link">COMMUNITY RESOURCES <i
-                  class="fa-solid fa-arrow-up-right-from-square"></i></span>
-            </article>
-
-          </div>
+          <button class="services-next" aria-label="Next services">
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
         </div>
-
-        <div class="services-carousel-footer">
-          <div class="services-progress">
-            <span class="services-progress__bar"></span>
-          </div>
-
-          <div class="services-counter">
-            <span class="services-current">01</span>
-            <span class="services-counter__separator">/</span>
-            <span>13</span>
-          </div>
-        </div>
-
       </div>
 
-    </section>
+      <div class="services-carousel">
+        <div class="services-track">
+
+          <article class="service-card">
+            <div class="service-card__visual visual-coral">
+              <i class="fa-solid fa-phone-volume"></i>
+            </div>
+            <span class="service-card__number">01</span>
+            <h3>24/7 Hotline for Support Counseling</h3>
+            <span class="service-card__link">WAFAA SUPPORT <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__visual visual-blue">
+              <i class="fa-solid fa-people-arrows-left-right"></i>
+            </div>
+            <span class="service-card__number">02</span>
+            <h3>Referrals for Assistance</h3>
+            <span class="service-card__link">FAMILY SUPPORT <i
+                class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__visual visual-lavender">
+              <i class="fa-solid fa-child-reaching"></i>
+            </div>
+            <span class="service-card__number">03</span>
+            <h3>Children's Therapy</h3>
+            <span class="service-card__link">CHILD WELLNESS <i
+                class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__visual visual-navy">
+              <i class="fa-solid fa-hands-holding-child"></i>
+            </div>
+            <span class="service-card__number">04</span>
+            <h3>Crisis Intervention</h3>
+            <span class="service-card__link">URGENT SUPPORT <i
+                class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__visual visual-blue">
+              <i class="fa-solid fa-route"></i>
+            </div>
+            <span class="service-card__number">05</span>
+            <h3>Career Development</h3>
+            <span class="service-card__link">CAREER GUIDANCE <i
+                class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__visual visual-coral">
+              <i class="fa-solid fa-scale-balanced"></i>
+            </div>
+            <span class="service-card__number">06</span>
+            <h3>Court Assistance</h3>
+            <span class="service-card__link">PRACTICAL SUPPORT <i
+                class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__visual visual-lavender">
+              <i class="fa-solid fa-globe"></i>
+            </div>
+            <span class="service-card__number">07</span>
+            <h3>Cultural Sensitivity Training</h3>
+            <span class="service-card__link">COMMUNITY <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__visual visual-green">
+              <i class="fa-solid fa-basket-shopping"></i>
+            </div>
+            <span class="service-card__number">08</span>
+            <h3>Food Pantry</h3>
+            <span class="service-card__link">BASIC NEEDS <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__visual visual-coral">
+              <i class="fa-solid fa-hands-holding-circle"></i>
+            </div>
+            <span class="service-card__number">09</span>
+            <h3>Foster Parent Assistance</h3>
+            <span class="service-card__link">FAMILY CARE <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__visual visual-blue">
+              <i class="fa-solid fa-file-lines"></i>
+            </div>
+            <span class="service-card__number">10</span>
+            <h3>Immigration Paperwork</h3>
+            <span class="service-card__link">DOCUMENTATION <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__visual visual-lavender">
+              <i class="fa-solid fa-language"></i>
+            </div>
+            <span class="service-card__number">11</span>
+            <h3>Translation Assistance</h3>
+            <span class="service-card__link">ACCESSIBILITY <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__visual visual-navy">
+              <i class="fa-solid fa-comments"></i>
+            </div>
+            <span class="service-card__number">12</span>
+            <h3>Anger Management</h3>
+            <span class="service-card__link">PERSONAL GROWTH <i
+                class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </article>
+
+          <article class="service-card">
+            <div class="service-card__visual visual-green">
+              <i class="fa-solid fa-house-chimney"></i>
+            </div>
+            <span class="service-card__number">13</span>
+            <h3>Social Services, Housing, Medical Insurance & Food Stamps</h3>
+            <span class="service-card__link">COMMUNITY RESOURCES <i
+                class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </article>
+
+        </div>
+      </div>
+
+      <div class="services-carousel-footer">
+        <div class="services-progress">
+          <span class="services-progress__bar"></span>
+        </div>
+
+        <div class="services-counter">
+          <span class="services-current">01</span>
+          <span class="services-counter__separator">/</span>
+          <span>13</span>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
 
   <section class="work-gallery-section section-padding" id="work-gallery" aria-labelledby="work-gallery-title">
     <div class="wrap">
@@ -2717,8 +2781,8 @@
           any photo to view its title and description.</p>
       </div>
       <div class="workshops-filter notary-reveal" role="tablist" aria-label="Our Work gallery filters"><button
-          class="active" type="button" data-workshop-filter="all" role="tab" aria-selected="true">All Work</button><button
-          type="button" data-workshop-filter="community" role="tab" aria-selected="false">Community
+          class="active" type="button" data-workshop-filter="all" role="tab" aria-selected="true">All
+          Work</button><button type="button" data-workshop-filter="community" role="tab" aria-selected="false">Community
           Programs</button><button type="button" data-workshop-filter="law" role="tab" aria-selected="false">Law Day
           Workshop</button><button type="button" data-workshop-filter="housing" role="tab"
           aria-selected="false">Anti-Discrimination Housing Workshop</button><button type="button"
@@ -2790,7 +2854,8 @@
               page.</span></figcaption>
         </figure>
         <figure class="workshop-item notary-reveal zoom" data-workshop-type="yoga"><img
-            src="https://www.wafaaorganization.org/wp-content/uploads/2020/07/12.-1.jpg" alt="Yoga Class" loading="lazy">
+            src="https://www.wafaaorganization.org/wp-content/uploads/2020/07/12.-1.jpg" alt="Yoga Class"
+            loading="lazy">
           <figcaption class="workshop-caption"><strong>Yoga Class</strong><span>Official image from WAFAA’s workshops
               page.</span></figcaption>
         </figure>
@@ -2802,7 +2867,7 @@
       </div>
     </div>
   </section>
-  
+
   <section class="notary-cta" id="contact" aria-labelledby="work-cta-title">
     <div class="wrap">
       <div class="notary-cta-card notary-reveal zoom">
@@ -2817,7 +2882,7 @@
       </div>
     </div>
   </section>
-  
+
   <section class="notary-related" aria-labelledby="related-title">
     <div class="wrap">
       <div class="notary-related-head"><span class="tag">Explore more</span>
@@ -2825,19 +2890,31 @@
       </div>
       <div class="notary-related-grid"><a class="notary-related-link notary-reveal"
           href="/components/about%20us/Our_history.html">Our History <span>→</span></a><a
-          class="notary-related-link notary-reveal" href="/components/about%20us/About_the_founder.html">About the Founder
+          class="notary-related-link notary-reveal" href="/components/about%20us/About_the_founder.html">About the
+          Founder
           <span>→</span></a><a class="notary-related-link notary-reveal"
           href="/components/our_services/Crisis_intervention_therapy.html">Crisis Intervention Therapy
           <span>→</span></a><a class="notary-related-link notary-reveal"
           href="/components/our_services/Food_pantry_shelter.html">Food Pantry &amp; Shelter <span>→</span></a><a
-          class="notary-related-link notary-reveal" href="/components/our_services/Immigration_services.html">Immigration
+          class="notary-related-link notary-reveal"
+          href="/components/our_services/Immigration_services.html">Immigration
           Services <span>→</span></a><a class="notary-related-link notary-reveal"
           href="/components/our_services/more_services/More_services.html">More Services &amp; Workshops
           <span>→</span></a></div>
     </div>
   </section>
 
-  <div class="workshop-modal" id="workshop-modal" hidden role="dialog" aria-modal="true" aria-labelledby="workshop-modal-title"><div class="workshop-modal__panel"><button class="workshop-modal__close" id="workshop-modal-close" type="button" aria-label="Close photo preview"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button><img class="workshop-modal__image" id="workshop-modal-image" src="" alt=""><div class="workshop-modal__content"><h2 id="workshop-modal-title"></h2><p id="workshop-modal-description"></p></div></div></div>
+  <div class="workshop-modal" id="workshop-modal" hidden role="dialog" aria-modal="true"
+    aria-labelledby="workshop-modal-title">
+    <div class="workshop-modal__panel"><button class="workshop-modal__close" id="workshop-modal-close" type="button"
+        aria-label="Close photo preview"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button><img
+        class="workshop-modal__image" id="workshop-modal-image" src="" alt="">
+      <div class="workshop-modal__content">
+        <h2 id="workshop-modal-title"></h2>
+        <p id="workshop-modal-description"></p>
+      </div>
+    </div>
+  </div>
 </main>
 <footer class="site-footer">
 

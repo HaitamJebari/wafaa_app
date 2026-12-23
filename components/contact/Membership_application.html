@@ -475,271 +475,349 @@
 
     /* Main dropdown */
 
-    .nav-dropdown__menu {
-        position: absolute;
-        top: calc(100% + 12px);
-        left: 0;
+    .nav-dropdown {
+    position: relative;
+  }
 
-        width: 250px;
-        min-width: 250px;
-        max-height: none;
+  .nav-dropdown__toggle,
+  .submenu__toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
 
-        overflow: visible;
+    padding: 10px 14px;
 
-        padding: 10px;
+    border: none;
+    border-radius: 999px;
 
-        background: var(--paper);
-        border: 1px solid var(--line);
-        border-radius: 16px;
-        box-shadow: var(--shadow);
+    background: transparent;
+    color: var(--ink);
 
-        opacity: 0;
-        visibility: hidden;
-        pointer-events: none;
+    font-family: var(--sans);
+    font-size: .92rem;
+    font-weight: 500;
 
-        transform: translateY(10px);
+    cursor: pointer;
 
-        transition:
-            opacity .25s ease,
-            transform .25s ease,
-            visibility .25s ease;
+    transition:
+      background .25s ease,
+      color .25s ease;
+  }
 
-        z-index: 1000;
+  .nav-dropdown__toggle:hover,
+  .nav-dropdown__toggle[aria-expanded="true"] {
+    background: var(--lavender-soft);
+    color: var(--ink);
+  }
+
+  .nav-dropdown__toggle i,
+  .submenu__toggle i {
+    font-size: .75rem;
+    transition: transform .25s ease;
+  }
+
+  .nav-dropdown__toggle[aria-expanded="true"]>i,
+  .submenu__toggle[aria-expanded="true"]>i {
+    transform: rotate(180deg);
+  }
+
+  /* Main dropdown */
+
+  .nav-dropdown__menu {
+    position: absolute;
+    top: calc(100% + 12px);
+    left: 0;
+
+    width: 250px;
+    min-width: 250px;
+    max-height: none;
+
+    overflow: visible;
+
+    padding: 10px;
+
+    background: var(--paper);
+    border: 1px solid #e8e3db;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(31, 42, 55, .08);
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transform: translateY(10px);
+
+    transition:
+      opacity .25s ease,
+      transform .25s ease,
+      visibility .25s ease;
+
+    z-index: 1000;
+  }
+
+  /* Small dropdown arrow */
+
+  .nav-dropdown__menu::before {
+    content: "";
+    position: absolute;
+    top: -7px;
+    left: 24px;
+
+    width: 13px;
+    height: 13px;
+
+    background: var(--paper);
+    border-top: 1px solid #e8e3db;
+    border-left: 1px solid #e8e3db;
+
+    transform: rotate(45deg);
+  }
+
+  /* Open dropdown */
+
+  .nav-dropdown.open>.nav-dropdown__menu {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+
+  /* Dropdown links */
+
+  .nav-dropdown__menu>a {
+    display: block;
+
+    padding: 11px 13px;
+    border-radius: 9px;
+
+    color: var(--ink);
+    font-size: .88rem;
+    font-weight: 500;
+
+
+    transition:
+      background .2s ease,
+      color .2s ease,
+      padding .2s ease;
+  }
+
+  .nav-dropdown__menu>a:hover,
+  .submenu__menu a:hover {
+    background: var(--lavender-soft);
+    color: var(--coral-dark);
+  }
+
+  /* =========================== SUBMENU ============================== */
+
+  .submenu {
+    position: relative;
+    margin-top: 5px;
+    border-top: 1px solid #e8e3db;
+    padding-top: 5px;
+  }
+
+  .submenu__toggle {
+    width: 100%;
+    justify-content: space-between;
+    padding: 11px 13px;
+    border-radius: 9px;
+    font-size: .88rem;
+  }
+
+  .submenu__toggle:hover,
+  .submenu__toggle[aria-expanded="true"] {
+    background: var(--lavender-soft);
+  }
+
+  .submenu__menu {
+    position: absolute;
+    top: 0;
+    left: calc(100% + 5px);
+
+    width: 230px;
+    min-width: 230px;
+
+    padding: 10px;
+
+    background: var(--paper);
+    border: 1px solid #e8e3db;
+    box-shadow: 0 10px 30px rgba(31, 42, 55, .08);
+    border-radius: 9px;
+
+    display: block;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transform: translateX(8px);
+    transition: .25s ease;
+
+    z-index: 1002;
+  }
+
+
+  .submenu.open>.submenu__menu {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateX(4px);
+  }
+
+  .submenu__menu a {
+    display: block;
+    padding: 10px 12px;
+    border-radius: 9px;
+
+    color: var(--ink);
+    font-size: .85rem;
+
+    transition: .2s ease;
+  }
+
+  /* =========================== ACTIVE PAGE (dropdowns + submenu) ============================== */
+
+/* the button of the dropdown / submenu that contains the current page */
+.nav-dropdown__toggle.active,
+.submenu__toggle.active {
+    background: var(--lavender);
+    color: var(--ink);
+    font-weight: 600;
+}
+
+/* the current page inside the dropdown / submenu */
+.nav-dropdown__menu>a.active,
+.submenu__menu a.active {
+    position: relative;
+    background: var(--lavender-soft);
+    color: var(--coral-dark);
+    font-weight: 700;
+}
+
+.nav-dropdown__menu>a.active::before,
+.submenu__menu a.active::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 3px;
+    height: 55%;
+    border-radius: 3px;
+    background: var(--coral);
+    transform: translateY(-50%);
+}
+
+  /* =========================== MOBILE DROPDOWNS ============================== */
+
+  @media (max-width: 760px) {
+
+    nav#nav {
+      max-height: calc(100vh - 90px);
+      overflow-y: auto;
     }
 
-    /* Small dropdown arrow */
+    nav#nav ul {
+      align-items: stretch;
+    }
+
+    .nav-dropdown {
+      width: 100%;
+    }
+
+    .nav-dropdown__toggle {
+      width: 100%;
+      justify-content: space-between;
+      padding: 13px 14px;
+      border-radius: 10px;
+      font-size: .95rem;
+    }
+
+    .nav-dropdown__menu {
+      position: static;
+      
+      width:auto;
+      min-width: 0;
+      max-height: none;
+      overflow: visible;
+
+      display: none;
+
+      padding: 5px 0 5px 12px;
+      margin: 0;
+
+      background: transparent;
+      border: none;
+      border-radius: 0;
+      box-shadow: none;
+
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+
+      transform: none;
+      transition: none;
+    }
 
     .nav-dropdown__menu::before {
-        content: "";
-        position: absolute;
-        top: -7px;
-        left: 24px;
-
-        width: 13px;
-        height: 13px;
-
-        background: var(--paper);
-        border-top: 1px solid var(--line);
-        border-left: 1px solid var(--line);
-
-        transform: rotate(45deg);
+      display: none;
     }
-
-    /* Open dropdown */
 
     .nav-dropdown.open>.nav-dropdown__menu {
-        opacity: 1;
-        visibility: visible;
-        pointer-events: auto;
-        transform: translateY(0);
+      display: block;
     }
-
-    /* Dropdown links */
 
     .nav-dropdown__menu>a {
-        display: block;
-
-        padding: 11px 13px;
-        border-radius: 9px;
-
-        color: var(--ink);
-        font-size: .88rem;
-        font-weight: 500;
-
-
-        transition:
-            background .2s ease,
-            color .2s ease,
-            padding .2s ease;
+      padding: 11px 13px;
+      font-size: .9rem;
     }
-
-    .nav-dropdown__menu>a:hover,
-    .submenu__menu a:hover {
-        background: var(--lavender-soft);
-        color: var(--coral-dark);
-    }
-
-    /* =========================== SUBMENU ============================== */
 
     .submenu {
-        position: relative;
-        margin-top: 5px;
-        border-top: 1px solid var(--line);
-        padding-top: 5px;
+      border-top: 1px solid var(--line);
+      padding-top: 5px;
     }
 
-    .submenu__toggle {
-        width: 100%;
-        justify-content: space-between;
-        padding: 11px 13px;
-        border-radius: 9px;
-        font-size: .88rem;
-    }
-
-    .submenu__toggle:hover,
-    .submenu__toggle[aria-expanded="true"] {
-        background: var(--lavender-soft);
-    }
-
+    /* submenu opens INSIDE the list (under its button), not as a floating box on the right */
     .submenu__menu {
-        position: absolute;
-        top: 0;
-        left: calc(100% + 5px);
+      position: static;
+      display: none;
 
-        width: 230px;
-        min-width: 230px;
+      width: auto;
+      min-width: 0;
+      margin: 4px 0 6px 12px;
+      padding: 2px 0 2px 12px;
 
-        padding: 10px;
+      background: transparent;
+      border: 0;
+      border-left: 2px solid var(--coral);
+      border-radius: 0;
+      box-shadow: none;
 
-        background: var(--paper);
-        border: 1px solid var(--line);
-        box-shadow: var(--shadow);
-        border-radius: 9px;
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
 
-        display: block;
-
-        opacity: 0;
-        visibility: hidden;
-        pointer-events: none;
-
-        transform: translateX(8px);
-        transition: .25s ease;
-
-        z-index: 1002;
+      transform: none;
+      transition: none;
     }
-
 
     .submenu.open>.submenu__menu {
-        opacity: 1;
-        visibility: visible;
-        pointer-events: auto;
-        transform: translateX(4px);
+      display: block;
+      transform: none;
     }
 
     .submenu__menu a {
-        display: block;
-        padding: 10px 12px;
-        border-radius: 9px;
-
-        color: var(--ink);
-        font-size: .85rem;
-
-        transition: .2s ease;
+      padding: 11px 12px;
+      border-bottom: 1px solid var(--line);
+      border-radius: 0;
     }
 
-    /* =========================== ACTIVE PAGE (dropdowns + submenu) ============================== */
-
-    /* the button of the dropdown / submenu that contains the current page */
-    .nav-dropdown__toggle.active,
-    .submenu__toggle.active {
-        background: var(--lavender);
-        color: var(--ink);
-        font-weight: 600;
+    .submenu__menu a:last-child {
+      border-bottom: 0;
     }
 
-    /* the current page inside the dropdown / submenu */
-    .nav-dropdown__menu>a.active,
-    .submenu__menu a.active {
-        position: relative;
-        background: var(--lavender-soft);
-        color: var(--coral-dark);
-        font-weight: 700;
-    }
+  }
 
-    .nav-dropdown__menu>a.active::before,
-    .submenu__menu a.active::before {
-        content: "";
-        position: absolute;
-        left: 0;
-        top: 50%;
-        width: 3px;
-        height: 55%;
-        border-radius: 3px;
-        background: var(--coral);
-        transform: translateY(-50%);
-    }
-
-    /* =========================== MOBILE DROPDOWNS ============================== */
-
-    @media (max-width: 760px) {
-
-        nav#nav {
-            max-height: calc(100vh - 90px);
-            overflow-y: auto;
-        }
-
-        nav#nav ul {
-            align-items: stretch;
-        }
-
-        .nav-dropdown {
-            width: 100%;
-        }
-
-        .nav-dropdown__toggle {
-            width: 100%;
-            justify-content: space-between;
-            padding: 13px 14px;
-            border-radius: 10px;
-            font-size: .95rem;
-        }
-
-        .nav-dropdown__menu {
-            position: static;
-
-            min-width: 0;
-            max-height: none;
-            overflow: visible;
-
-            display: none;
-
-            padding: 5px 0 5px 12px;
-            margin: 0;
-
-            background: transparent;
-            border: none;
-            border-radius: 0;
-            box-shadow: none;
-
-            opacity: 1;
-            visibility: visible;
-            pointer-events: auto;
-
-            transform: none;
-            transition: none;
-        }
-
-        .nav-dropdown__menu::before {
-            display: none;
-        }
-
-        .nav-dropdown.open>.nav-dropdown__menu {
-            display: block;
-        }
-
-        .nav-dropdown__menu>a {
-            padding: 11px 13px;
-            font-size: .9rem;
-        }
-
-        .submenu {
-            margin-top: 5px;
-        }
-
-        .submenu__toggle {
-            padding: 12px 13px;
-            font-size: .9rem;
-        }
-
-        .submenu__menu {
-            padding-left: 12px;
-        }
-
-        .submenu__menu a {
-            padding: 11px 12px;
-        }
-
-    }
 
 
 
@@ -2515,7 +2593,7 @@
                             <a href="/components/our_services/Parenting_classes.html">
                                 Parenting Classes
                             </a>
-                            <a href="/components/our_services/Bill_insurance_assistance.html">
+                            <a href="/components/our_services/Insurance_assistance.html">
                                 Insurance Assistance
                             </a>
                             <a href="/components/our_services/Counseling_sessions.html">

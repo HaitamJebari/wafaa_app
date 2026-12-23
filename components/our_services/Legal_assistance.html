@@ -1691,8 +1691,30 @@
   .legal-hero::before { width: 430px; height: 430px; top: -160px; right: -100px; background: rgba(242,93,77,.18); animation: legal-float-a 14s ease-in-out infinite; }
   .legal-hero::after { width: 340px; height: 340px; bottom: -180px; left: -90px; background: rgba(222,217,245,.12); animation: legal-float-b 17s ease-in-out infinite; }
   .legal-hero .wrap { position: relative; z-index: 1; display: grid; grid-template-columns: 1.1fr .9fr; gap: 56px; align-items: center; padding: 84px 0 92px; }
-  .legal-crumbs { margin-bottom: 18px; color: rgba(255,255,255,.82); font-size: .88rem; }
-  .legal-crumbs a:hover { text-decoration: underline; }
+    .crumbs {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 56px;
+        color: rgba(255, 255, 255, .6);
+        font-size: 12px;
+        letter-spacing: .04em;
+    }
+
+    .crumbs a:hover {
+        color: #fff;
+    }
+
+    .crumbs i {
+        font-size: 9px;
+        opacity: .6;
+    }
+
+    .crumbs [aria-current] {
+        color: var(--peach);
+        font-weight: 600;
+    }
   .legal-eyebrow { display: inline-flex; align-items: center; gap: 8px; padding: 7px 15px; margin-bottom: 22px; border: 1px solid rgba(255,255,255,.2); border-radius: 999px; background: rgba(255,255,255,.14); font-size: .77rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
   .legal-eyebrow::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--coral); }
   .legal-hero h1 { max-width: 700px; margin-bottom: 20px; color: #fff; font-family: Fraunces, Georgia, serif; font-size: clamp(2.5rem, 5vw, 4.2rem); line-height: 1.08; }
@@ -1952,7 +1974,13 @@
   <section class="legal-hero" aria-labelledby="legal-title">
     <div class="wrap">
       <div class="legal-reveal left">
-        <div class="legal-crumbs"><a href="/">Home</a> &nbsp;/&nbsp; Legal Assistance</div>
+        <nav class="crumbs" aria-label="Breadcrumb">
+                    <a href="/">Home</a>
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                    <span>Our services</span>
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                    <span aria-current="page">Legal assistance</span>
+          </nav>
         <span class="legal-eyebrow">Legal Assistance</span>
         <h1 id="legal-title">Help for the legal <span>steps ahead.</span></h1>
         <p class="lead">If you are in need of legal assistance, WAFAA offers a wide variety of services through this program. Certified administrators are willing and able to help you legally.</p>

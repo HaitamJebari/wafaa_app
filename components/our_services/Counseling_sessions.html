@@ -321,14 +321,29 @@
       padding: 88px 0 96px;
     }
 
-    .crumbs {
-      font-size: .88rem;
-      color: #e3e2f2;
-      margin-bottom: 20px;
+      .crumbs {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 56px;
+        color: rgba(255, 255, 255, .6);
+        font-size: 12px;
+        letter-spacing: .04em;
     }
 
     .crumbs a:hover {
-      text-decoration: underline;
+        color: #fff;
+    }
+
+    .crumbs i {
+        font-size: 9px;
+        opacity: .6;
+    }
+
+    .crumbs [aria-current] {
+        color: var(--peach);
+        font-weight: 600;
     }
 
     .eyebrow {
@@ -5158,9 +5173,13 @@
     <div class="hero">
       <div class="wrap">
         <div>
-          <div class="crumbs"><a href="https://www.wafaaorganization.org/our-services/">Our Services </a>  /  Counseling
-            Sessions
-          </div>
+          <nav class="crumbs" aria-label="Breadcrumb">
+                    <a href="/">Home</a>
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                    <span>Our services</span>
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                    <span aria-current="page">Counseling sessions</span>
+          </nav>
           <span class="eyebrow">Counseling Sessions</span>
           <h1>Support that makes room for a steadier next step.</h1>
           <p class="lead">WAFAA offers confidential counseling support for individuals and families navigating stress,

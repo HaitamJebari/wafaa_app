@@ -7,7 +7,7 @@
   <link rel="icon" type="image/png" sizes="16x16" href="../../logo2.png">
   <title>Insurance Assistance | WAFAA</title>
   <meta name="description"
-    content="WAFAA bill and insurance assistance: practical guidance for budgeting, bills, former debts, public programs and insurance options.">
+    content="WAFAA insurance assistance: practical guidance for budgeting, bills, former debts, public programs and insurance options.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -1190,13 +1190,30 @@
     transition: transform .15s linear;
   }
 
-  .hero .crumbs {
-    font-size: .88rem;
-    opacity: .85;
-    margin-bottom: 18px;
-  }
+    .crumbs {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 56px;
+        color: rgba(255, 255, 255, .6);
+        font-size: 12px;
+        letter-spacing: .04em;
+    }
 
-  .hero .crumbs a:hover { text-decoration: underline; }
+    .crumbs a:hover {
+        color: #fff;
+    }
+
+    .crumbs i {
+        font-size: 9px;
+        opacity: .6;
+    }
+
+    .crumbs [aria-current] {
+        color: var(--peach);
+        font-weight: 600;
+    }
 
   .eyebrow {
       display: inline-flex;
@@ -1689,7 +1706,7 @@
     }
   }
 
-  /* =========================== BILL ASSISTANCE CONTENT ============================== */
+  /* =========================== INSURANCE ASSISTANCE CONTENT ============================== */
 
   /* Scroll reveal system used across the new WAFAA site */
   .reveal {
@@ -2373,9 +2390,13 @@
   <div class="hero">
     <div class="wrap">
       <div>
-        <div class="crumbs">
-          <a href="/">Home</a> &nbsp;/&nbsp; Insurance Assistance
-        </div>
+        <nav class="crumbs" aria-label="Breadcrumb">
+                    <a href="/">Home</a>
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                    <span>Our services</span>
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                    <span aria-current="page">Insurance assistance</span>
+          </nav>
         <span class="eyebrow">Insurance Assistance</span>
         <h1>Financial peace of mind, one step at a time.</h1>
         <p class="lead">When bills, former debts or insurance questions feel overwhelming, WAFAA can help you understand the next practical step.</p>
@@ -2526,7 +2547,7 @@
         <div class="cta-content">
           <span class="section-kicker">Ready when you are</span>
           <h2 id="cta-heading">Taking the first step can make a difference.</h2>
-          <p>If you would like to learn more about bill and insurance assistance, contact WAFAA or complete the client intake application. Our team is here to provide further information about the support available.</p>
+          <p>If you would like to learn more about insurance assistance, contact WAFAA or complete the client intake application. Our team is here to provide further information about the support available.</p>
           <div class="actions">
             <a class="btn btn-light" href="/components/contact/Client_intake.html">Client Intake Application &nbsp; →</a>
             <a class="btn btn-ghost" href="/components/contact/Contact_us.html">Contact WAFAA</a>

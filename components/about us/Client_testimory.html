@@ -1800,15 +1800,30 @@
     padding: 84px 0 92px;
   }
 
-  .notary-crumbs {
-    margin-bottom: 18px;
-    color: rgba(255, 255, 255, .82);
-    font-size: .88rem;
-  }
+    .crumbs {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 56px;
+        color: rgba(255, 255, 255, .6);
+        font-size: 12px;
+        letter-spacing: .04em;
+    }
 
-  .notary-crumbs a:hover {
-    text-decoration: underline;
-  }
+    .crumbs a:hover {
+        color: #fff;
+    }
+
+    .crumbs i {
+        font-size: 9px;
+        opacity: .6;
+    }
+
+    .crumbs [aria-current] {
+        color: var(--peach);
+        font-weight: 600;
+    }
 
   .notary-eyebrow {
     display: inline-flex;
@@ -3762,7 +3777,14 @@
     <section class="notary-hero" aria-labelledby="testimony-title">
       <div class="wrap">
         <div class="notary-reveal left">
-          <div class="notary-crumbs"><a href="/">Home</a> &nbsp;/&nbsp; Client Testimonies</div><span
+          <nav class="crumbs" aria-label="Breadcrumb">
+                    <a href="/">Home</a>
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                    <span>About us</span>
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                    <span aria-current="page">Client Testimony</span>
+          </nav>
+          <span
             class="notary-eyebrow">Client Testimonies</span>
           <h1 id="testimony-title">Stories of support, <span>strength and change.</span></h1>
           <p class="lead">Hear directly from clients, community members and interns who shared their experience with

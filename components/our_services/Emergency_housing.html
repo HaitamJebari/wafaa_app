@@ -1782,15 +1782,30 @@
     padding: 84px 0 92px;
   }
 
-  .housing-crumbs {
-    margin-bottom: 18px;
-    color: rgba(255, 255, 255, .82);
-    font-size: .88rem;
-  }
+    .crumbs {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 56px;
+        color: rgba(255, 255, 255, .6);
+        font-size: 12px;
+        letter-spacing: .04em;
+    }
 
-  .housing-crumbs a:hover {
-    text-decoration: underline;
-  }
+    .crumbs a:hover {
+        color: #fff;
+    }
+
+    .crumbs i {
+        font-size: 9px;
+        opacity: .6;
+    }
+
+    .crumbs [aria-current] {
+        color: var(--peach);
+        font-weight: 600;
+    }
 
   .housing-eyebrow {
     display: inline-flex;
@@ -2529,7 +2544,13 @@
     <section class="housing-hero" aria-labelledby="housing-title">
       <div class="wrap">
         <div class="housing-reveal">
-          <div class="housing-crumbs"><a href="/">Home</a> &nbsp;/&nbsp; Emergency Housing</div>
+          <nav class="crumbs" aria-label="Breadcrumb">
+                    <a href="/">Home</a>
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                    <span>Our services</span>
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                    <span aria-current="page">Emergency housing</span>
+          </nav>
           <span class="housing-eyebrow">Emergency Housing</span>
           <h1 id="housing-title">A safer place to find your <span>next step.</span></h1>
           <p class="lead">WAFAA offers emergency housing services for eligible people who are homeless, at immediate
