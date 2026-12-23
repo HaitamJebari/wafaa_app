@@ -700,7 +700,7 @@
         .nav-dropdown__menu {
             position: static;
 
-            width:auto;
+            width: auto;
             min-width: 0;
             max-height: none;
             overflow: visible;
@@ -736,49 +736,49 @@
             font-size: .9rem;
         }
 
-           .submenu {
-      border-top: 1px solid var(--line);
-      padding-top: 5px;
-    }
+        .submenu {
+            border-top: 1px solid var(--line);
+            padding-top: 5px;
+        }
 
-    /* submenu opens INSIDE the list (under its button), not as a floating box on the right */
-    .submenu__menu {
-      position: static;
-      display: none;
+        /* submenu opens INSIDE the list (under its button), not as a floating box on the right */
+        .submenu__menu {
+            position: static;
+            display: none;
 
-      width: auto;
-      min-width: 0;
-      margin: 4px 0 6px 12px;
-      padding: 2px 0 2px 12px;
+            width: auto;
+            min-width: 0;
+            margin: 4px 0 6px 12px;
+            padding: 2px 0 2px 12px;
 
-      background: transparent;
-      border: 0;
-      border-left: 2px solid var(--coral);
-      border-radius: 0;
-      box-shadow: none;
+            background: transparent;
+            border: 0;
+            border-left: 2px solid var(--coral);
+            border-radius: 0;
+            box-shadow: none;
 
-      opacity: 1;
-      visibility: visible;
-      pointer-events: auto;
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
 
-      transform: none;
-      transition: none;
-    }
+            transform: none;
+            transition: none;
+        }
 
-    .submenu.open>.submenu__menu {
-      display: block;
-      transform: none;
-    }
+        .submenu.open>.submenu__menu {
+            display: block;
+            transform: none;
+        }
 
-    .submenu__menu a {
-      padding: 11px 12px;
-      border-bottom: 1px solid var(--line);
-      border-radius: 0;
-    }
+        .submenu__menu a {
+            padding: 11px 12px;
+            border-bottom: 1px solid var(--line);
+            border-radius: 0;
+        }
 
-    .submenu__menu a:last-child {
-      border-bottom: 0;
-    }
+        .submenu__menu a:last-child {
+            border-bottom: 0;
+        }
 
     }
 
@@ -2718,7 +2718,7 @@
     /* =========================== VIDEOS SECTION ============================== */
     .videos {
         background: #fff;
-        padding:8em
+        padding: 8em
     }
 
     /* Match the Videos section styling from Parenting_classes.html */
@@ -5138,61 +5138,235 @@
         background: var(--paper, #fffdf9);
         color: var(--ink, #1a235c);
     }
-    .achievements-section .site-container { position: relative; z-index: 1; }
-    .achievements-heading { max-width: 760px; margin-bottom: 48px; }
-    .achievements-heading .eyebrow {
-        display:flex; align-items:center; gap:12px; margin-bottom:18px;
-        color:var(--coral,#f25d4d); font-size:11px; font-weight:800;
-        letter-spacing:.16em; text-transform:uppercase;
-    }
-    .achievements-heading .eyebrow span { width:30px; height:1px; background:currentColor; }
-    .achievements-heading h2 {
-        margin:0 0 16px; color:var(--ink,#1a235c);
-        font-family:"Fraunces",serif; font-size:clamp(40px,5vw,66px);
-        font-weight:500; line-height:1.05; letter-spacing:-.045em;
-    }
-    .achievements-heading h2 em { color:var(--coral,#f25d4d); font-weight:500; }
-    .achievements-heading p { max-width:620px; margin:0; color:var(--muted,#77788b); line-height:1.8; }
-    .achievements-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; }
-    .achievement-card {
-        display:flex; flex-direction:column; min-width:0; padding:12px;
-        border:1px solid rgba(26,35,92,.10); border-radius:18px;
-        background:#fff; box-shadow:0 12px 34px rgba(26,35,92,.07);
-        cursor:pointer; text-align:left; color:inherit;
-        transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease;
-    }
-    .achievement-card:hover { transform:translateY(-7px); box-shadow:0 20px 45px rgba(26,35,92,.13); border-color:rgba(242,93,77,.35); }
-    .achievement-card__image { width:100%; height:300px; display:block; object-fit:contain; background:#f8f5ef; border-radius:11px; }
-    .achievement-card__meta { display:flex; align-items:flex-start; justify-content:space-between; gap:12px; padding:17px 7px 8px; }
-    .achievement-card__meta h3 { margin:0 0 6px; font:600 17px/1.35 "Inter",sans-serif; color:var(--ink,#1a235c); }
-    .achievement-card__meta p { margin:0; color:var(--muted,#77788b); font-size:13px; line-height:1.55; }
-    .achievement-card__year { flex:none; color:var(--coral,#f25d4d); font-size:12px; font-weight:800; }
-    .achievement-card__zoom { flex:none; color:var(--ink,#1a235c); font-size:18px; }
-    .achievement-modal {
-        position:fixed; inset:0; z-index:99999; display:none; align-items:center; justify-content:center;
-        padding:24px; background:rgba(10,13,30,.88); backdrop-filter:blur(7px);
-    }
-    .achievement-modal.is-open { display:flex; }
-    .achievement-modal__dialog { position:relative; width:min(100%,1000px); max-height:92vh; display:flex; flex-direction:column; align-items:center; }
-    .achievement-modal__image { display:block; max-width:100%; max-height:78vh; width:auto; height:auto; object-fit:contain; border-radius:8px; background:#fff; }
-    .achievement-modal__caption { margin:14px 50px 0; color:#fff; text-align:center; font-size:14px; line-height:1.5; }
-    .achievement-modal__close {
-        position:absolute; top:-18px; right:-18px; width:44px; height:44px; border:1px solid rgba(255,255,255,.35);
-        border-radius:50%; background:#fff; color:var(--ink,#1a235c); font-size:25px; cursor:pointer;
-    }
-    body.achievement-modal-open { overflow:hidden; }
-    [data-achievement-reveal] { opacity:0; transform:translateY(28px); transition:opacity .75s ease,transform .75s ease; }
-    [data-achievement-reveal].is-visible { opacity:1; transform:translateY(0); }
-    @media(max-width:900px) { .achievements-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .achievement-card__image { height:270px; } }
-    @media(max-width:600px) {
-        .achievements-section { padding:72px 0; }
-        .achievements-grid { grid-template-columns:1fr; gap:18px; }
-        .achievement-card__image { height:320px; }
-        .achievement-modal { padding:16px; }
-        .achievement-modal__close { top:-14px; right:-8px; }
-    }
-    /* =========================== END ACHIEVEMENTS GALLERY ============================== */
 
+    .achievements-section .site-container {
+        position: relative;
+        z-index: 1;
+    }
+
+    .achievements-heading {
+        max-width: 760px;
+        margin-bottom: 48px;
+    }
+
+    .achievements-heading .eyebrow {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 18px;
+        color: var(--coral, #f25d4d);
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: .16em;
+        text-transform: uppercase;
+    }
+
+    .achievements-heading .eyebrow span {
+        width: 30px;
+        height: 1px;
+        background: currentColor;
+    }
+
+    .achievements-heading h2 {
+        margin: 0 0 16px;
+        color: var(--ink, #1a235c);
+        font-family: "Fraunces", serif;
+        font-size: clamp(40px, 5vw, 66px);
+        font-weight: 500;
+        line-height: 1.05;
+        letter-spacing: -.045em;
+    }
+
+    .achievements-heading h2 em {
+        color: var(--coral, #f25d4d);
+        font-weight: 500;
+    }
+
+    .achievements-heading p {
+        max-width: 620px;
+        margin: 0;
+        color: var(--muted, #77788b);
+        line-height: 1.8;
+    }
+
+    .achievements-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 24px;
+    }
+
+    .achievement-card {
+        display: flex;
+        flex-direction: column;
+        min-width: 0;
+        padding: 12px;
+        border: 1px solid rgba(26, 35, 92, .10);
+        border-radius: 18px;
+        background: #fff;
+        box-shadow: 0 12px 34px rgba(26, 35, 92, .07);
+        cursor: pointer;
+        text-align: left;
+        color: inherit;
+        transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease;
+    }
+
+    .achievement-card:hover {
+        transform: translateY(-7px);
+        box-shadow: 0 20px 45px rgba(26, 35, 92, .13);
+        border-color: rgba(242, 93, 77, .35);
+    }
+
+    .achievement-card__image {
+        width: 100%;
+        height: 300px;
+        display: block;
+        object-fit: contain;
+        background: #f8f5ef;
+        border-radius: 11px;
+    }
+
+    .achievement-card__meta {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 17px 7px 8px;
+    }
+
+    .achievement-card__meta h3 {
+        margin: 0 0 6px;
+        font: 600 17px/1.35 "Inter", sans-serif;
+        color: var(--ink, #1a235c);
+    }
+
+    .achievement-card__meta p {
+        margin: 0;
+        color: var(--muted, #77788b);
+        font-size: 13px;
+        line-height: 1.55;
+    }
+
+    .achievement-card__year {
+        flex: none;
+        color: var(--coral, #f25d4d);
+        font-size: 12px;
+        font-weight: 800;
+    }
+
+    .achievement-card__zoom {
+        flex: none;
+        color: var(--ink, #1a235c);
+        font-size: 18px;
+    }
+
+    .achievement-modal {
+        position: fixed;
+        inset: 0;
+        z-index: 99999;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+        background: rgba(10, 13, 30, .88);
+        backdrop-filter: blur(7px);
+    }
+
+    .achievement-modal.is-open {
+        display: flex;
+    }
+
+    .achievement-modal__dialog {
+        position: relative;
+        width: min(100%, 1000px);
+        max-height: 92vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .achievement-modal__image {
+        display: block;
+        max-width: 100%;
+        max-height: 78vh;
+        width: auto;
+        height: auto;
+        object-fit: contain;
+        border-radius: 8px;
+        background: #fff;
+    }
+
+    .achievement-modal__caption {
+        margin: 14px 50px 0;
+        color: #fff;
+        text-align: center;
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .achievement-modal__close {
+        position: absolute;
+        top: -18px;
+        right: -18px;
+        width: 44px;
+        height: 44px;
+        border: 1px solid rgba(255, 255, 255, .35);
+        border-radius: 50%;
+        background: #fff;
+        color: var(--ink, #1a235c);
+        font-size: 25px;
+        cursor: pointer;
+    }
+
+    body.achievement-modal-open {
+        overflow: hidden;
+    }
+
+    [data-achievement-reveal] {
+        opacity: 0;
+        transform: translateY(28px);
+        transition: opacity .75s ease, transform .75s ease;
+    }
+
+    [data-achievement-reveal].is-visible {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    @media(max-width:900px) {
+        .achievements-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .achievement-card__image {
+            height: 270px;
+        }
+    }
+
+    @media(max-width:600px) {
+        .achievements-section {
+            padding: 72px 0;
+        }
+
+        .achievements-grid {
+            grid-template-columns: 1fr;
+            gap: 18px;
+        }
+
+        .achievement-card__image {
+            height: 320px;
+        }
+
+        .achievement-modal {
+            padding: 16px;
+        }
+
+        .achievement-modal__close {
+            top: -14px;
+            right: -8px;
+        }
+    }
+
+    /* =========================== END ACHIEVEMENTS GALLERY ============================== */
 </style>
 
 <body>
@@ -5492,7 +5666,7 @@
                     </p>
 
                     <div class="hero__actions">
-                        <a class="btn btn-accent" href="#contact">Get help now</a>
+                        <a class="btn btn-accent" href="./components/contact/Contact_us.html">Get help now</a>
                         <a class="button button--ghost-light" href="#work">See our work</a>
                     </div>
 
@@ -5732,7 +5906,7 @@
                 <div class="work__footer" data-reveal="up" data-delay="2">
                     <span>Need help finding the right starting point?</span>
 
-                    <a class="text-link text-link--light" href="#contact">
+                    <a class="text-link text-link--light" href="./components/contact/Contact_us.html">
                         Talk to our team <span>↗</span>
                     </a>
                 </div>
@@ -5801,7 +5975,7 @@
                         <span class="signature">Wafaa Saad</span>
                     </div>
 
-                    <a class="text-link founder__link" href="https://www.facebook.com/wsaad12">
+                    <a class="text-link founder__link" href="https://www.facebook.com/wsaad12" target="_blank">
                         Connect with WAFAA
                     </a>
 
@@ -5843,54 +6017,82 @@
                 <div class="achievements-heading" data-achievement-reveal>
                     <div class="eyebrow"><span></span> A HISTORY OF RECOGNITION</div>
                     <h2 id="achievements-title">Our <em>achievements.</em></h2>
-                    <p>Milestones recognizing WAFAA's commitment to families, community service, and peace. Select any certificate to view it in detail.</p>
+                    <p>Milestones recognizing WAFAA's commitment to families, community service, and peace. Select any
+                        certificate to view it in detail.</p>
                 </div>
-
+        
                 <div class="achievements-grid">
-                    <button class="achievement-card" type="button"
-                        data-achievement-reveal
+                    <button class="achievement-card" type="button" data-achievement-reveal
                         data-image="https://www.wafaaorganization.org/imgs/awards/best-parent.jpg"
                         data-title="Parents of the Year Recognition" data-year="2012">
-                        <img class="achievement-card__image" src="https://www.wafaaorganization.org/imgs/awards/best-parent.jpg" alt="Letter from New Jersey Governor Chris Christie recognizing Parents of the Year 2012" loading="lazy">
-                        <span class="achievement-card__meta"><span><h3>Parents of the Year Recognition</h3><p>Recognition from Governor Chris Christie</p></span><span class="achievement-card__year">2012</span><span class="achievement-card__zoom" aria-hidden="true">↗</span></span>
+                        <img class="achievement-card__image" src="https://www.wafaaorganization.org/imgs/awards/best-parent.jpg"
+                            alt="Letter from New Jersey Governor Chris Christie recognizing Parents of the Year 2012"
+                            loading="lazy">
+                        <span class="achievement-card__meta"><span>
+                                <h3>Parents of the Year Recognition</h3>
+                                <p>Recognition from Governor Chris Christie</p>
+                            </span><span class="achievement-card__year">2012</span><span class="achievement-card__zoom"
+                                aria-hidden="true">↗</span></span>
                     </button>
-
-                    <button class="achievement-card" type="button"
-                        data-achievement-reveal
+        
+                    <button class="achievement-card" type="button" data-achievement-reveal
                         data-image="https://www.wafaaorganization.org/imgs/awards/passaic-cert-of-recognition.jpg"
                         data-title="Passaic County Certificate of Recognition" data-year="2011">
-                        <img class="achievement-card__image" src="https://www.wafaaorganization.org/imgs/awards/passaic-cert-of-recognition.jpg" alt="Passaic County Board of Chosen Freeholders Certificate of Recognition awarded to Wafaa Saad" loading="lazy">
-                        <span class="achievement-card__meta"><span><h3>Passaic County Recognition</h3><p>Certificate of Recognition for community service</p></span><span class="achievement-card__year">2011</span><span class="achievement-card__zoom" aria-hidden="true">↗</span></span>
+                        <img class="achievement-card__image"
+                            src="https://www.wafaaorganization.org/imgs/awards/passaic-cert-of-recognition.jpg"
+                            alt="Passaic County Board of Chosen Freeholders Certificate of Recognition awarded to Wafaa Saad"
+                            loading="lazy">
+                        <span class="achievement-card__meta"><span>
+                                <h3>Passaic County Recognition</h3>
+                                <p>Certificate of Recognition for community service</p>
+                            </span><span class="achievement-card__year">2011</span><span class="achievement-card__zoom"
+                                aria-hidden="true">↗</span></span>
                     </button>
-
-                    <button class="achievement-card" type="button"
-                        data-achievement-reveal
+        
+                    <button class="achievement-card" type="button" data-achievement-reveal
                         data-image="https://www.wafaaorganization.org/imgs/awards/special.jpg"
                         data-title="Special Congressional Recognition" data-year="2011">
-                        <img class="achievement-card__image" src="https://www.wafaaorganization.org/imgs/awards/special.jpg" alt="Certificate of Special Congressional Recognition presented to Wafaa Saad" loading="lazy">
-                        <span class="achievement-card__meta"><span><h3>Special Congressional Recognition</h3><p>Presented during Women's History Month</p></span><span class="achievement-card__year">2011</span><span class="achievement-card__zoom" aria-hidden="true">↗</span></span>
+                        <img class="achievement-card__image" src="https://www.wafaaorganization.org/imgs/awards/special.jpg"
+                            alt="Certificate of Special Congressional Recognition presented to Wafaa Saad" loading="lazy">
+                        <span class="achievement-card__meta"><span>
+                                <h3>Special Congressional Recognition</h3>
+                                <p>Presented during Women's History Month</p>
+                            </span><span class="achievement-card__year">2011</span><span class="achievement-card__zoom"
+                                aria-hidden="true">↗</span></span>
                     </button>
-
-                    <button class="achievement-card" type="button"
-                        data-achievement-reveal
+        
+                    <button class="achievement-card" type="button" data-achievement-reveal
                         data-image="https://www.wafaaorganization.org/imgs/awards/Assemblywoman.jpg"
                         data-title="Women's History Month Commendation" data-year="2011">
-                        <img class="achievement-card__image" src="https://www.wafaaorganization.org/imgs/awards/Assemblywoman.jpg" alt="Legislative commendation by Assemblywoman Elise Evans honoring Wafaa Saad" loading="lazy">
-                        <span class="achievement-card__meta"><span><h3>Women's History Month Commendation</h3><p>Legislative commendation by Assemblywoman Elise Evans</p></span><span class="achievement-card__year">2011</span><span class="achievement-card__zoom" aria-hidden="true">↗</span></span>
+                        <img class="achievement-card__image"
+                            src="https://www.wafaaorganization.org/imgs/awards/Assemblywoman.jpg"
+                            alt="Legislative commendation by Assemblywoman Elise Evans honoring Wafaa Saad" loading="lazy">
+                        <span class="achievement-card__meta"><span>
+                                <h3>Women's History Month Commendation</h3>
+                                <p>Legislative commendation by Assemblywoman Elise Evans</p>
+                            </span><span class="achievement-card__year">2011</span><span class="achievement-card__zoom"
+                                aria-hidden="true">↗</span></span>
                     </button>
-
-                    <button class="achievement-card" type="button"
-                        data-achievement-reveal
+        
+                    <button class="achievement-card" type="button" data-achievement-reveal
                         data-image="https://www.wafaaorganization.org/imgs/awards/embassador-of-peace.png"
                         data-title="Ambassador for Peace" data-year="2010">
-                        <img class="achievement-card__image" src="https://www.wafaaorganization.org/imgs/awards/embassador-of-peace.png" alt="Ambassador for Peace certificate from the Universal Peace Federation awarded to Wafaa Saad" loading="lazy">
-                        <span class="achievement-card__meta"><span><h3>Ambassador for Peace</h3><p>Awarded by the Universal Peace Federation</p></span><span class="achievement-card__year">2010</span><span class="achievement-card__zoom" aria-hidden="true">↗</span></span>
+                        <img class="achievement-card__image"
+                            src="https://www.wafaaorganization.org/imgs/awards/embassador-of-peace.png"
+                            alt="Ambassador for Peace certificate from the Universal Peace Federation awarded to Wafaa Saad"
+                            loading="lazy">
+                        <span class="achievement-card__meta"><span>
+                                <h3>Ambassador for Peace</h3>
+                                <p>Awarded by the Universal Peace Federation</p>
+                            </span><span class="achievement-card__year">2010</span><span class="achievement-card__zoom"
+                                aria-hidden="true">↗</span></span>
                     </button>
                 </div>
             </div>
         </section>
-
-        <div class="achievement-modal" id="achievement-modal" role="dialog" aria-modal="true" aria-label="Achievement certificate preview">
+        
+        <div class="achievement-modal" id="achievement-modal" role="dialog" aria-modal="true"
+            aria-label="Achievement certificate preview">
             <div class="achievement-modal__dialog">
                 <button class="achievement-modal__close" type="button" aria-label="Close certificate preview">&times;</button>
                 <img class="achievement-modal__image" src="" alt="">
@@ -6105,7 +6307,7 @@
                         <h3>Make a donation</h3>
                         <p>Your contribution helps increase outreach, build a safe haven and make essential aid
                             accessible. All
-                            donations are tax deductible.</p><a class="btn btn-paypal" href="https://www.paypal.com/"
+                            donations are tax deductible.</p><a class="btn btn-paypal" href="./components/contribute/Visit_paypal.html"
                             target="_blank">Visit PayPal ↗</a><span class="support-card__foot">✓ 100% of proceeds
                             support the
                             cause</span>
@@ -6115,7 +6317,7 @@
                         <h3>Volunteer with us</h3>
                         <p>Volunteers are indispensable. Gain meaningful experience in the charitable sector while
                             bringing
-                            practical care to your community.</p><a class="btn btn-accent" href="#contact"
+                            practical care to your community.</p><a class="btn btn-accent" href="./components/contribute/Volunteer.html"
                             data-form-kind="volunteer">Become a volunteer ↗</a><span class="support-card__foot">✦
                             College and
                             high-school credit pathways</span>
@@ -6127,7 +6329,7 @@
                         <p>Small, practical items can make a big difference for families finding their footing.</p>
                         <div class="donation-chips"><span>Food &amp; pantry
                                 goods</span><span>Toys</span><span>Furniture</span><span>Hygiene care</span></div><a
-                            class="text-link" href="#contact">Arrange a drop-off ↗</a>
+                            class="text-link" href="./components/contact/Contact_us.html">Arrange a drop-off ↗</a>
                     </article>
                 </div>
             </div>
@@ -6292,9 +6494,9 @@
                 <h2>Need support today, <em>or want to help another family?</em></h2>
             </div>
             <div class="footer-cta__actions">
-                <a class="footer-btn footer-btn--primary" href="#contact"><i class="fa-solid fa-hand-holding-heart"
+                <a class="footer-btn footer-btn--primary" href="./components/contact/Contact_us.html"><i class="fa-solid fa-hand-holding-heart"
                         aria-hidden="true"></i> Get help now</a>
-                <a class="footer-btn footer-btn--outline" href="#support"><i class="fa-solid fa-heart"
+                <a class="footer-btn footer-btn--outline" href="./components/contribute/Visit_paypal.html"><i class="fa-solid fa-heart"
                         aria-hidden="true"></i> Donate</a>
                 <a class="footer-btn footer-btn--outline" href="tel:9737662406"><i class="fa-solid fa-phone"
                         aria-hidden="true"></i> Call us</a>
@@ -6325,16 +6527,16 @@
                 <div>
                     <h3>Explore</h3>
                     <ul>
-                        <li><a href="#work">Our work</a></li>
-                        <li><a href="#about">Who we are</a></li>
-                        <li><a href="#programs">Programs</a></li>
+                        <li><a href="./components/about us/Our_work.html">Our work</a></li>
+                        <li><a href="./components/about us/Our_history.html">Who we are</a></li>
+                        <li><a href="./components/our_services/more_services/More_services.html">Programs</a></li>
                     </ul>
                 </div>
                 <div>
                     <h3>Get involved</h3>
                     <ul>
-                        <li><a href="#support">Donate</a></li>
-                        <li><a href="#contact" data-form-kind="volunteer">Volunteer</a></li>
+                        <li><a href="./components/contribute/Visit_paypal.html">Donate</a></li>
+                        <li><a href="./components/contribute/Volunteer.html" data-form-kind="volunteer">Volunteer</a></li>
                         <li><a href="/assets/Arabic_Brochure.pdf" target="_blank"
                                 rel="noopener">Arabic Brochure ↗</a></li>
                         <li><a href="/assets/Brochure_for_WAFAA.pdf" target="_blank"

@@ -2558,7 +2558,7 @@
     height: auto;
     padding: 0;
     overflow: hidden;
-    cursor: zoom-in;
+    cursor: pointer;
     background: #eeebfb;
     border: 1px solid var(--line);
     border-radius: 18px;
@@ -2600,10 +2600,11 @@
   .gallery-lightbox.open { opacity: 1; visibility: visible; }
   .gallery-lightbox__dialog {
     position: relative;
-    width: min(100%, 1100px);
+    width: min(100%, 1000px);
     max-height: 92vh;
-    display: grid;
-    place-items: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
   }
   .gallery-lightbox__image {
     display: block;
@@ -2612,7 +2613,7 @@
     width: auto;
     height: auto;
     object-fit: contain;
-    border: 5px solid rgba(255,255,255,.92);
+    border: 2px solid rgba(255,255,255,.92);
     border-radius: 16px;
     box-shadow: 0 24px 80px rgba(0,0,0,.4);
   }
@@ -2620,18 +2621,14 @@
     position: absolute;
     top: -18px;
     right: -18px;
-    z-index: 2;
     width: 44px;
     height: 44px;
-    display: grid;
-    place-items: center;
-    border: 1px solid rgba(255,255,255,.45);
+    border: 1px solid rgba(255, 255, 255, .35);
     border-radius: 50%;
-    background: var(--coral);
-    color: #fff;
-    font-size: 22px;
+    background: #fff;
+    color: var(--ink, #1a235c);
+    font-size: 25px;
     cursor: pointer;
-    box-shadow: 0 8px 24px rgba(0,0,0,.25);
   }
   body.gallery-lightbox-open { overflow: hidden; }
   @media (max-width: 600px) {
@@ -2852,7 +2849,7 @@
         <span class="food-eyebrow">Food Pantry &amp; Shelter</span>
         <h1 id="food-title">Food support for the <span>next few days.</span></h1>
         <p class="lead">WAFAA’s community Food Pantry &amp; Shelter program collects and stores food to distribute it free of charge to low-income families and individuals.</p>
-        <div class="food-actions"><a class="btn btn-accent" href="/components/contact/Client_intake.html">Reach Out for Support</a><a class="btn btn-ghost" href="/components/contact/Contact_us.html">Contact WAFAA</a></div>
+        <div class="food-actions"><a class="btn btn-accent" href="/components/contact/Client_intake.html">Apply for support</a><a class="btn btn-ghost" href="/components/contact/Contact_us.html">Contact WAFAA</a></div>
       </div>
       <aside class="food-hero-card food-reveal right" aria-label="Food Pantry and Shelter summary">
         <h2>Food Pantry &amp; Shelter may help when you need:</h2>
@@ -3039,16 +3036,16 @@
                 <div>
                     <h3>Explore</h3>
                     <ul>
-                        <li><a href="#work">Our work</a></li>
-                        <li><a href="#about">Who we are</a></li>
-                        <li><a href="#programs">Programs</a></li>
+                        <li><a href="../about us/Our_work.html">Our work</a></li>
+                        <li><a href="../about us/Our_history.html">Who we are</a></li>
+                        <li><a href="../our_services/more_services/More_services.html">Programs</a></li>
                     </ul>
                 </div>
                 <div>
                     <h3>Get involved</h3>
                     <ul>
-                        <li><a href="#support">Donate</a></li>
-                        <li><a href="#contact" data-form-kind="volunteer">Volunteer</a></li>
+                        <li><a href="../contribute/Visit_paypal.html">Donate</a></li>
+                        <li><a href="../contribute/Volunteer.html" data-form-kind="volunteer">Volunteer</a></li>
                         <li><a href="/assets/Arabic_Brochure.pdf" target="_blank"
                                 rel="noopener">Arabic Brochure ↗</a></li>
                         <li><a href="/assets/Brochure_for_WAFAA.pdf" target="_blank"
