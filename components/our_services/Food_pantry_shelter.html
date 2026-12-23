@@ -2543,6 +2543,102 @@
       transition: none;
     }
   }
+
+  /* Community gallery: equal image cards */
+  .community-gallery-section .gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+  }
+  .community-gallery-section .gallery .item {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    min-height: 0;
+    height: auto;
+    padding: 0;
+    overflow: hidden;
+    cursor: zoom-in;
+    background: #eeebfb;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+  }
+  .community-gallery-section .gallery .item::before { display: none; }
+  .community-gallery-section .gallery .item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform .45s ease;
+  }
+  .community-gallery-section .gallery .item:hover img { transform: scale(1.045); }
+  .community-gallery-section .gallery .item:focus-visible {
+    outline: 3px solid var(--coral);
+    outline-offset: 4px;
+  }
+  @media (max-width: 900px) {
+    .community-gallery-section .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 650px) {
+    .community-gallery-section .gallery { grid-template-columns: 1fr; }
+  }
+
+  /* Gallery lightbox */
+  .gallery-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    display: grid;
+    place-items: center;
+    padding: 28px;
+    background: rgba(15, 18, 35, .88);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .25s ease, visibility .25s ease;
+  }
+  .gallery-lightbox.open { opacity: 1; visibility: visible; }
+  .gallery-lightbox__dialog {
+    position: relative;
+    width: min(100%, 1100px);
+    max-height: 92vh;
+    display: grid;
+    place-items: center;
+  }
+  .gallery-lightbox__image {
+    display: block;
+    max-width: 100%;
+    max-height: 86vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border: 5px solid rgba(255,255,255,.92);
+    border-radius: 16px;
+    box-shadow: 0 24px 80px rgba(0,0,0,.4);
+  }
+  .gallery-lightbox__close {
+    position: absolute;
+    top: -18px;
+    right: -18px;
+    z-index: 2;
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(255,255,255,.45);
+    border-radius: 50%;
+    background: var(--coral);
+    color: #fff;
+    font-size: 22px;
+    cursor: pointer;
+    box-shadow: 0 8px 24px rgba(0,0,0,.25);
+  }
+  body.gallery-lightbox-open { overflow: hidden; }
+  @media (max-width: 600px) {
+    .gallery-lightbox { padding: 16px; }
+    .gallery-lightbox__close { top: -12px; right: -8px; }
+  }
+
 </style>
 <body>
 <div class="topline">
@@ -2784,42 +2880,42 @@
           <li data-cat="marketing" role="tab" aria-selected="false" tabindex="0">Health Fair</li>
         </ul>
         <div class="gallery">
-          <div class="item all web" data-cat="web">
+          <button type="button" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img11.jpg" alt="Law Day Workshop">
-          </div>      
-          <div class="item all web" data-cat="web">
+          </button>      
+          <button type="button" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img16.jpg" alt="Law Day Workshop">
-          </div>
-          <div class="item all gfx" data-cat="gfx">
+          </button>
+          <button type="button" class="item all gfx" data-cat="gfx">
             <img src="/assets/food_pantry_img4.jpg" alt="Anti-Discrimination Housing Workshop">
-          </div>     
-          <div class="item all gfx" data-cat="gfx">
+          </button>     
+          <button type="button" class="item all gfx" data-cat="gfx">
             <img src="/assets/food_pantry_img17.jpg" alt="Anti-Discrimination Housing Workshop">
-          </div>
-          <div class="item all marketing" data-cat="marketing">
+          </button>
+          <button type="button" class="item all marketing" data-cat="marketing">
             <img src="/assets/food_pantry_img20.jpg" alt="Health Fair">
-          </div>
-          <div class="item all web" data-cat="web">
+          </button>
+          <button type="button" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img1.jpg" alt="Law Day Workshop">
-          </div>
-          <div class="item all marketing" data-cat="marketing">
+          </button>
+          <button type="button" class="item all marketing" data-cat="marketing">
             <img src="/assets/food_pantry_img2.jpg" alt="Health Fair">
-          </div>
-          <div class="item all gfx" data-cat="gfx">
+          </button>
+          <button type="button" class="item all gfx" data-cat="gfx">
             <img src="/assets/food_pantry_img18.jpg" alt="Anti-Discrimination Housing Workshop">
-          </div>
-          <div class="item all gfx" data-cat="gfx">
+          </button>
+          <button type="button" class="item all gfx" data-cat="gfx">
             <img src="/assets/food_pantry_img19.jpg" alt="Anti-Discrimination Housing Workshop">
-          </div>
-          <div class="item all web" data-cat="web">
+          </button>
+          <button type="button" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img4.jpg" alt="Law Day Workshop">
-          </div>
-          <div class="item all web" data-cat="web">
+          </button>
+          <button type="button" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img6.jpg" alt="Law Day Workshop">
-          </div>
-          <div class="item all marketing" data-cat="marketing">
+          </button>
+          <button type="button" class="item all marketing" data-cat="marketing">
             <img src="/assets/food_pantry_img3.jpg" alt="Health Fair">
-          </div>
+          </button>
         </div>
         </div>
     </div>
@@ -2893,6 +2989,14 @@
     </div>
   </section>
 </main>
+
+<div class="gallery-lightbox" id="gallery-lightbox" aria-hidden="true">
+  <div class="gallery-lightbox__dialog" role="dialog" aria-modal="true" aria-label="Expanded gallery photo">
+    <button class="gallery-lightbox__close" type="button" aria-label="Close image">&times;</button>
+    <img class="gallery-lightbox__image" src="" alt="">
+  </div>
+</div>
+
 <footer class="site-footer">
 
         <!-- Call to action -->
@@ -3263,6 +3367,46 @@ if (currentLink) {
         if (parentButton) parentButton.classList.add('active');
     }
 }
+
+    // -------- Community gallery lightbox --------
+    (function () {
+      const lightbox = document.getElementById('gallery-lightbox');
+      if (!lightbox) return;
+      const preview = lightbox.querySelector('.gallery-lightbox__image');
+      const closeButton = lightbox.querySelector('.gallery-lightbox__close');
+      let previousFocus = null;
+
+      function closeLightbox() {
+        lightbox.classList.remove('open');
+        lightbox.setAttribute('aria-hidden', 'true');
+        document.body.classList.remove('gallery-lightbox-open');
+        preview.src = '';
+        if (previousFocus) previousFocus.focus();
+      }
+
+      document.querySelectorAll('.community-gallery-section .gallery .item').forEach(function (card) {
+        card.addEventListener('click', function () {
+          const image = card.querySelector('img');
+          if (!image) return;
+          previousFocus = card;
+          preview.src = image.currentSrc || image.src;
+          preview.alt = image.alt || 'Community gallery photo';
+          lightbox.classList.add('open');
+          lightbox.setAttribute('aria-hidden', 'false');
+          document.body.classList.add('gallery-lightbox-open');
+          closeButton.focus();
+        });
+      });
+
+      closeButton.addEventListener('click', closeLightbox);
+      lightbox.addEventListener('click', function (event) {
+        if (event.target === lightbox) closeLightbox();
+      });
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
+      });
+    })();
+
   </script>
 </body>
 
