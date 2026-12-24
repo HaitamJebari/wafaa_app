@@ -645,7 +645,7 @@
 
   /* =========================== MOBILE DROPDOWNS ============================== */
 
-  @media (max-width: 760px) {
+  @media (max-width: 870px) {
 
     nav#nav {
       max-height: calc(100vh - 90px);
@@ -3210,6 +3210,110 @@
       animation: none;
     }
   }
+  /* =========================== PHONE & SMALL-SCREEN IMPROVEMENTS ============================== */
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  a, button, [role="tab"] { touch-action: manipulation; -webkit-tap-highlight-color: rgba(242, 93, 77, .15); }
+  main { overflow-x: clip; }
+  section[id] { scroll-margin-top: 84px; }
+
+  @media (max-width: 870px) {
+    /* hamburger = comfortable 44px touch target */
+    .menu-btn {
+      display: grid;
+      place-items: center;
+      min-width: 44px;
+      min-height: 44px;
+      padding: 0;
+    }
+
+    nav#nav {
+      max-height: calc(100vh - 120px);
+      max-height: calc(100dvh - 120px);
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    nav#nav .nav-dropdown__toggle,
+    nav#nav .submenu__toggle { min-height: 46px; }
+    .nav-dropdown__menu > a,
+    .submenu__menu a { min-height: 44px; display: flex; align-items: center; }
+
+    .topline a { padding: 6px 0; }
+
+    /* footer links: bigger touch areas */
+    .footer-links ul { gap: 2px; }
+    .footer-links ul:not(.footer-contact) a { padding: 10px 0; }
+    .footer-contact li { align-items: center; }
+    .footer-contact a, .footer-contact li > span { padding: 8px 0; }
+    .footer-contact i { margin-top: 0; }
+    .footer-social a { width: 44px; height: 44px; }
+    .footer-top-btn { padding: 4px 0; }
+  }
+
+  @media (max-width: 650px) {
+    .crumbs { gap: 2px 10px; margin-bottom: 30px; }
+    .crumbs a, .crumbs span { padding: 6px 0; }
+    .site-footer .footer-cta__text h2 { font-size: clamp(24px, 7vw, 30px); }
+    .site-footer .site-footer__bottom { padding-bottom: calc(24px + env(safe-area-inset-bottom, 0px)); }
+  }
+
+  @media (max-width: 480px) {
+    .btn, .footer-btn { min-height: 48px; }
+  }
+
+  /* touch screens: no "stuck" hover state after a tap */
+  @media (hover: none) {
+    nav#nav a.link:hover { transform: none; }
+    .footer-links ul:not(.footer-contact) a:hover { transform: none; }
+    .footer-social a:hover, .footer-top-btn:hover span, .footer-btn:hover { transform: none; }
+  }
+
+  /* ---- More Services page: phones ---- */
+  @media (max-width: 650px) {
+    .notary-hero .wrap { padding: 40px 0 48px; gap: 32px; }
+    .notary-hero h1 { font-size: clamp(2rem, 10.5vw, 2.9rem); }
+    .notary-hero .lead { font-size: 1rem; }
+    .notary-actions { flex-direction: column; align-items: stretch; }
+    .notary-actions .btn { width: 100%; }
+    .workshops-hero-card { padding: 24px 20px; }
+    .notary-cta-card h2 { font-size: clamp(1.7rem, 8vw, 2.2rem); }
+    .notary-related-link { padding: 18px 20px; }
+
+    /* gallery */
+    .workshops-page .workshops-gallery-section { padding: 56px 0 64px; }
+    .workshops-gallery-head { margin-bottom: 26px; }
+    .workshops-gallery-head h2 { font-size: clamp(2rem, 10vw, 2.6rem); }
+    .workshops-gallery-head p { font-size: .95rem; }
+
+    /* filter pills: one swipeable row */
+    .workshops-filter {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      margin: 0 -16px 22px;
+      padding: 4px 16px 14px;
+      scroll-snap-type: x proximity;
+      scroll-padding-inline: 16px;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+    }
+    .workshops-filter::-webkit-scrollbar { display: none; }
+    .workshops-filter button { flex: none; scroll-snap-align: start; padding: 13px 18px; white-space: nowrap; }
+
+    .workshops-gallery { gap: 16px; }
+    .workshop-card { padding: 10px; border-radius: 16px; }
+    .workshop-card__image { height: auto; aspect-ratio: 4 / 3; }
+    .workshop-card__meta { padding: 14px 6px 6px; }
+    .workshop-card__meta h3 { font-size: 16px; }
+    .workshops-hours { padding: 24px 20px; }
+  }
+
+  @media (hover: none) {
+    .workshop-card:hover { transform: none; box-shadow: 0 12px 34px rgba(26, 35, 92, .07); border-color: rgba(26, 35, 92, .10); }
+    .workshops-filter button:hover:not(.active) { transform: none; background: #fff; border-color: rgba(26, 35, 92, .10); color: var(--ink); }
+    .notary-related-link:hover, .notary-card:hover { transform: none; }
+  }
+
 </style>
 <body>
 <div class="topline">
@@ -3930,7 +4034,7 @@
 
       window.addEventListener('resize', function () {
 
-        if (window.innerWidth > 760) {
+        if (window.innerWidth > 870) {
           nav.classList.remove('open');
 
           menuBtn.setAttribute('aria-expanded', 'false');
