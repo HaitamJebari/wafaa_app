@@ -2,414 +2,480 @@
 <html lang="en">
 
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" type="image/png" sizes="16x16" href="../../logo2.png">
-  <title>Partnership | WAFAA – Women and Family Ascending Association</title>
-  <meta name="description"
-    content="WAFAA parenting classes: guidance for new and current parents on discipline, hygiene, work–childcare balance and the stress of parenting.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap"
-    rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
-</head>
+    <script>document.documentElement.className += " js";</script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../logo2.png">
+
+    <title>Partnerships | WAFAA &ndash; Women and Families Ascending Association</title>
+    <meta name="description" content="Meet the agencies, courts, faith communities and service providers WAFAA partners with across Passaic County and beyond, with photo galleries of our partnerships in action.">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="WAFAA – Women and Families Ascending Association">
+    <meta property="og:title" content="Partnerships | WAFAA">
+    <meta property="og:description" content="Our partners and the photo galleries of our work together.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
 <style>
-  /* =========================== VARIABLES ============================== */
+    /* =========================== VARIABLES ============================== */
 
-  :root {
-    --ink: #1a235c;
-    --ink-soft: #293052;
-    --cream: #f8f5ef;
-    --paper: #fffdf9;
+    :root {
+        --ink: #1a235c;
+        --ink-soft: #293052;
+        --cream: #f8f5ef;
+        --paper: #fffdf9;
 
-    --lavender: #ded9f5;
-    --lavender-soft: #eeebfb;
+        --lavender: #ded9f5;
+        --lavender-soft: #eeebfb;
 
-    --coral: #f25d4d;
-    --coral-dark: #d94c3e;
-    --peach: #f7c2a8;
+        --coral: #f25d4d;
+        --coral-dark: #d94c3e;
+        --peach: #f7c2a8;
 
-    --muted: #77788b;
-    --line: rgba(23, 27, 53, .14);
+        --muted: #77788b;
+        --line: rgba(23, 27, 53, .14);
 
-    --serif: Georgia, "Times New Roman", serif;
-    --sans: Inter, ui-sans-serif, system-ui, sans-serif;
+        --serif: Georgia, "Times New Roman", serif;
+        --sans: Inter, ui-sans-serif, system-ui, sans-serif;
 
-    --radius: 22px;
-    --shadow: 0 14px 40px rgba(23, 27, 53, .10);
-  }
+        --radius: 22px;
+        --shadow: 0 14px 40px rgba(23, 27, 53, .10);
+    }
 
-  /* =========================== GLOBAL ============================== */
+    /* =========================== GLOBAL ============================== */
 
-  * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-  }
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
 
-  html {
-    scroll-behavior: smooth;
-  }
+    html {
+        scroll-behavior: smooth;
+    }
 
-  body {
-    background: var(--cream);
-    color: var(--ink);
-    font-family: var(--sans);
-    -webkit-font-smoothing: antialiased;
-  }
+    body {
+        background: var(--cream);
+        color: var(--ink);
+        font-family: var(--sans);
+        -webkit-font-smoothing: antialiased;
+    }
 
-  a {
-    color: inherit;
-    text-decoration: none;
-  }
+    a {
+        color: inherit;
+        text-decoration: none;
+    }
 
-  img {
-    max-width: 100%;
-    display: block;
-  }
-
-  .wrap,
-  .site-container {
-    width: min(1180px, calc(100% - 64px));
-    margin-inline: auto;
-  }
-
-  /* =========================== TOPLINE ============================== */
-
-  .topline {
-    background: var(--coral);
-    color: #fff;
-    font-size: 12px;
-    letter-spacing: .05em;
-    text-transform: uppercase;
-  }
-
-  .topline__inner {
-    min-height: 34px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-  }
-
-  .topline span {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-  }
-
-  .topline a {
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    font-weight: 700;
-    transition: opacity .2s ease;
-  }
-
-  .topline a:hover {
-    opacity: .75;
-  }
-
-  .topline__pulse {
-    width: 7px;
-    height: 7px;
-    display: inline-block;
-    border-radius: 50%;
-    background: #fff;
-    box-shadow: 0 0 0 5px rgba(255, 255, 255, .16);
-  }
-
-  /* =========================== HEADER ============================== */
-
-  header.site {
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    background: rgba(248, 245, 239, .94);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    transition: box-shadow .3s ease;
-  }
-
-  header.site.scrolled {
-    box-shadow: 0 8px 24px rgba(23, 27, 53, .10);
-  }
-
-  /* =========================== NAVBAR ============================== */
-
-  .nav {
-    position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-    padding: 14px 0;
-    transition: padding .3s ease;
-  }
-
-  header.site.scrolled .nav {
-    padding: 8px 0;
-  }
-
-  /* Logo */
-
-  .brand {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    flex-shrink: 0;
-  }
-
-  .brand img {
-    height: 46px;
-    width: auto;
-    border-radius: 8px;
-    transition: height .3s ease;
-  }
-
-  header.site.scrolled .brand img {
-    height: 38px;
-  }
-
-  .brand span {
-    font-family: Fraunces, Georgia, serif;
-    font-weight: 700;
-    font-size: 1.25rem;
-    letter-spacing: .02em;
-    color: var(--ink);
-  }
-
-  .brand small {
-    display: block;
-    font-family: var(--sans);
-    font-weight: 500;
-    font-size: .68rem;
-    letter-spacing: .04em;
-    color: var(--muted);
-    line-height: 1.3;
-  }
-
-  /* Navigation links */
-
-  nav#nav ul {
-    list-style: none;
-    display: flex;
-    align-items: center;
-    gap: 6px;
-  }
-
-  nav#nav a.link {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 10px 14px;
-    border-radius: 999px;
-    font-weight: 500;
-    font-size: .92rem;
-    color: var(--ink);
-    transition:
-      background .25s ease,
-      color .25s ease,
-      transform .25s ease;
-  }
-
-  nav#nav a.link:hover {
-    background: var(--lavender-soft);
-    color: var(--ink);
-    transform: translateY(-2px);
-  }
-
-  nav#nav a.link.active {
-    background: var(--lavender);
-    color: var(--ink);
-  }
-
-  /* Donate button */
-
-  .btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    padding: 12px 23px;
-    border-radius: 999px;
-    font-weight: 700;
-    font-size: .92rem;
-    border: 2px solid transparent;
-    transition: all .25s ease;
-    cursor: pointer;
-  }
-
-  .btn-accent {
-    background: var(--coral);
-    color: #fff;
-  }
-
-  .btn-accent:hover {
-    background: var(--coral-dark);
-    transform: translateY(-2px);
-    box-shadow: 0 6px 18px rgba(242, 93, 77, .22);
-  }
-
-  /* Mobile menu button */
-
-  .menu-btn {
-    display: none;
-    background: transparent;
-    color: var(--ink);
-    border: 1px solid var(--line);
-    border-radius: 10px;
-    padding: 9px 12px;
-    font-size: 1.15rem;
-    cursor: pointer;
-    transition: background .2s ease;
-  }
-
-  .menu-btn:hover {
-    background: var(--lavender-soft);
-  }
-
-  /* =========================== MOBILE NAVBAR ============================== */
-
-  @media (max-width: 900px) {
+    img {
+        max-width: 100%;
+        display: block;
+    }
 
     .wrap,
     .site-container {
-      width: calc(100% - 40px);
+        width: min(1180px, calc(100% - 64px));
+        margin-inline: auto;
     }
 
-    .nav {
-      gap: 12px;
-    }
+    /* =========================== TOPLINE ============================== */
 
-    nav#nav a.link {
-      padding: 9px 10px;
-      font-size: .85rem;
-    }
-
-    .brand span {
-      font-size: 1.1rem;
-    }
-  }
-
-
-  @media (max-width: 870px) {
-
-    .wrap,
-    .site-container {
-      width: calc(100% - 32px);
-    }
-
-    .menu-btn {
-      display: block;
-      position: relative;
-      z-index: 1002;
-    }
-
-    .brand small {
-      display: none;
-    }
-
-    nav#nav {
-      display: block;
-      position: absolute;
-      top: 100%;
-      left: -16px;
-      right: -16px;
-      z-index: 1001;
-
-      padding: 12px 16px 20px;
-      background: var(--paper);
-      border-bottom: 1px solid var(--line);
-      box-shadow: var(--shadow);
-
-      opacity: 0;
-      visibility: hidden;
-      pointer-events: none;
-      transform: translateY(-10px);
-
-      transition:
-        opacity .25s ease,
-        transform .25s ease,
-        visibility .25s ease;
-    }
-
-    nav#nav.open {
-      opacity: 1;
-      visibility: visible;
-      pointer-events: auto;
-      transform: translateY(0);
-    }
-
-    nav#nav ul {
-      flex-direction: column;
-      align-items: stretch;
-      gap: 8px;
-    }
-
-    nav#nav li button{
-      width: 100%;
-      justify-content: space-between;
-    }
-
-    nav#nav a.link {
-      display: flex;
-      justify-content: center;
-      width: 100%;
-      padding: 13px;
-      font-size: .95rem;
-    }
-
-    nav#nav .btn {
-      display: flex;
-      width: 100%;
-      margin-top: 5px;
+    .topline {
+        background: var(--coral);
+        color: #fff;
+        font-size: 12px;
+        letter-spacing: .05em;
+        text-transform: uppercase;
     }
 
     .topline__inner {
-      justify-content: center;
-      text-align: center;
-      flex-wrap: wrap;
-      padding: 8px 0;
-      gap: 8px;
+        min-height: 34px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
     }
-  }
 
-  @media (max-width: 420px) {
+    .topline span {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .topline a {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        font-weight: 700;
+        transition: opacity .2s ease;
+    }
+
+    .topline a:hover {
+        opacity: .75;
+    }
+
+    .topline__pulse {
+        width: 7px;
+        height: 7px;
+        display: inline-block;
+        border-radius: 50%;
+        background: #fff;
+        box-shadow: 0 0 0 5px rgba(255, 255, 255, .16);
+    }
+
+    /* =========================== HEADER ============================== */
+
+    header.site {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        background: rgba(248, 245, 239, .94);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        transition: box-shadow .3s ease;
+    }
+
+    header.site.scrolled {
+        box-shadow: 0 8px 24px rgba(23, 27, 53, .10);
+    }
+
+    /* =========================== NAVBAR ============================== */
+
+    .nav {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        padding: 14px 0;
+        transition: padding .3s ease;
+    }
+
+    header.site.scrolled .nav {
+        padding: 8px 0;
+    }
+
+    /* Logo */
+
+    .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        flex-shrink: 0;
+    }
+
     .brand img {
-      height: 40px;
+        height: 46px;
+        width: auto;
+        border-radius: 8px;
+        transition: height .3s ease;
+    }
+
+    header.site.scrolled .brand img {
+        height: 38px;
     }
 
     .brand span {
-      font-size: 1rem;
+        font-family: Fraunces, Georgia, serif;
+        font-weight: 700;
+        font-size: 1.25rem;
+        letter-spacing: .02em;
+        color: var(--ink);
     }
 
-    .topline {
-      font-size: 10px;
+    .brand small {
+        display: block;
+        font-family: var(--sans);
+        font-weight: 500;
+        font-size: .68rem;
+        letter-spacing: .04em;
+        color: var(--muted);
+        line-height: 1.3;
     }
-  }
 
-  /* =========================== END NAVBAR ============================== */
+    /* Navigation links */
 
-  /* Accessibility */
-
-  @media (prefers-reduced-motion: reduce) {
-
-    *,
-    *::before,
-    *::after {
-      scroll-behavior: auto !important;
-      transition-duration: .01ms !important;
-      animation-duration: .01ms !important;
+    nav#nav ul {
+        list-style: none;
+        display: flex;
+        align-items: center;
+        gap: 6px;
     }
-  }
+
+    nav#nav a.link {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px 14px;
+        border-radius: 999px;
+        font-weight: 500;
+        font-size: .92rem;
+        color: var(--ink);
+        transition:
+            background .25s ease,
+            color .25s ease,
+            transform .25s ease;
+    }
+
+    nav#nav a.link:hover {
+        background: var(--lavender-soft);
+        color: var(--ink);
+        transform: translateY(-2px);
+    }
+
+    nav#nav a.link.active {
+        background: var(--lavender);
+        color: var(--ink);
+    }
+
+    /* Donate button */
+
+    .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 12px 23px;
+        border-radius: 999px;
+        font-weight: 700;
+        font-size: .92rem;
+        border: 2px solid transparent;
+        transition: all .25s ease;
+        cursor: pointer;
+    }
+
+    .btn-accent {
+        background: var(--coral);
+        color: #fff;
+    }
+
+    .btn-accent:hover {
+        background: var(--coral-dark);
+        transform: translateY(-2px);
+        box-shadow: 0 6px 18px rgba(242, 93, 77, .22);
+    }
+
+    .btn-paypal {
+        background: #1a235c;
+        color: #fff;
+    }
+
+    .btn-paypal:hover {
+        background: var(--ink-soft);
+        transform: translateY(-2px);
+        box-shadow: 0 6px 18px rgba(242, 93, 77, .22);
+    }
+
+    /* Mobile menu button */
+
+    .menu-btn {
+        display: none;
+        background: transparent;
+        color: var(--ink);
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        padding: 9px 12px;
+        font-size: 1.15rem;
+        cursor: pointer;
+        transition: background .2s ease;
+    }
+
+    .menu-btn:hover {
+        background: var(--lavender-soft);
+    }
+
+    /* =========================== MOBILE NAVBAR ============================== */
+
+    @media (max-width: 900px) {
+
+        .wrap,
+        .site-container {
+            width: calc(100% - 40px);
+        }
+
+        .nav {
+            gap: 12px;
+        }
+
+        nav#nav a.link {
+            padding: 9px 10px;
+            font-size: .85rem;
+        }
+
+        .brand span {
+            font-size: 1.1rem;
+        }
+    }
 
 
-  /* =========================== DROPDOWN NAVIGATION ============================== */
+    @media (max-width: 870px) {
 
-  .nav-dropdown {
+        .wrap,
+        .site-container {
+            width: calc(100% - 32px);
+        }
+
+        .menu-btn {
+            display: block;
+            position: relative;
+            z-index: 1002;
+        }
+
+        .brand small {
+            display: none;
+        }
+
+        nav#nav {
+            display: block;
+            position: absolute;
+            top: 100%;
+            left: -16px;
+            right: -16px;
+            z-index: 1001;
+
+            padding: 12px 16px 20px;
+            background: var(--paper);
+            border-bottom: 1px solid var(--line);
+            box-shadow: var(--shadow);
+
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+            transform: translateY(-10px);
+
+            transition:
+                opacity .25s ease,
+                transform .25s ease,
+                visibility .25s ease;
+        }
+
+        nav#nav.open {
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+            transform: translateY(0);
+        }
+
+        nav#nav ul {
+            flex-direction: column;
+            align-items: stretch;
+            gap: 8px;
+        }
+
+        nav#nav a.link {
+            display: flex;
+            justify-content: center;
+            width: 100%;
+            padding: 13px;
+            font-size: .95rem;
+        }
+
+        nav#nav .btn {
+            display: flex;
+            width: 100%;
+            margin-top: 5px;
+        }
+
+        .topline__inner {
+            justify-content: center;
+            text-align: center;
+            flex-wrap: wrap;
+            padding: 8px 0;
+            gap: 8px;
+        }
+    }
+
+    @media (max-width: 420px) {
+        .brand img {
+            height: 40px;
+        }
+
+        .brand span {
+            font-size: 1rem;
+        }
+
+        .topline {
+            font-size: 10px;
+        }
+    }
+
+    /* =========================== END NAVBAR ============================== */
+
+    /* Accessibility */
+
+    @media (prefers-reduced-motion: reduce) {
+
+        *,
+        *::before,
+        *::after {
+            scroll-behavior: auto !important;
+            transition-duration: .01ms !important;
+            animation-duration: .01ms !important;
+        }
+    }
+
+
+    /* =========================== DROPDOWN NAVIGATION ============================== */
+
+    .nav-dropdown {
+        position: relative;
+    }
+
+    .nav-dropdown__toggle,
+    .submenu__toggle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+
+        padding: 10px 14px;
+
+        border: none;
+        border-radius: 999px;
+
+        background: transparent;
+        color: var(--ink);
+
+        font-family: var(--sans);
+        font-size: .92rem;
+        font-weight: 500;
+
+        cursor: pointer;
+
+        transition:
+            background .25s ease,
+            color .25s ease;
+    }
+
+    .nav-dropdown__toggle:hover,
+    .nav-dropdown__toggle[aria-expanded="true"] {
+        background: var(--lavender-soft);
+        color: var(--ink);
+    }
+
+    .nav-dropdown__toggle i,
+    .submenu__toggle i {
+        font-size: .75rem;
+        transition: transform .25s ease;
+    }
+
+    .nav-dropdown__toggle[aria-expanded="true"]>i,
+    .submenu__toggle[aria-expanded="true"]>i {
+        transform: rotate(180deg);
+    }
+
+    /* Main dropdown */
+
+    .nav-dropdown {
     position: relative;
   }
 
@@ -472,9 +538,9 @@
     padding: 10px;
 
     background: var(--paper);
-    border: 1px solid var(--line);
+    border: 1px solid #e8e3db;
     border-radius: 16px;
-    box-shadow: var(--shadow);
+    box-shadow: 0 10px 30px rgba(31, 42, 55, .08);
 
     opacity: 0;
     visibility: hidden;
@@ -502,8 +568,8 @@
     height: 13px;
 
     background: var(--paper);
-    border-top: 1px solid var(--line);
-    border-left: 1px solid var(--line);
+    border-top: 1px solid #e8e3db;
+    border-left: 1px solid #e8e3db;
 
     transform: rotate(45deg);
   }
@@ -547,7 +613,7 @@
   .submenu {
     position: relative;
     margin-top: 5px;
-    border-top: 1px solid var(--line);
+    border-top: 1px solid #e8e3db;
     padding-top: 5px;
   }
 
@@ -575,8 +641,8 @@
     padding: 10px;
 
     background: var(--paper);
-    border: 1px solid var(--line);
-    box-shadow: var(--shadow);
+    border: 1px solid #e8e3db;
+    box-shadow: 0 10px 30px rgba(31, 42, 55, .08);
     border-radius: 9px;
 
     display: block;
@@ -644,7 +710,7 @@
 
   /* =========================== MOBILE DROPDOWNS ============================== */
 
-  @media (max-width: 760px) {
+  @media (max-width: 870px) {
 
     nav#nav {
       max-height: calc(100vh - 90px);
@@ -753,317 +819,1004 @@
   }
 
 
-  /* =========================== HERO SECTION ============================== */
-  .hero {
-    position: relative;
-    min-height: 650px;
-    overflow: hidden;
-    background: var(--ink);
-    color: #fff;
+
+
+    /* Reveal animation remains compatible with the existing observer */
+    [data-reveal] {
+        opacity: 0;
+        transform: translateY(24px);
+        transition: opacity .8s ease, transform .8s cubic-bezier(.2, .8, .2, 1);
+    }
+
+    [data-reveal="left"] {
+        transform: translateX(-30px);
+    }
+
+    [data-reveal="right"] {
+        transform: translateX(30px);
+    }
+
+    [data-reveal].is-visible {
+        opacity: 1;
+        transform: translate(0);
+    }
+
+    [data-delay="1"] {
+        transition-delay: .11s;
+    }
+
+    [data-delay="2"] {
+        transition-delay: .19s;
+    }
+
+    [data-delay="3"] {
+        transition-delay: .27s;
+    }
+
+
+    /* =========================== VOLUNTEER PAGE ============================== */
+
+    html {
+        scroll-padding-top: 96px;
+    }
+
+    .btn-outline {
+        border-color: rgba(26, 35, 92, .25);
+        color: var(--ink);
+    }
+
+    .btn-outline:hover {
+        background: var(--ink);
+        border-color: var(--ink);
+        color: #fff;
+        transform: translateY(-2px);
+    }
+
+    .btn-ghost-light {
+        border-color: rgba(255, 255, 255, .5);
+        color: #fff;
+    }
+
+    .btn-ghost-light:hover {
+        background: #fff;
+        border-color: #fff;
+        color: var(--ink);
+        transform: translateY(-2px);
+    }
+
+    .btn-lg {
+        min-height: 52px;
+        padding: 0 28px;
+        font-size: .88rem;
+    }
+
+    .v-eyebrow {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 16px;
+        color: var(--coral);
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: .16em;
+        text-transform: uppercase;
+    }
+
+    .v-eyebrow::before {
+        content: "";
+        width: 30px;
+        height: 1px;
+        background: var(--coral);
+    }
+
+    /* ---------- Page hero ---------- */
+
+    .page-hero {
+        position: relative;
+        isolation: isolate;
+        overflow: hidden;
+        padding: 40px 0 88px;
+        color: #fff;
+        background:
+            radial-gradient(900px 420px at 88% -8%, rgba(242, 93, 77, .24), transparent 62%),
+            linear-gradient(135deg, #1a235c 0%, #11182f 100%);
+    }
+
+    .page-hero::before {
+        content: "";
+        position: absolute;
+        z-index: -1;
+        width: 560px;
+        height: 560px;
+        right: -190px;
+        bottom: -300px;
+        border: 1px solid rgba(222, 217, 245, .1);
+        border-radius: 50%;
+        box-shadow: 0 0 0 46px rgba(222, 217, 245, .03), 0 0 0 102px rgba(222, 217, 245, .02);
+    }
+
+    .crumbs {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 56px;
+        color: rgba(255, 255, 255, .6);
+        font-size: 12px;
+        letter-spacing: .04em;
+    }
+
+    .crumbs a:hover {
+        color: #fff;
+    }
+
+    .crumbs i {
+        font-size: 9px;
+        opacity: .6;
+    }
+
+    .crumbs [aria-current] {
+        color: var(--peach);
+        font-weight: 600;
+    }
+
+    .page-hero__grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr);
+        gap: 64px;
+        align-items: center;
+    }
+
+    .page-hero .v-eyebrow {
+        color: var(--peach);
+    }
+
+    .page-hero h1 {
+        margin: 0 0 24px;
+        font-family: Fraunces, Georgia, serif;
+        font-size: clamp(42px, 5.4vw, 76px);
+        font-weight: 500;
+        line-height: 1;
+        letter-spacing: -.05em;
+        text-wrap: balance;
+    }
+
+    .page-hero h1 em {
+        color: #f28a78;
+        font-style: italic;
+    }
+
+    .page-hero__lede {
+        max-width: 560px;
+        color: rgba(255, 255, 255, .82);
+        font-size: 17px;
+        line-height: 1.8;
+    }
+
+    .page-hero__actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+        margin-top: 34px;
+    }
+
+    .page-hero__aside {
+        padding: 30px 30px 24px;
+        border: 1px solid rgba(255, 255, 255, .14);
+        border-radius: 22px;
+        background: rgba(255, 255, 255, .05);
+    }
+
+    .page-hero__aside h2 {
+        margin-bottom: 14px;
+        color: var(--peach);
+        font-family: var(--sans);
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: .16em;
+        text-transform: uppercase;
+    }
+
+    .page-hero__aside ol {
+        list-style: none;
+        counter-reset: way;
+    }
+
+    .page-hero__aside li {
+        counter-increment: way;
+        border-top: 1px solid rgba(255, 255, 255, .12);
+    }
+
+    .page-hero__aside li:first-child {
+        border-top: 0;
+    }
+
+    .page-hero__aside a {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        padding: 14px 0;
+        font-size: 15px;
+        font-weight: 500;
+        transition: color .2s ease, transform .2s ease;
+    }
+
+    .page-hero__aside a::before {
+        content: "0" counter(way);
+        color: var(--coral);
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: .12em;
+    }
+
+    .page-hero__aside a i {
+        margin-left: auto;
+        font-size: 12px;
+        color: var(--peach);
+        transition: transform .25s ease;
+    }
+
+    .page-hero__aside a:hover {
+        color: var(--peach);
+    }
+
+    .page-hero__aside a:hover i {
+        transform: translateX(4px);
+    }
+
+    /* ---------- Generic sections ---------- */
+
+    .vsec {
+        padding: 96px 0;
+    }
+
+    .vsec--cream {
+        background: var(--cream);
+    }
+
+    .vsec--paper {
+        background: var(--paper);
+    }
+
+    .vsec--dark {
+        position: relative;
+        overflow: hidden;
+        background: var(--ink);
+        color: #fff;
+    }
+
+    .vsec--lavender {
+        background: var(--lavender-soft);
+    }
+
+    .vsec__head {
+        max-width: 700px;
+        margin-bottom: 48px;
+    }
+
+    .vtitle {
+        font-family: var(--serif);
+        font-size: clamp(32px, 4vw, 54px);
+        font-weight: 400;
+        line-height: 1.08;
+        letter-spacing: -.04em;
+    }
+
+    .vtitle em {
+        color: var(--coral);
+        font-style: italic;
+    }
+
+    .vtext {
+        margin-top: 18px;
+        color: var(--ink-soft);
+        font-size: 16px;
+        line-height: 1.85;
+    }
+
+    .vtext a,
+    .vcard p a {
+        color: var(--coral-dark);
+        font-weight: 600;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+    }
+
+    .vsec--dark .vtext {
+        color: rgba(255, 255, 255, .74);
+    }
+
+    .vsec--dark .vtext a {
+        color: var(--peach);
+    }
+
+    .vsec--dark .v-eyebrow {
+        color: var(--peach);
+    }
+
+
+
+
+    /* =========================== PARTNERSHIPS PAGE ============================== */
+
+    [hidden] { display: none !important; }
+
+    html { scroll-padding-top: 96px; }
+
+    /* the last dropdown (Contact) opens towards the left, so it never sticks out of the screen */
+    @media (min-width: 871px) {
+        .nav-dropdown:nth-last-child(2) > .nav-dropdown__menu { left: auto; right: 0; }
+        .nav-dropdown:nth-last-child(2) > .nav-dropdown__menu::before { left: auto; right: 24px; }
+    }
+
+    /* ---------- logo carousel ---------- */
+
+    .pt-logos {
+        padding: 34px 0 40px;
+        background: var(--paper);
+        border-bottom: 1px solid var(--line);
+    }
+
+    .pt-logos__top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        margin-bottom: 28px;
+    }
+
+    .pt-logos__top .v-eyebrow { margin: 0; }
+
+    .pt-pause {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        min-height: 40px;
+        padding: 0 16px;
+        border: 1px solid rgba(26, 35, 92, .18);
+        border-radius: 999px;
+        background: #fff;
+        color: var(--ink);
+        font: 700 12px/1 var(--sans);
+        letter-spacing: .08em;
+        text-transform: uppercase;
+        cursor: pointer;
+        transition: background .2s ease, border-color .2s ease;
+    }
+
+    .pt-pause:hover { background: var(--lavender-soft); border-color: var(--ink); }
+
+    .pt-pause__ico { width: 10px; height: 12px; position: relative; display: inline-block; }
+    .pt-pause__ico::before, .pt-pause__ico::after {
+        content: ""; position: absolute; top: 0; width: 3px; height: 12px; border-radius: 1px; background: currentColor;
+    }
+    .pt-pause__ico::before { left: 0; }
+    .pt-pause__ico::after { right: 0; }
+    /* paused: the icon becomes a "play" triangle */
+    .pt-pause[aria-pressed="true"] .pt-pause__ico::before {
+        top: 0; left: 1px; width: 0; height: 0; border-radius: 0; background: none;
+        border-left: 10px solid currentColor; border-top: 6px solid transparent; border-bottom: 6px solid transparent;
+    }
+    .pt-pause[aria-pressed="true"] .pt-pause__ico::after { display: none; }
+
+    .marquee {
+        overflow: hidden;
+        -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+        mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+    }
+
+    .marquee__track {
+        display: flex;
+        width: max-content;
+        animation: marquee-scroll var(--duration, 45s) linear infinite;
+        will-change: transform;
+    }
+
+    .marquee:hover .marquee__track,
+    .marquee.is-paused .marquee__track { animation-play-state: paused; }
+
+    .marquee__set { display: flex; margin: 0; padding: 0; list-style: none; }
+
+    .marquee__item {
+        flex: 0 0 clamp(200px, 19vw, 270px);
+        min-width: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        padding: 6px 10px;
+    }
+
+    .marquee__name {
+        min-height: 34px;
+        max-width: 200px;
+        color: var(--muted);
+        font-size: 11.5px;
+        font-weight: 700;
+        letter-spacing: .1em;
+        line-height: 1.45;
+        text-align: center;
+        text-transform: uppercase;
+    }
+
+    @keyframes marquee-scroll {
+        from { transform: translate3d(0, 0, 0); }
+        to { transform: translate3d(-50%, 0, 0); }
+    }
+
+    @media (max-width: 700px) {
+        .marquee__item { flex-basis: 170px; }
+        .marquee__name { font-size: 10.5px; max-width: 150px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .marquee__track { animation: none; width: 100%; flex-wrap: wrap; justify-content: center; }
+        .marquee__set.is-clone { display: none; }
+        .marquee { -webkit-mask-image: none; mask-image: none; }
+        .pt-pause { display: none; }
+    }
+
+    /* the round logo "badge" (also used in the cards) */
+    .pt-logo {
+        position: relative;
+        flex: none;
+        display: grid;
+        place-items: center;
+        width: 104px;
+        height: 104px;
+        overflow: hidden;
+        border: 1px solid rgba(26, 35, 92, .1);
+        border-radius: 50%;
+        background: var(--lavender-soft);
+        box-shadow: 0 8px 22px rgba(23, 27, 53, .07);
+    }
+
+    .pt-logo__init {
+        color: var(--ink);
+        font-family: Fraunces, Georgia, serif;
+        font-size: 30px;
+        font-weight: 600;
+        letter-spacing: .02em;
+    }
+
+    .pt-logo img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        padding: 12px;
+        background: #fff;
+        object-fit: contain;
+    }
+
+    .pt-logo--photo img { padding: 0; object-fit: cover; }
+
+    .pt-logo--c1 { background: var(--lavender); }
+    .pt-logo--c2 { background: #fbe0d4; }
+    .pt-logo--c3 { background: #e6efe9; }
+
+    /* ---------- partner cards ---------- */
+
+    .pt-group + .pt-group { margin-top: 64px; }
+
+    .pt-group__title {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        margin-bottom: 26px;
+        color: var(--ink-soft);
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: .16em;
+        text-transform: uppercase;
+    }
+
+    .pt-group__title::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+
+    .pt-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 22px;
+    }
+
+    .pt-card {
+        display: flex;
+        flex-direction: column;
+        padding: 28px 26px 26px;
+        border: 1px solid rgba(26, 35, 92, .08);
+        border-radius: 22px;
+        background: #fff;
+        transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+    }
+
+    .pt-card:hover {
+        transform: translateY(-6px);
+        border-color: rgba(242, 93, 77, .35);
+        box-shadow: var(--shadow);
+    }
+
+    .pt-card__top { display: flex; align-items: center; gap: 16px; }
+
+    .pt-card .pt-logo {
+        width: 72px;
+        height: 72px;
+        border-radius: 20px;
+        box-shadow: none;
+    }
+
+    .pt-card .pt-logo__init { font-size: 22px; }
+    .pt-card .pt-logo img { padding: 8px; }
+    .pt-card .pt-logo--photo img { padding: 0; }
+
+    .pt-tag {
+        display: block;
+        margin-bottom: 5px;
+        color: var(--coral-dark);
+        font-size: 10.5px;
+        font-weight: 800;
+        letter-spacing: .13em;
+        text-transform: uppercase;
+    }
+
+    .pt-card h3 {
+        font-family: var(--serif);
+        font-size: 21px;
+        font-weight: 400;
+        line-height: 1.22;
+        letter-spacing: -.02em;
+    }
+
+    .pt-card p {
+        margin-top: 16px;
+        color: var(--ink-soft);
+        font-size: 14.5px;
+        line-height: 1.75;
+    }
+
+    /* ---------- gallery jump chips ---------- */
+
+    .pt-chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 26px;
+    }
+
+    .pt-chips a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 0 18px;
+        border: 1px solid rgba(26, 35, 92, .16);
+        border-radius: 999px;
+        background: #fff;
+        color: var(--ink);
+        font-size: 13px;
+        font-weight: 600;
+        transition: background .2s ease, color .2s ease, border-color .2s ease, transform .2s ease;
+    }
+
+    .pt-chips a:hover { background: var(--ink); border-color: var(--ink); color: #fff; transform: translateY(-2px); }
+
+    /* ---------- galleries ---------- */
+
+    .gal { padding: 96px 0; }
+
+    .gal__head {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 32px;
+        margin-bottom: 38px;
+    }
+
+    .gal__head .vsec__head { margin-bottom: 0; max-width: 760px; }
+
+    .gal__count {
+        flex: none;
+        padding: 9px 16px;
+        border: 1px solid rgba(26, 35, 92, .16);
+        border-radius: 999px;
+        background: #fff;
+        color: var(--ink-soft);
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: .08em;
+        text-transform: uppercase;
+        white-space: nowrap;
+    }
+
+    .gal__note {
+        max-width: 820px;
+        margin: -12px 0 32px;
+        padding: 16px 20px;
+        border-left: 3px solid var(--coral);
+        border-radius: 0 14px 14px 0;
+        background: rgba(255, 255, 255, .7);
+        color: var(--ink-soft);
+        font-size: 14.5px;
+        line-height: 1.75;
+    }
+
+    .gal__grid { column-count: 4; column-gap: 16px; }
+
+    .gal__item {
+        position: relative;
+        display: block;
+        break-inside: avoid;
+        margin: 0 0 16px;
+        overflow: hidden;
+        border: 1px solid rgba(26, 35, 92, .1);
+        border-radius: 16px;
+        background: #fff;
+        box-shadow: 0 8px 22px rgba(23, 27, 53, .06);
+        transition: box-shadow .3s ease, border-color .3s ease;
+    }
+
+    .gal__item:hover { border-color: rgba(242, 93, 77, .45); box-shadow: 0 16px 34px rgba(23, 27, 53, .14); }
+
+    html.js .gal__item { opacity: 0; transform: translateY(24px); transition: opacity .6s ease, transform .6s cubic-bezier(.2, .8, .2, 1), box-shadow .3s ease, border-color .3s ease; }
+    html.js .gal__item.in { opacity: 1; transform: none; }
+
+    .gal__item.is-broken { display: none !important; }
+
+    .gal__item.appear { animation: galAppear .7s cubic-bezier(.2, .8, .2, 1) both; animation-delay: var(--appear-delay, 0s); }
+
+    @keyframes galAppear {
+        from { opacity: 0; transform: translateY(46px) scale(.96); }
+        to { opacity: 1; transform: none; }
+    }
+
+    .gal__btn {
+        position: relative;
+        display: block;
+        width: 100%;
+        min-height: 140px;
+        padding: 0;
+        overflow: hidden;
+        border: 0;
+        background: #e9e6f4;
+        cursor: pointer;
+        text-align: left;
+    }
+
+    .gal__btn img { display: block; width: 100%; height: auto; transition: transform .6s cubic-bezier(.2, .8, .2, 1); }
+    .gal__item:hover .gal__btn img { transform: scale(1.04); }
+
+    .gal__cap {
+        position: absolute;
+        left: 0; right: 0; bottom: 0;
+        padding: 38px 14px 12px;
+        background: linear-gradient(transparent, rgba(17, 24, 47, .82));
+        color: #fff;
+        font-size: 12.5px;
+        font-weight: 600;
+        line-height: 1.35;
+        opacity: 0;
+        transform: translateY(8px);
+        transition: opacity .3s ease, transform .3s ease;
+        pointer-events: none;
+    }
+
+    .gal__item:hover .gal__cap,
+    .gal__btn:focus-visible .gal__cap { opacity: 1; transform: none; }
+
+    .gal__zoom {
+        position: absolute;
+        top: 10px; right: 10px;
+        display: grid;
+        place-items: center;
+        width: 36px; height: 36px;
+        border-radius: 50%;
+        background: rgba(17, 24, 47, .7);
+        color: #fff;
+        font-size: 14px;
+        opacity: 0;
+        transform: scale(.85);
+        transition: opacity .25s ease, transform .25s ease;
+    }
+
+    .gal__item:hover .gal__zoom, .gal__btn:focus-visible .gal__zoom { opacity: 1; transform: none; }
+
+    .gal__btn:focus-visible { outline: 3px solid var(--coral); outline-offset: -3px; }
+
+    .gal__more { margin-top: 34px; text-align: center; }
+
+    .gal__more p { margin-bottom: 14px; color: var(--muted); font-size: 13.5px; font-weight: 500; }
+
+    .gal__more button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        min-height: 52px;
+        padding: 0 32px;
+        border: 2px solid var(--coral);
+        border-radius: 999px;
+        background: transparent;
+        color: var(--coral-dark);
+        font: 800 13px/1 var(--sans);
+        letter-spacing: .1em;
+        text-transform: uppercase;
+        cursor: pointer;
+        transition: background .25s ease, color .25s ease, transform .25s ease, box-shadow .25s ease;
+    }
+
+    .gal__more button:hover { background: var(--coral); color: #fff; transform: translateY(-2px); box-shadow: 0 10px 24px rgba(242, 93, 77, .25); }
+    .gal__more button i { transition: transform .3s ease; }
+    .gal__more button[aria-expanded="true"] i { transform: rotate(180deg); }
+
+    /* ---------- lightbox ---------- */
+
+    body.lb-open { overflow: hidden; }
+
+    .lb {
+        position: fixed;
+        inset: 0;
+        z-index: 9500;
+        display: none;
+        background: rgba(10, 14, 34, .95);
+        -webkit-backdrop-filter: blur(6px);
+        backdrop-filter: blur(6px);
+    }
+
+    .lb.is-open { display: block; animation: lbIn .25s ease; }
+    @keyframes lbIn { from { opacity: 0; } to { opacity: 1; } }
+
+    .lb__stage {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 64px 84px 92px;
+    }
+
+    .lb__img {
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain;
+        border-radius: 10px;
+        background: #fff;
+        box-shadow: 0 30px 80px rgba(0, 0, 0, .5);
+        transition: opacity .2s ease;
+    }
+
+    .lb__img.is-loading { opacity: .25; }
+
+    .lb__bar {
+        position: absolute;
+        left: 0; right: 0; bottom: 0;
+        padding: 14px 20px calc(18px + env(safe-area-inset-bottom, 0px));
+        color: #fff;
+        text-align: center;
+    }
+
+    .lb__cap { font-size: 15px; font-weight: 600; line-height: 1.4; }
+    .lb__count { margin-top: 4px; color: rgba(255, 255, 255, .6); font-size: 12px; font-weight: 600; letter-spacing: .12em; }
+
+    .lb__btn {
+        position: absolute;
+        z-index: 2;
+        display: grid;
+        place-items: center;
+        width: 48px; height: 48px;
+        border: 1px solid rgba(255, 255, 255, .25);
+        border-radius: 50%;
+        background: rgba(255, 255, 255, .1);
+        color: #fff;
+        font: 400 22px/1 Arial, sans-serif;
+        cursor: pointer;
+        transition: background .2s ease, transform .2s ease;
+    }
+
+    .lb__btn:hover { background: var(--coral); border-color: var(--coral); }
+    .lb__btn:focus-visible { outline: 3px solid var(--peach); outline-offset: 2px; }
+    .lb__close { top: 16px; right: 16px; }
+    .lb__prev, .lb__next { top: 50%; margin-top: -24px; }
+    .lb__prev { left: 16px; }
+    .lb__next { right: 16px; }
+
+    @media (max-width: 650px) {
+        .lb__stage { padding: 66px 12px 104px; }
+        .lb__prev, .lb__next { top: auto; bottom: 22px; margin-top: 0; }
+        .lb__prev { left: 14px; }
+        .lb__next { right: 14px; }
+        .lb__bar { padding-inline: 76px; }
+        .lb__cap { font-size: 13.5px; }
+    }
+
+    /* ---------- videos ---------- */
+
+    .pt-videos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+
+    .pt-vid h3 {
+        margin: 18px 0 6px;
+        font-family: var(--serif);
+        font-size: 24px;
+        font-weight: 400;
+        letter-spacing: -.02em;
+    }
+
+    .pt-vid p { color: rgba(255, 255, 255, .72); font-size: 14.5px; line-height: 1.7; }
+
+    .pt-vid__frame {
+        position: relative;
+        aspect-ratio: 16 / 9;
+        overflow: hidden;
+        border-radius: 20px;
+        background: linear-gradient(135deg, #293052, #11182f) center / cover no-repeat;
+        box-shadow: 0 22px 50px rgba(0, 0, 0, .35);
+    }
+
+    .pt-vid__play {
+        position: absolute;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        width: 100%;
+        border: 0;
+        background: rgba(17, 24, 47, .28);
+        cursor: pointer;
+        transition: background .25s ease;
+    }
+
+    .pt-vid__play:hover { background: rgba(17, 24, 47, .1); }
+
+    .pt-vid__play span {
+        display: grid;
+        place-items: center;
+        width: 76px; height: 76px;
+        border-radius: 50%;
+        background: var(--coral);
+        box-shadow: 0 10px 30px rgba(242, 93, 77, .45);
+        transition: transform .25s ease;
+    }
+
+    .pt-vid__play:hover span { transform: scale(1.08); }
+
+    .pt-vid__play span::before {
+        content: "";
+        margin-left: 6px;
+        border-left: 22px solid #fff;
+        border-top: 13px solid transparent;
+        border-bottom: 13px solid transparent;
+    }
+
+    .pt-vid__frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+    /* ---------- closing call to action ---------- */
+
+    .pt-cta { text-align: center; }
+    .pt-cta .vsec__head { margin-inline: auto; }
+    .pt-cta .v-eyebrow { justify-content: center; }
+    .pt-cta__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 30px; }
+
+    .page-ct { overflow-x: clip; }
+
+    /* ---------- responsive ---------- */
+
+    @media (max-width: 1100px) {
+        .gal__grid { column-count: 3; }
+    }
+
+    @media (max-width: 1000px) {
+        .page-hero__grid { grid-template-columns: minmax(0, 1fr); gap: 44px; }
+        .pt-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .gal, .vsec { padding: 76px 0; }
+        .pt-videos { gap: 20px; }
+    }
+
+    @media (max-width: 760px) {
+        .gal__grid { column-count: 2; column-gap: 12px; }
+        .gal__item { margin-bottom: 12px; border-radius: 14px; }
+        .gal__head { flex-direction: column; align-items: flex-start; gap: 18px; margin-bottom: 28px; }
+        .pt-videos { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+    }
+
+    @media (max-width: 650px) {
+        .page-hero { padding: 28px 0 64px; }
+        .page-hero h1 { font-size: clamp(2.2rem, 10.5vw, 3rem); }
+        .page-hero__lede { font-size: 16px; }
+        .page-hero__actions { flex-direction: column; align-items: stretch; }
+        .page-hero__actions .btn { width: 100%; }
+        .page-hero__aside { padding: 24px 20px 18px; }
+        .gal, .vsec { padding: 60px 0; }
+        .pt-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+        .pt-card { padding: 24px 20px 22px; }
+        .pt-logos { padding: 26px 0 30px; }
+        .pt-logos__top { margin-bottom: 20px; }
+        .pt-logo { width: 88px; height: 88px; }
+        .pt-card .pt-logo { width: 64px; height: 64px; }
+        .pt-chips { flex-wrap: nowrap; overflow-x: auto; margin-inline: -16px; padding: 4px 16px 12px; scroll-padding-inline: 16px; scrollbar-width: none; }
+        .pt-chips::-webkit-scrollbar { display: none; }
+        .pt-chips a { flex: none; }
+        .gal__note { margin-top: 0; font-size: 14px; }
+        .gal__more button { width: 100%; max-width: 360px; }
+        .pt-cta__actions { flex-direction: column; align-items: stretch; }
+        .pt-cta__actions .btn { width: 100%; }
+    }
+
+    @media (hover: none) {
+        .gal__item:hover { border-color: rgba(26, 35, 92, .1); box-shadow: 0 8px 22px rgba(23, 27, 53, .06); }
+        .gal__item:hover .gal__btn img { transform: none; }
+        .gal__cap, .gal__zoom { display: none; }
+        .pt-card:hover, .pt-chips a:hover, .gal__more button:hover, .pt-vid__play:hover span { transform: none; }
+        .pt-card:hover { border-color: rgba(26, 35, 92, .08); box-shadow: none; }
+        .marquee:hover .marquee__track { animation-play-state: running; }
+        .marquee.is-paused:hover .marquee__track { animation-play-state: paused; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        html.js .gal__item { opacity: 1; transform: none; }
+        .gal__item.appear { animation: none; }
+    }
+
+    /* =========================== END PARTNERSHIPS PAGE ============================== */
+
+
+  /* =========================== PHONE & SMALL-SCREEN IMPROVEMENTS ============================== */
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  a, button, [role="tab"] { touch-action: manipulation; -webkit-tap-highlight-color: rgba(242, 93, 77, .15); }
+  main { overflow-x: clip; }
+  section[id] { scroll-margin-top: 84px; }
+
+  @media (max-width: 870px) {
+    /* hamburger = comfortable 44px touch target */
+    .menu-btn {
+      display: grid;
+      place-items: center;
+      min-width: 44px;
+      min-height: 44px;
+      padding: 0;
+    }
+
+    nav#nav {
+      max-height: calc(100vh - 120px);
+      max-height: calc(100dvh - 120px);
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    nav#nav .nav-dropdown__toggle,
+    nav#nav .submenu__toggle { min-height: 46px; }
+    .nav-dropdown__menu > a,
+    .submenu__menu a { min-height: 44px; display: flex; align-items: center; }
+
+    .topline a { padding: 6px 0; }
+
+    /* footer links: bigger touch areas */
+    .footer-links ul { gap: 2px; }
+    .footer-links ul:not(.footer-contact) a { padding: 10px 0; }
+    .footer-contact li { align-items: center; }
+    .footer-contact a, .footer-contact li > span { padding: 8px 0; }
+    .footer-contact i { margin-top: 0; }
+    .footer-social a { width: 44px; height: 44px; }
+    .footer-top-btn { padding: 4px 0; }
   }
 
-  .hero::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(105deg, rgba(23, 27, 53, 1) 0%, rgba(23, 27, 53, .98) 52%, rgba(40, 44, 82, .86) 100%);
+  @media (max-width: 650px) {
+    .crumbs { gap: 2px 10px; margin-bottom: 30px; }
+    .crumbs a, .crumbs span { padding: 6px 0; }
+    .site-footer .footer-cta__text h2 { font-size: clamp(24px, 7vw, 30px); }
+    .site-footer .site-footer__bottom { padding-bottom: calc(24px + env(safe-area-inset-bottom, 0px)); }
   }
 
-  .hero__glow {
-    position: absolute;
-    border-radius: 50%;
-    filter: blur(2px);
-    pointer-events: none;
+  @media (max-width: 480px) {
+    .btn, .footer-btn { min-height: 48px; }
   }
 
-  .hero__glow--one {
-    width: 490px;
-    height: 490px;
-    right: -130px;
-    top: -190px;
-    border: 1px solid rgba(222, 217, 245, .18);
-    box-shadow: 0 0 0 34px rgba(222, 217, 245, .03), 0 0 0 84px rgba(222, 217, 245, .025);
-  }
-
-  .hero__glow--two {
-    width: 260px;
-    height: 260px;
-    left: 47%;
-    bottom: -172px;
-    background: rgba(242, 93, 77, .13);
-  }
-
-  .hero__grid {
-    min-height: 650px;
-    position: relative;
-    z-index: 1;
-    display: grid;
-    grid-template-columns: minmax(0, .92fr) minmax(440px, .9fr);
-    align-items: center;
-    gap: 76px;
-  }
-
-  .hero__content {
-    padding: 38px 0 67px;
-  }
-
-  .eyebrow {
-    display: inline-flex;
-    align-items: center;
-    gap: 9px;
-    color: var(--coral);
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: .16em;
-    line-height: 1.2;
-    text-transform: uppercase;
-  }
-
-  .eyebrow--light {
-    color: var(--peach);
-  }
-
-  .eyebrow__line {
-    display: inline-block;
-    width: 29px;
-    height: 1px;
-    background: currentColor;
-  }
-
-  .hero h1,
-  .section-heading h2,
-  .mission__quote p,
-  .founder h2,
-  .pantry h2,
-  .contact h2 {
-    margin: 23px 0 20px;
-    font-family: var(--serif);
-    font-size: clamp(52px, 6vw, 82px);
-    font-weight: 400;
-    line-height: .94;
-    letter-spacing: -.045em;
-  }
-
-  .hero h1 em,
-  .section-heading h2 em,
-  .founder h2 em,
-  .pantry h2 em,
-  .contact h2 em {
-    color: var(--coral);
-    font-style: normal;
-  }
-
-  .hero__lede {
-    max-width: 480px;
-    color: rgba(255, 255, 255, .7);
-    font-size: 17px;
-    line-height: 1.65;
-  }
-
-  .hero__actions {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-top: 32px;
-  }
-
-  .hero__microcopy {
-    display: flex;
-    align-items: center;
-    gap: 9px;
-    margin-top: 27px;
-    color: rgba(255, 255, 255, .54);
-    font-size: 11px;
-  }
-
-  .hero__microcopy svg {
-    color: var(--peach);
-  }
-
-  .hero-visual {
-    position: relative;
-    height: 490px;
-  }
-
-  .hero-visual__backdrop {
-    position: absolute;
-    width: 78%;
-    height: 80%;
-    right: 3%;
-    top: 12%;
-    border: 1px solid rgba(255, 255, 255, .2);
-    transform: rotate(5deg);
-  }
-
-  .hero-visual__main {
-    position: absolute;
-    width: 75%;
-    height: 83%;
-    top: 2%;
-    right: 12%;
-    overflow: hidden;
-    border-radius: 2px;
-    transform: rotate(-2.5deg);
-    box-shadow: 0 26px 55px rgba(0, 0, 0, .28);
-  }
-
-  .hero-visual__main::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(180deg, transparent 37%, rgba(17, 20, 42, .84) 100%);
-  }
-
-  .hero-visual__main img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    filter: saturate(.78) contrast(1.05);
-  }
-
-  .hero-visual__label {
-    position: absolute;
-    z-index: 1;
-    left: 26px;
-    bottom: 24px;
-    color: rgba(255, 255, 255, .75);
-    font-family: var(--serif);
-    font-size: 19px;
-    line-height: 1.05;
-  }
-
-  .hero-visual__label strong {
-    color: #fff;
-    font-weight: 400;
-  }
-
-  .hero-visual__portrait {
-    position: absolute;
-    z-index: 2;
-    width: 142px;
-    height: 190px;
-    right: -6px;
-    bottom: 24px;
-    overflow: hidden;
-    border: 7px solid var(--ink);
-    transform: rotate(5deg);
-    box-shadow: 0 17px 32px rgba(0, 0, 0, .28);
-  }
-
-  .hero-visual__portrait img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: 50% 18%;
-  }
-
-  .hero-visual__stamp {
-    position: absolute;
-    z-index: 3;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    width: 111px;
-    height: 111px;
-    left: 0;
-    bottom: 34px;
-    border-radius: 50%;
-    background: var(--coral);
-    color: #fff;
-    transform: rotate(-9deg);
-    box-shadow: 0 12px 27px rgba(0, 0, 0, .22);
-  }
-
-  .hero-visual__stamp span {
-    margin-top: 5px;
-    font-size: 9px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: .1em;
-  }
-
-  .hero-visual__stamp strong {
-    font-family: var(--serif);
-    font-size: 27px;
-    font-weight: 400;
-    line-height: 1;
-  }
-
-  .hero__scroll {
-    position: absolute;
-    z-index: 2;
-    right: 32px;
-    bottom: 32px;
-    display: flex;
-    align-items: center;
-    gap: 11px;
-    color: rgba(255, 255, 255, .45);
-    font-size: 10px;
-    letter-spacing: .11em;
-    text-transform: uppercase;
-    writing-mode: vertical-rl;
-  }
-
-  .hero__scroll-line {
-    width: 1px;
-    height: 45px;
-    background: rgba(255, 255, 255, .35);
-  }
-
-  /* ======= HERO ANIMATION ======= */
-  [data-reveal] {
-    opacity: 0;
-    transform: translateY(26px);
-    transition: opacity .78s ease, transform .78s cubic-bezier(.2, .8, .2, 1);
-  }
-
-  [data-reveal="left"] {
-    transform: translateX(-30px);
-  }
-
-  [data-reveal="right"] {
-    transform: translateX(30px);
-  }
-
-  [data-reveal].is-visible {
-    opacity: 1;
-    transform: translate(0);
-  }
-
-  [data-delay="1"] {
-    transition-delay: .11s;
-  }
-
-  [data-delay="2"] {
-    transition-delay: .19s;
-  }
-
-  [data-delay="3"] {
-    transition-delay: .27s;
+  /* touch screens: no "stuck" hover state after a tap */
+  @media (hover: none) {
+    nav#nav a.link:hover { transform: none; }
+    .footer-links ul:not(.footer-contact) a:hover { transform: none; }
+    .footer-social a:hover, .footer-top-btn:hover span, .footer-btn:hover { transform: none; }
   }
 
 
 
-  /* =========================== END HERO SECTION ============================== */
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-/* =========================== SITE FOOTER============================== */
+    /* =========================== SITE FOOTER============================== */
 
     .site-footer {
         --footer-line: rgba(255, 255, 255, .14);
@@ -1407,482 +2160,1105 @@
         }
     }
 
-    /* Existing rule kept as-is: below 570px every .site-container becomes a centred flex row.
-       The footer opts out above (via .site-footer .xxx selectors). */
-    @media (max-width: 570px) {
-        .site-container {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-        }
-    }
-
     /* =========================== END FOOTER============================== */
-  /* =========================== HERO SECTION ============================== */
-  .hero {
-    position: relative;
-    min-height: 650px;
-    overflow: hidden;
-    background: var(--ink);
-    color: #fff;
-  }
-
-  .hero::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(105deg, rgba(23, 27, 53, 0.596) 0%, rgba(23, 27, 53, .98) 52%, rgba(40, 44, 82, .86) 100%);
-  }
-
-  .hero__glow {
-    position: absolute;
-    border-radius: 50%;
-    filter: blur(2px);
-    pointer-events: none;
-  }
-
-  .hero__glow--one {
-    width: 490px;
-    height: 490px;
-    right: -130px;
-    top: -190px;
-    border: 1px solid rgba(222, 217, 245, .18);
-    box-shadow: 0 0 0 34px rgba(222, 217, 245, .03), 0 0 0 84px rgba(222, 217, 245, .025);
-  }
-
-  .hero__glow--two {
-    width: 260px;
-    height: 260px;
-    left: 47%;
-    bottom: -172px;
-    background: rgba(242, 93, 77, .13);
-  }
-
-  .hero__grid {
-    min-height: 650px;
-    position: relative;
-    z-index: 1;
-    display: grid;
-    grid-template-columns: minmax(0, .92fr) minmax(440px, .9fr);
-    align-items: center;
-    gap: 76px;
-  }
-
-  .hero__content {
-    padding: 38px 0 67px;
-  }
-
-  .eyebrow {
-    display: inline-flex;
-    align-items: center;
-    gap: 9px;
-    color: var(--coral);
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: .16em;
-    line-height: 1.2;
-    text-transform: uppercase;
-  }
-
-  .eyebrow--light {
-    color: var(--peach);
-  }
-
-  .eyebrow__line {
-    display: inline-block;
-    width: 29px;
-    height: 1px;
-    background: currentColor;
-  }
-
-  .hero h1,
-  .section-heading h2,
-  .mission__quote p,
-  .founder h2,
-  .pantry h2,
-  .contact h2 {
-    margin: 23px 0 20px;
-    font-family: var(--serif);
-    font-size: clamp(52px, 6vw, 82px);
-    font-weight: 400;
-    line-height: .94;
-    letter-spacing: -.045em;
-  }
-
-  .hero h1 em,
-  .section-heading h2 em,
-  .founder h2 em,
-  .pantry h2 em,
-  .contact h2 em {
-    color: var(--coral);
-    font-style: normal;
-  }
-
-  .hero__lede {
-    max-width: 480px;
-    color: rgba(255, 255, 255, .7);
-    font-size: 17px;
-    line-height: 1.65;
-  }
-
-  .hero__actions {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-top: 32px;
-  }
-
-  .hero__microcopy {
-    display: flex;
-    align-items: center;
-    gap: 9px;
-    margin-top: 27px;
-    color: rgba(255, 255, 255, .54);
-    font-size: 11px;
-  }
-
-  .hero__microcopy svg {
-    color: var(--peach);
-  }
-
-  .hero-visual {
-    position: relative;
-    height: 490px;
-  }
-
-  .hero-visual__backdrop {
-    position: absolute;
-    width: 78%;
-    height: 80%;
-    right: 3%;
-    top: 12%;
-    border: 1px solid rgba(255, 255, 255, .2);
-    transform: rotate(5deg);
-  }
-
-  .hero-visual__main {
-    position: absolute;
-    width: 75%;
-    height: 83%;
-    top: 2%;
-    right: 12%;
-    overflow: hidden;
-    border-radius: 2px;
-    transform: rotate(-2.5deg);
-    box-shadow: 0 26px 55px rgba(0, 0, 0, .28);
-  }
-
-  .hero-visual__main::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(180deg, transparent 37%, rgba(17, 20, 42, .84) 100%);
-  }
-
-  .hero-visual__main img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    filter: saturate(.78) contrast(1.05);
-  }
-
-  .hero-visual__label {
-    position: absolute;
-    z-index: 1;
-    left: 26px;
-    bottom: 24px;
-    color: rgba(255, 255, 255, .75);
-    font-family: var(--serif);
-    font-size: 19px;
-    line-height: 1.05;
-  }
-
-  .hero-visual__label strong {
-    color: #fff;
-    font-weight: 400;
-  }
-
-  .hero-visual__portrait {
-    position: absolute;
-    z-index: 2;
-    width: 142px;
-    height: 190px;
-    right: -6px;
-    bottom: 24px;
-    overflow: hidden;
-    border: 7px solid var(--ink);
-    transform: rotate(5deg);
-    box-shadow: 0 17px 32px rgba(0, 0, 0, .28);
-  }
-
-  .hero-visual__portrait img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: 50% 18%;
-  }
-
-  .hero-visual__stamp {
-    position: absolute;
-    z-index: 3;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    width: 111px;
-    height: 111px;
-    left: 0;
-    bottom: 34px;
-    border-radius: 50%;
-    background: var(--coral);
-    color: #fff;
-    transform: rotate(-9deg);
-    box-shadow: 0 12px 27px rgba(0, 0, 0, .22);
-  }
-
-  .hero-visual__stamp span {
-    margin-top: 5px;
-    font-size: 9px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: .1em;
-  }
-
-  .hero-visual__stamp strong {
-    font-family: var(--serif);
-    font-size: 27px;
-    font-weight: 400;
-    line-height: 1;
-  }
-
-  .hero__scroll {
-    position: absolute;
-    z-index: 2;
-    right: 32px;
-    bottom: 32px;
-    display: flex;
-    align-items: center;
-    gap: 11px;
-    color: rgba(255, 255, 255, .45);
-    font-size: 10px;
-    letter-spacing: .11em;
-    text-transform: uppercase;
-    writing-mode: vertical-rl;
-  }
-
-  .hero__scroll-line {
-    width: 1px;
-    height: 45px;
-    background: rgba(255, 255, 255, .35);
-  }
-
-  /* =========================== END HERO SECTION ============================== */
 </style>
-<body>
-<div class="topline">
-  <div class="site-container topline__inner">
-    <span>
-      <span class="topline__pulse"></span>
-      </i> Available 24 hours
-      / 7 days a week</span>
-    <a href="tel:9737662406">Call for immediate support <i class="fa-solid fa-phone"></i></a>
+</head>
+
+<body id="top">
+    <div class="topline">
+    <div class="site-container topline__inner">
+      <span>
+        <span class="topline__pulse"></span>
+        </i> Available 24 hours
+        / 7 days a week</span>
+      <a href="tel:9737662406">Call for immediate support <i class="fa-solid fa-phone"></i></a>
+    </div>
   </div>
-</div>
-<header class="site">
-  <div class="wrap nav">
+    <header class="site">
+        <div class="wrap nav">
 
-    <!-- WAFAA Logo -->
-    <a class="brand" href="/" aria-label="WAFAA home">
-      <img src="../../logo.png" alt="WAFAA logo">
-    </a>
-
-    <!-- Mobile Menu Button -->
-    <button class="menu-btn" id="menu-btn" type="button" aria-label="Open navigation menu" aria-controls="nav"
-      aria-expanded="false">
-      <i class="fa-solid fa-bars"></i>
-    </button>
-
-    <!-- Main Navigation -->
-    <nav id="nav" aria-label="Main navigation">
-      <ul>
-        <!-- Home -->
-        <li>
-          <a class="link" href="/">
-            Home
-          </a>
-        </li>
-
-        <!-- Our Services Dropdown -->
-        <li class="nav-dropdown">
-          <button class="nav-dropdown__toggle" type="button" aria-expanded="false">
-            Our Services
-            <i class="fa-solid fa-angle-down"></i>
-          </button>
-
-          <div class="nav-dropdown__menu">
-
-            <a href="/components/our_services/Parenting_classes.html">
-              Parenting Classes
+            <!-- WAFAA Logo -->
+            <a class="brand" href="/" aria-label="WAFAA home">
+                <img src="../../logo.png" alt="WAFAA logo">
             </a>
-            <a href="/components/our_services/Insurance_assistance.html">
-              Insurance Assistance
-            </a>
-            <a href="/components/our_services/Counseling_sessions.html">
-              Counseling Sessions
-            </a>
-            <a href="/components/our_services/Crisis_intervention_therapy.html">
-              Crisis Intervention Therapy
-            </a>
-            <a href="/components/our_services/Emergency_housing.html">
-              Emergency Housing
-            </a>
-            <a href="/components/our_services/Food_pantry_shelter.html">
-              Food Pantry &amp; Shelter
-            </a>
-            <a href="/components/our_services/Immigration_services.html">
-              Immigration Services
-            </a>
-            <a href="/components/our_services/Legal_assistance.html">
-              Legal Assistance
-            </a>
-            <a href="/components/our_services/Notary_public.html">
-              Notary Public
-            </a>
-            <!-- Nested More Services -->
-            <div class="submenu">
 
-              <button class="submenu__toggle" type="button" aria-expanded="false">
-                More Services
-                <i class="fa-solid fa-angle-right"></i>
-              </button>
+            <!-- Mobile Menu Button -->
+            <button class="menu-btn" id="menu-btn" type="button" aria-label="Open navigation menu" aria-controls="nav"
+                aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
 
-              <div class="submenu__menu">
+            <!-- Main Navigation -->
+            <nav id="nav" aria-label="Main navigation">
+                <ul>
+                    <!-- Home -->
+                    <li>
+                        <a class="link" href="/">
+                            Home
+                        </a>
+                    </li>
 
-                <a href="/components/our_services/more_services/Senior_care_services.html">
-                  Senior Care Services
-                </a>
-                <a href="/components/our_services/more_services/Anger_management.html">
-                  Anger Management
-                </a>
-                <a href="/components/our_services/more_services/Referrals_for_assistance.html">
-                  Referrals for Assistance
-                </a>
-                <a href="/components/our_services/more_services/Community_service.html">
-                  Community Service
-                </a>
+                    <!-- Our Services Dropdown -->
+                    <li class="nav-dropdown">
+                        <button class="nav-dropdown__toggle" type="button" aria-expanded="false">
+                            Our Services
+                            <i class="fa-solid fa-angle-down"></i>
+                        </button>
 
-                <a href="/components/our_services/more_services/More_services.html">
-                  More Services &amp; Workshops
-                </a>
+                        <div class="nav-dropdown__menu">
 
-              </div>
+                            <a href="/components/our_services/Parenting_classes.html">
+                                Parenting Classes
+                            </a>
+                            <a href="/components/our_services/Insurance_assistance.html">
+                                Insurance Assistance
+                            </a>
+                            <a href="/components/our_services/Counseling_sessions.html">
+                                Counseling Sessions
+                            </a>
+                            <a href="/components/our_services/Crisis_intervention_therapy.html">
+                                Crisis Intervention Therapy
+                            </a>
+                            <a href="/components/our_services/Emergency_housing.html">
+                                Emergency Housing
+                            </a>
+                            <a href="/components/our_services/Food_pantry_shelter.html">
+                                Food Pantry &amp; Shelter
+                            </a>
+                            <a href="/components/our_services/Immigration_services.html">
+                                Immigration Services
+                            </a>
+                            <a href="/components/our_services/Legal_assistance.html">
+                                Legal Assistance
+                            </a>
+                            <a href="/components/our_services/Notary_public.html">
+                                Notary Public
+                            </a>
+                            <!-- Nested More Services -->
+                            <div class="submenu">
+
+                                <button class="submenu__toggle" type="button" aria-expanded="false">
+                                    More Services
+                                    <i class="fa-solid fa-angle-right"></i>
+                                </button>
+
+                                <div class="submenu__menu">
+
+                                    <a href="/components/our_services/more_services/Senior_care_services.html">
+                                        Senior Care Services
+                                    </a>
+                                    <a href="/components/our_services/more_services/Anger_management.html">
+                                        Anger Management
+                                    </a>
+                                    <a href="/components/our_services/more_services/Referrals_for_assistance.html">
+                                        Referrals for Assistance
+                                    </a>
+                                    <a href="/components/our_services/more_services/Community_service.html">
+                                        Community Service
+                                    </a>
+
+                                    <a href="/components/our_services/more_services/More_services.html">
+                                        More Services &amp; Workshops
+                                    </a>
+
+                                </div>
+                            </div>
+
+                        </div>
+                    </li>
+
+                    <!-- About Us Dropdown -->
+                    <li class="nav-dropdown">
+
+                        <button class="nav-dropdown__toggle" type="button" aria-expanded="false">
+                            About Us
+                            <i class="fa-solid fa-angle-down"></i>
+                        </button>
+
+                        <div class="nav-dropdown__menu">
+
+                            <a href="/components/about%20us/Our_history.html">
+                                Our History
+                            </a>
+
+                            <a href="/components/about%20us/About_the_founder.html">
+                                About The Founder
+                            </a>
+
+                            <a href="/components/about%20us/Our_supporters.html">
+                                Our Supporters
+                            </a>
+
+                            <a href="/components/about%20us/Partnerships.html">
+                                Partnerships
+                            </a>
+
+                            <a href="/components/about%20us/Client_testimory.html">
+                                Client Testimony
+                            </a>
+
+                            <a href="/components/about%20us/Our_work.html">
+                                Our Work
+                            </a>
+
+                        </div>
+                    </li>
+
+                    <!-- Contribute Dropdown -->
+                    <li class="nav-dropdown">
+
+                        <button class="nav-dropdown__toggle" type="button" aria-expanded="false">
+                            Contribute
+                            <i class="fa-solid fa-angle-down"></i>
+                        </button>
+
+                        <div class="nav-dropdown__menu">
+
+                            <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=8Z5WPGJKAR2CW" target="_blank" rel="noopener noreferrer">
+                                Visit PayPal
+                            </a>
+
+                            <a href="/components/contribute/Volunteer.html">
+                                Volunteer
+                            </a>
+
+                        </div>
+                    </li>
+
+                    <!-- Contact Dropdown -->
+                    <li class="nav-dropdown">
+
+                        <button class="nav-dropdown__toggle" type="button" aria-expanded="false">
+                            Contact
+                            <i class="fa-solid fa-angle-down"></i>
+                        </button>
+
+                        <div class="nav-dropdown__menu">
+
+                            <a href="/components/contact/Contact_us.html">
+                                Contact Us
+                            </a>
+
+                            <a href="/components/contact/Client_intake.html">
+                                Client Intake Application
+                            </a>
+
+                            <a href="/components/contact/Membership_application.html">
+                                Membership Application
+                            </a>
+
+                        </div>
+                    </li>
+
+                    <!-- Support -->
+                    <li>
+                        <a class="btn btn-accent" href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=8Z5WPGJKAR2CW" target="_blank" rel="noopener noreferrer">
+                            Donate
+                        </a>
+                    </li>
+
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="page-ct">
+
+        <!-- ============ HERO ============ -->
+        <section class="page-hero">
+            <div class="site-container">
+
+                <nav class="crumbs" aria-label="Breadcrumb">
+                    <a href="/">Home</a>
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                    <span>About Us</span>
+                    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                    <span aria-current="page">Partnerships</span>
+                </nav>
+
+                <div class="page-hero__grid">
+                    <div data-reveal>
+                        <div class="v-eyebrow">About us</div>
+                        <h1>Partnerships that <em>strengthen families</em></h1>
+                        <p class="page-hero__lede">WAFAA works hand in hand with agencies, courts, faith communities and
+                            service providers across Passaic County and beyond, so every family we meet can reach the
+                            right help.</p>
+                        <div class="page-hero__actions">
+                            <a class="btn btn-accent btn-lg" href="/components/contact/Contact_us.html?type=contact#message"><i
+                                    class="fa-solid fa-handshake" aria-hidden="true"></i> Partner with us</a>
+                            <a class="btn btn-ghost-light btn-lg" href="#galleries"><i class="fa-solid fa-images"
+                                    aria-hidden="true"></i> Explore the galleries</a>
+                        </div>
+                    </div>
+
+                    <aside class="page-hero__aside" aria-labelledby="onpage-title" data-reveal="right" data-delay="1">
+                        <h2 id="onpage-title">On this page</h2>
+                        <ol>
+                            <li><a href="#partners">Our partner organizations <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></li>
+                            <li><a href="#court">Courts &amp; justice <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></li>
+                            <li><a href="#officials">Officials &amp; supporters <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></li>
+                            <li><a href="#press">In the press <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></li>
+                            <li><a href="#egypt">The Egypt trip <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></li>
+                            <li><a href="#videos">Videos <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></li>
+                        </ol>
+                    </aside>
+                </div>
             </div>
+        </section>
 
-          </div>
-        </li>
+        <!-- ============ LOGO CAROUSEL ============ -->
+        <section class="pt-logos" id="carousel" aria-label="Organizations we partner with">
+            <!-- <div class="site-container">
+                <div class="pt-logos__top">
+                    <div class="v-eyebrow">Organizations we work with</div>
+                    <button class="pt-pause" type="button" id="marquee-toggle" aria-pressed="false"
+                        aria-label="Pause the partner logo carousel"><span class="pt-pause__ico" aria-hidden="true"></span><span id="marquee-toggle-label">Pause</span></button>
+                </div>
+            </div> -->
+            <div class="marquee" data-speed="60">
+                <div class="marquee__track">
+                    <ul class="marquee__set">
+                    <li class="marquee__item">
+                        <span class="pt-logo pt-logo--c1"><span class="pt-logo__init" aria-hidden="true">OA</span><img src="/assets/partnerships/image3.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/image3.png" alt="" loading="lazy" decoding="async"></span>
+                        <span class="marquee__name">Oasis</span>
+                    </li>
+                    <li class="marquee__item">
+                        <span class="pt-logo pt-logo--c2 pt-logo--photo"><span class="pt-logo__init" aria-hidden="true">SN</span><img src="/assets/partnerships/5768_straightandnarrowinc_dir-1024x672.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/5768_straightandnarrowinc_dir-1024x672.jpg" alt="" loading="lazy" decoding="async"></span>
+                        <span class="marquee__name">Straight and Narrow</span>
+                    </li>
+                    <li class="marquee__item">
+                        <span class="pt-logo pt-logo--c3"><span class="pt-logo__init" aria-hidden="true">CC</span><img src="/assets/partnerships/index.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/index.jpg" alt="" loading="lazy" decoding="async"></span>
+                        <span class="marquee__name">Catholic Charities</span>
+                    </li>
+                    <li class="marquee__item">
+                        <span class="pt-logo pt-logo--c1"><span class="pt-logo__init" aria-hidden="true">UW</span><img src="/assets/partnerships/image2.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/image2.jpg" alt="" loading="lazy" decoding="async"></span>
+                        <span class="marquee__name">Passaic County United Way</span>
+                    </li>
+                    <li class="marquee__item">
+                        <span class="pt-logo pt-logo--c2"><span class="pt-logo__init" aria-hidden="true">RA</span><img src="/assets/partnerships/Rain_Logo_tag3.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/Rain_Logo_tag3.png" alt="" loading="lazy" decoding="async"></span>
+                        <span class="marquee__name">R.A.I.N. Program</span>
+                    </li>
+                    <li class="marquee__item">
+                        <span class="pt-logo pt-logo--c3"><span class="pt-logo__init" aria-hidden="true">LA</span></span>
+                        <span class="marquee__name">Passaic County Legal Aide</span>
+                    </li>
+                    <li class="marquee__item">
+                        <span class="pt-logo pt-logo--c1"><span class="pt-logo__init" aria-hidden="true">CF</span></span>
+                        <span class="marquee__name">Passaic County Counseling &amp; Family Services</span>
+                    </li>
+                    <li class="marquee__item">
+                        <span class="pt-logo pt-logo--c2"><span class="pt-logo__init" aria-hidden="true">HM</span></span>
+                        <span class="marquee__name">Hispanic Multi-Purpose Service Center</span>
+                    </li>
+                    <li class="marquee__item">
+                        <span class="pt-logo pt-logo--c3"><span class="pt-logo__init" aria-hidden="true">JF</span><img src="/assets/partnerships/Untitled-2.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/Untitled-2.jpg" alt="" loading="lazy" decoding="async"></span>
+                        <span class="marquee__name">Jewish Family Service of Clifton-Passaic</span>
+                    </li>
+                    <li class="marquee__item">
+                        <span class="pt-logo pt-logo--c1"><span class="pt-logo__init" aria-hidden="true">SP</span></span>
+                        <span class="marquee__name">St. Paul&rsquo;s Church</span>
+                    </li>
+                    <li class="marquee__item">
+                        <span class="pt-logo pt-logo--c2"><span class="pt-logo__init" aria-hidden="true">CW</span><img src="/assets/partnerships/pcbss.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/pcbss.jpg" alt="" loading="lazy" decoding="async"></span>
+                        <span class="marquee__name">Passaic County Board of Social Services (C-WEB)</span>
+                    </li>
+                    <li class="marquee__item">
+                        <span class="pt-logo pt-logo--c3"><span class="pt-logo__init" aria-hidden="true">PS</span></span>
+                        <span class="marquee__name">PathStone</span>
+                    </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
 
-        <!-- About Us Dropdown -->
-        <li class="nav-dropdown">
+        <!-- ============ PARTNERS ============ -->
+        <section class="vsec vsec--cream" id="partners">
+            <div class="site-container">
+                <div class="vsec__head" data-reveal>
+                    <div class="v-eyebrow">Our partners</div>
+                    <h2 class="vtitle">Working together <em>for the community.</em></h2>
+                    <p class="vtext">No single organization can meet every need. These are the agencies, congregations
+                        and programs that stand beside WAFAA and the families we serve.</p>
+                </div>
 
-          <button class="nav-dropdown__toggle" type="button" aria-expanded="false">
-            About Us
-            <i class="fa-solid fa-angle-down"></i>
-          </button>
+                <div class="pt-group">
+                    <h3 class="pt-group__title">Partner agencies</h3>
+                    <div class="pt-grid">
+                <article class="pt-card" data-reveal data-delay="0">
+                    <div class="pt-card__top">
+                        <span class="pt-logo pt-logo--c1"><span class="pt-logo__init" aria-hidden="true">OA</span><img src="/assets/partnerships/image3.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/image3.png" alt="" loading="lazy" decoding="async"></span>
+                        <div><span class="pt-tag">Nonprofit · Paterson, NJ</span><h3>Oasis: A Haven for Women and Children</h3></div>
+                    </div>
+                    <p>A 501(c)(3) nonprofit in Paterson, NJ working to end the cycle of poverty by feeding, clothing, educating and empowering women and children in need.</p>
+                </article>
+                <article class="pt-card" data-reveal data-delay="1">
+                    <div class="pt-card__top">
+                        <span class="pt-logo pt-logo--c2 pt-logo--photo"><span class="pt-logo__init" aria-hidden="true">SN</span><img src="/assets/partnerships/5768_straightandnarrowinc_dir-1024x672.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/5768_straightandnarrowinc_dir-1024x672.jpg" alt="" loading="lazy" decoding="async"></span>
+                        <div><span class="pt-tag">Treatment &amp; social services</span><h3>Straight and Narrow, Inc.</h3></div>
+                    </div>
+                    <p>Founded in 1954 as a treatment program for men struggling with alcohol, it has grown into a social service, health care and community development agency. It describes itself as the oldest community-based residential treatment facility for drug and alcohol addiction in the U.S.</p>
+                </article>
+                <article class="pt-card" data-reveal data-delay="2">
+                    <div class="pt-card__top">
+                        <span class="pt-logo pt-logo--c3"><span class="pt-logo__init" aria-hidden="true">CC</span><img src="/assets/partnerships/index.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/index.jpg" alt="" loading="lazy" decoding="async"></span>
+                        <div><span class="pt-tag">Charity network</span><h3>Catholic Charities</h3></div>
+                    </div>
+                    <p>A charity network headquartered in Alexandria, Virginia. Forbes ranked it the fifth-largest U.S. charity by total revenue in 2005.</p>
+                </article>
+                <article class="pt-card" data-reveal data-delay="0">
+                    <div class="pt-card__top">
+                        <span class="pt-logo pt-logo--c1"><span class="pt-logo__init" aria-hidden="true">UW</span><img src="/assets/partnerships/image2.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/image2.jpg" alt="" loading="lazy" decoding="async"></span>
+                        <div><span class="pt-tag">Nonprofit coalition</span><h3>Passaic County United Way</h3></div>
+                    </div>
+                    <p>A nonprofit coalition based in Alexandria, Virginia, working with almost 1,200 offices nationwide to pool fundraising and support.</p>
+                </article>
+                <article class="pt-card" data-reveal data-delay="1">
+                    <div class="pt-card__top">
+                        <span class="pt-logo pt-logo--c2"><span class="pt-logo__init" aria-hidden="true">RA</span><img src="/assets/partnerships/Rain_Logo_tag3.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/Rain_Logo_tag3.png" alt="" loading="lazy" decoding="async"></span>
+                        <div><span class="pt-tag">Seniors &amp; disability services</span><h3>R.A.I.N. Program</h3></div>
+                    </div>
+                    <p>A multi-service agency offering a continuum of care, especially for seniors and people with disabilities.</p>
+                </article>
+                <article class="pt-card" data-reveal data-delay="2">
+                    <div class="pt-card__top">
+                        <span class="pt-logo pt-logo--c3"><span class="pt-logo__init" aria-hidden="true">LA</span></span>
+                        <div><span class="pt-tag">Legal aid</span><h3>Passaic County Legal Aide</h3></div>
+                    </div>
+                </article>
+                <article class="pt-card" data-reveal data-delay="0">
+                    <div class="pt-card__top">
+                        <span class="pt-logo pt-logo--c1"><span class="pt-logo__init" aria-hidden="true">CF</span></span>
+                        <div><span class="pt-tag">Counseling &amp; family services</span><h3>Passaic County Counseling &amp; Family Services</h3></div>
+                    </div>
+                </article>
+                    </div>
+                </div>
 
-          <div class="nav-dropdown__menu">
+                <div class="pt-group">
+                    <h3 class="pt-group__title">More community partners</h3>
+                    <div class="pt-grid">
+                <article class="pt-card" data-reveal data-delay="1">
+                    <div class="pt-card__top">
+                        <span class="pt-logo pt-logo--c2"><span class="pt-logo__init" aria-hidden="true">HM</span></span>
+                        <div><span class="pt-tag">Social &amp; educational services</span><h3>Hispanic Multi-Purpose Service Center</h3></div>
+                    </div>
+                    <p>Free social and educational services, including HIV/AIDS prevention, utility and rental assistance, family referrals, youth and family services and crisis intervention.</p>
+                </article>
+                <article class="pt-card" data-reveal data-delay="2">
+                    <div class="pt-card__top">
+                        <span class="pt-logo pt-logo--c3"><span class="pt-logo__init" aria-hidden="true">JF</span><img src="/assets/partnerships/Untitled-2.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/Untitled-2.jpg" alt="" loading="lazy" decoding="async"></span>
+                        <div><span class="pt-tag">Mental health agency</span><h3>Jewish Family Service and Family Center of Clifton-Passaic</h3></div>
+                    </div>
+                    <p>A mental health agency that supports family life through a holistic approach.</p>
+                </article>
+                <article class="pt-card" data-reveal data-delay="0">
+                    <div class="pt-card__top">
+                        <span class="pt-logo pt-logo--c1"><span class="pt-logo__init" aria-hidden="true">SP</span></span>
+                        <div><span class="pt-tag">Faith community</span><h3>St. Paul&rsquo;s Church</h3></div>
+                    </div>
+                    <p>One of the largest parishes in the Diocese of New Jersey, with more than 1,000 members.</p>
+                </article>
+                <article class="pt-card" data-reveal data-delay="1">
+                    <div class="pt-card__top">
+                        <span class="pt-logo pt-logo--c2"><span class="pt-logo__init" aria-hidden="true">CW</span><img src="/assets/partnerships/pcbss.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/pcbss.jpg" alt="" loading="lazy" decoding="async"></span>
+                        <div><span class="pt-tag">County social services</span><h3>Passaic County Board of Social Services: C-WEB Program</h3></div>
+                    </div>
+                </article>
+                <article class="pt-card" data-reveal data-delay="2">
+                    <div class="pt-card__top">
+                        <span class="pt-logo pt-logo--c3"><span class="pt-logo__init" aria-hidden="true">PS</span></span>
+                        <div><span class="pt-tag">55+ program</span><h3>PathStone</h3></div>
+                    </div>
+                    <p>Partner in a 55+ program, together with the Division of Vocational Rehabilitation Services of Passaic County.</p>
+                </article>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-            <a href="/components/about%20us/Our_history.html">
-              Our History
-            </a>
+        <!-- ============ GALLERIES INTRO ============ -->
+        <section class="vsec vsec--paper" id="galleries" style="padding-bottom:64px">
+            <div class="site-container">
+                <div class="vsec__head" data-reveal style="margin-bottom:0">
+                    <div class="v-eyebrow">Photo galleries</div>
+                    <h2 class="vtitle">Our partnerships <em>in action.</em></h2>
+                    <p class="vtext">Eight galleries of the meetings, visits, programs and events that our partnerships
+                        make possible. Select any photo to enlarge it.</p>
+                </div>
+                <nav class="pt-chips" aria-label="Jump to a gallery">
+                    <a href="#court">Courts &amp; justice partners</a>
+                    <a href="#work">Work, study &amp; opportunity</a>
+                    <a href="#officials">Officials &amp; supporters</a>
+                    <a href="#interviews">In conversation</a>
+                    <a href="#press">In the press</a>
+                    <a href="#un">At the United Nations</a>
+                    <a href="#egypt">The Egypt trip</a>
+                    <a href="#community">Health, food &amp; holidays</a>
+                </nav>
+            </div>
+        </section>
 
-            <a href="/components/about%20us/About_the_founder.html">
-              About The Founder
-            </a>
+        <!-- ============ GALLERY 01 ============ -->
+        <section class="gal vsec--cream" id="court" data-gallery data-page="9" data-title="Courts &amp; justice partners">
+            <div class="site-container">
+                <div class="gal__head">
+                    <div class="vsec__head" data-reveal>
+                        <div class="v-eyebrow">Gallery 01</div>
+                        <h2 class="vtitle">Courts &amp; <em>justice partners.</em></h2>
+                        <p class="vtext">WAFAA met with Superior Court Judge Daniel Yablonsky and toured the Passaic County Courthouse as part of its court partnership. These photos come from the Minority Concerning Committee.</p>
+                    </div>
+                    <span class="gal__count" data-count>9 photos</span>
+                </div>
+            <p class="gal__note" data-reveal><strong>Judges:</strong> Glenn A. Grant, Yolanda Adrianzen, Donald Volkert, Ernest Caposela, Greta Gooden Brown, Golden Brown and Debbie Kluger.</p>
+                <div class="gal__grid">
+                <figure class="gal__item" data-cap="Minority Concerning Committee">
+                    <button class="gal__btn" type="button" aria-label="Open photo 1: Minority Concerning Committee">
+                        <img src="/assets/partnerships/asdaf.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/asdaf.jpg" alt="Minority Concerning Committee, photo 1 of 9" loading="lazy" decoding="async">
+                        <span class="gal__cap">Minority Concerning Committee</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Minority Concerning Committee">
+                    <button class="gal__btn" type="button" aria-label="Open photo 2: Minority Concerning Committee">
+                        <img src="/assets/partnerships/asdfsadf.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/asdfsadf.jpg" alt="Minority Concerning Committee, photo 2 of 9" loading="lazy" decoding="async">
+                        <span class="gal__cap">Minority Concerning Committee</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Minority Concerning Committee">
+                    <button class="gal__btn" type="button" aria-label="Open photo 3: Minority Concerning Committee">
+                        <img src="/assets/partnerships/image31.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/image31.jpg" alt="Minority Concerning Committee, photo 3 of 9" loading="lazy" decoding="async">
+                        <span class="gal__cap">Minority Concerning Committee</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Minority Concerning Committee">
+                    <button class="gal__btn" type="button" aria-label="Open photo 4: Minority Concerning Committee">
+                        <img src="/assets/partnerships/image32.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/image32.png" alt="Minority Concerning Committee, photo 4 of 9" loading="lazy" decoding="async">
+                        <span class="gal__cap">Minority Concerning Committee</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Minority Concerning Committee">
+                    <button class="gal__btn" type="button" aria-label="Open photo 5: Minority Concerning Committee">
+                        <img src="/assets/partnerships/pastedImage0-4.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/pastedImage0-4.png" alt="Minority Concerning Committee, photo 5 of 9" loading="lazy" decoding="async">
+                        <span class="gal__cap">Minority Concerning Committee</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Minority Concerning Committee">
+                    <button class="gal__btn" type="button" aria-label="Open photo 6: Minority Concerning Committee">
+                        <img src="/assets/partnerships/sadgv.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/sadgv.png" alt="Minority Concerning Committee, photo 6 of 9" loading="lazy" decoding="async">
+                        <span class="gal__cap">Minority Concerning Committee</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Passaic County Courthouse visit">
+                    <button class="gal__btn" type="button" aria-label="Open photo 7: Passaic County Courthouse visit">
+                        <img src="/assets/partnerships/37720943_10217047324117573_6759867431109263360_o-1.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/37720943_10217047324117573_6759867431109263360_o-1.jpg" alt="Passaic County Courthouse visit, photo 7 of 9" loading="lazy" decoding="async">
+                        <span class="gal__cap">Passaic County Courthouse visit</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Passaic County Courthouse visit">
+                    <button class="gal__btn" type="button" aria-label="Open photo 8: Passaic County Courthouse visit">
+                        <img src="/assets/partnerships/37798971_10217047324317578_5551302215706083328_o.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/37798971_10217047324317578_5551302215706083328_o.jpg" alt="Passaic County Courthouse visit, photo 8 of 9" loading="lazy" decoding="async">
+                        <span class="gal__cap">Passaic County Courthouse visit</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Passaic County Courthouse visit">
+                    <button class="gal__btn" type="button" aria-label="Open photo 9: Passaic County Courthouse visit">
+                        <img src="/assets/partnerships/37736734_10217047325757614_8441649695054364672_o.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/37736734_10217047325757614_8441649695054364672_o.jpg" alt="Passaic County Courthouse visit, photo 9 of 9" loading="lazy" decoding="async">
+                        <span class="gal__cap">Passaic County Courthouse visit</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                </div>
+            </div>
+        </section>
 
-            <a href="/components/about%20us/Our_supporters.html">
-              Our Supporters
-            </a>
+        <!-- ============ GALLERY 02 ============ -->
+        <section class="gal vsec--paper" id="work" data-gallery data-page="9" data-title="Work, study &amp; opportunity">
+            <div class="site-container">
+                <div class="gal__head">
+                    <div class="vsec__head" data-reveal>
+                        <div class="v-eyebrow">Gallery 02</div>
+                        <h2 class="vtitle">Work, study &amp; <em>opportunity.</em></h2>
+                        <p class="vtext">Photos and flyers from the Women Economic Forum in Egypt (2020), the Federal Work Study Program for college students and college credit, and the 55+ program with PathStone Corp and the Division of Vocational Rehabilitation Services of Passaic County.</p>
+                    </div>
+                    <span class="gal__count" data-count>7 photos</span>
+                </div>
+                <div class="gal__grid">
+                <figure class="gal__item" data-cap="Women Economic Forum, 2020 Egypt">
+                    <button class="gal__btn" type="button" aria-label="Open photo 1: Women Economic Forum, 2020 Egypt">
+                        <img src="/assets/partnerships/pasted-image.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/pasted-image.png" alt="Women Economic Forum, 2020 Egypt, photo 1 of 7" loading="lazy" decoding="async">
+                        <span class="gal__cap">Women Economic Forum, 2020 Egypt</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Women Economic Forum, 2020 Egypt">
+                    <button class="gal__btn" type="button" aria-label="Open photo 2: Women Economic Forum, 2020 Egypt">
+                        <img src="/assets/partnerships/pasted-image-0.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/pasted-image-0.png" alt="Women Economic Forum, 2020 Egypt, photo 2 of 7" loading="lazy" decoding="async">
+                        <span class="gal__cap">Women Economic Forum, 2020 Egypt</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Federal Work Study Program for college students and college credit">
+                    <button class="gal__btn" type="button" aria-label="Open photo 3: Federal Work Study Program for college students and college credit">
+                        <img src="/assets/partnerships/image6-1024x768.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/image6-1024x768.jpg" alt="Federal Work Study Program for college students and college credit, photo 3 of 7" loading="lazy" decoding="async">
+                        <span class="gal__cap">Federal Work Study Program for college students and college credit</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Federal Work Study Program for college students and college credit">
+                    <button class="gal__btn" type="button" aria-label="Open photo 4: Federal Work Study Program for college students and college credit">
+                        <img src="/assets/partnerships/image7-1024x768.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/image7-1024x768.jpg" alt="Federal Work Study Program for college students and college credit, photo 4 of 7" loading="lazy" decoding="async">
+                        <span class="gal__cap">Federal Work Study Program for college students and college credit</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Federal Work Study Program for college students and college credit">
+                    <button class="gal__btn" type="button" aria-label="Open photo 5: Federal Work Study Program for college students and college credit">
+                        <img src="/assets/partnerships/pastedImage0-3.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/pastedImage0-3.png" alt="Federal Work Study Program for college students and college credit, photo 5 of 7" loading="lazy" decoding="async">
+                        <span class="gal__cap">Federal Work Study Program for college students and college credit</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Federal Work Study Program for college students and college credit">
+                    <button class="gal__btn" type="button" aria-label="Open photo 6: Federal Work Study Program for college students and college credit">
+                        <img src="/assets/partnerships/fyhc.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/fyhc.png" alt="Federal Work Study Program for college students and college credit, photo 6 of 7" loading="lazy" decoding="async">
+                        <span class="gal__cap">Federal Work Study Program for college students and college credit</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="PathStone: 55+ program">
+                    <button class="gal__btn" type="button" aria-label="Open photo 7: PathStone: 55+ program">
+                        <img src="/assets/partnerships/Powerpoint-Resources-2020-February-1-1.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/Powerpoint-Resources-2020-February-1-1.jpg" alt="PathStone: 55+ program, photo 7 of 7" loading="lazy" decoding="async">
+                        <span class="gal__cap">PathStone: 55+ program</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                </div>
+            </div>
+        </section>
 
-            <a href="/components/about%20us/Partnerships.html">
-              Partnerships
-            </a>
+        <!-- ============ GALLERY 03 ============ -->
+        <section class="gal vsec--lavender" id="officials" data-gallery data-page="9" data-title="Officials &amp; supporters">
+            <div class="site-container">
+                <div class="gal__head">
+                    <div class="vsec__head" data-reveal>
+                        <div class="v-eyebrow">Gallery 03</div>
+                        <h2 class="vtitle">Officials &amp; <em>supporters.</em></h2>
+                        <p class="vtext">WAFAA&rsquo;s work has been backed by public officials. Hillary Clinton and Cory Booker are among its supporters, Senator Gillibrand has supported the organization (including a thank-you for a gift of her signed book), and Chris Christie honored a parent of the year.</p>
+                    </div>
+                    <span class="gal__count" data-count>7 photos</span>
+                </div>
+                <div class="gal__grid">
+                <figure class="gal__item" data-cap="With Dawn Moody, Chief of the Probation Department">
+                    <button class="gal__btn" type="button" aria-label="Open photo 1: With Dawn Moody, Chief of the Probation Department">
+                        <img src="/assets/partnerships/image33-1.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/image33-1.png" alt="With Dawn Moody, Chief of the Probation Department, photo 1 of 7" loading="lazy" decoding="async">
+                        <span class="gal__cap">With Dawn Moody, Chief of the Probation Department</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Supporters and a parent-of-the-year honor">
+                    <button class="gal__btn" type="button" aria-label="Open photo 2: Supporters and a parent-of-the-year honor">
+                        <img src="/assets/partnerships/image34.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/image34.png" alt="Supporters and a parent-of-the-year honor, photo 2 of 7" loading="lazy" decoding="async">
+                        <span class="gal__cap">Supporters and a parent-of-the-year honor</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Senator Gillibrand supporting WAFAA">
+                    <button class="gal__btn" type="button" aria-label="Open photo 3: Senator Gillibrand supporting WAFAA">
+                        <img src="/assets/partnerships/sdfbsd.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/sdfbsd.png" alt="Senator Gillibrand supporting WAFAA, photo 3 of 7" loading="lazy" decoding="async">
+                        <span class="gal__cap">Senator Gillibrand supporting WAFAA</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Senator Gillibrand supporting WAFAA">
+                    <button class="gal__btn" type="button" aria-label="Open photo 4: Senator Gillibrand supporting WAFAA">
+                        <img src="/assets/partnerships/pasted-image-0-1.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/pasted-image-0-1.png" alt="Senator Gillibrand supporting WAFAA, photo 4 of 7" loading="lazy" decoding="async">
+                        <span class="gal__cap">Senator Gillibrand supporting WAFAA</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Meeting with officials">
+                    <button class="gal__btn" type="button" aria-label="Open photo 5: Meeting with officials">
+                        <img src="/assets/partnerships/dtj0.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/dtj0.png" alt="Meeting with officials, photo 5 of 7" loading="lazy" decoding="async">
+                        <span class="gal__cap">Meeting with officials</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Meeting with officials">
+                    <button class="gal__btn" type="button" aria-label="Open photo 6: Meeting with officials">
+                        <img src="/assets/partnerships/fyik.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/fyik.png" alt="Meeting with officials, photo 6 of 7" loading="lazy" decoding="async">
+                        <span class="gal__cap">Meeting with officials</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Meeting with officials">
+                    <button class="gal__btn" type="button" aria-label="Open photo 7: Meeting with officials">
+                        <img src="/assets/partnerships/yhujm.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/yhujm.png" alt="Meeting with officials, photo 7 of 7" loading="lazy" decoding="async">
+                        <span class="gal__cap">Meeting with officials</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                </div>
+            </div>
+        </section>
 
-            <a href="/components/about%20us/Client_testimory.html">
-              Client Testimony
-            </a>
+        <!-- ============ GALLERY 04 ============ -->
+        <section class="gal vsec--cream" id="interviews" data-gallery data-page="9" data-title="In conversation">
+            <div class="site-container">
+                <div class="gal__head">
+                    <div class="vsec__head" data-reveal>
+                        <div class="v-eyebrow">Gallery 04</div>
+                        <h2 class="vtitle">In <em>conversation.</em></h2>
+                        <p class="vtext">Interviews and media appearances that carried WAFAA&rsquo;s message to the wider community.</p>
+                    </div>
+                    <span class="gal__count" data-count>10 photos</span>
+                </div>
+                <div class="gal__grid">
+                <figure class="gal__item" data-cap="Interview">
+                    <button class="gal__btn" type="button" aria-label="Open photo 1: Interview">
+                        <img src="/assets/partnerships/0.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/0.png" alt="Interview, photo 1 of 10" loading="lazy" decoding="async">
+                        <span class="gal__cap">Interview</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Interview">
+                    <button class="gal__btn" type="button" aria-label="Open photo 2: Interview">
+                        <img src="/assets/partnerships/1.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/1.png" alt="Interview, photo 2 of 10" loading="lazy" decoding="async">
+                        <span class="gal__cap">Interview</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Interview">
+                    <button class="gal__btn" type="button" aria-label="Open photo 3: Interview">
+                        <img src="/assets/partnerships/2.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/2.png" alt="Interview, photo 3 of 10" loading="lazy" decoding="async">
+                        <span class="gal__cap">Interview</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Interview">
+                    <button class="gal__btn" type="button" aria-label="Open photo 4: Interview">
+                        <img src="/assets/partnerships/4.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/4.png" alt="Interview, photo 4 of 10" loading="lazy" decoding="async">
+                        <span class="gal__cap">Interview</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Interview">
+                    <button class="gal__btn" type="button" aria-label="Open photo 5: Interview">
+                        <img src="/assets/partnerships/7.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/7.png" alt="Interview, photo 5 of 10" loading="lazy" decoding="async">
+                        <span class="gal__cap">Interview</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Interview">
+                    <button class="gal__btn" type="button" aria-label="Open photo 6: Interview">
+                        <img src="/assets/partnerships/8.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/8.png" alt="Interview, photo 6 of 10" loading="lazy" decoding="async">
+                        <span class="gal__cap">Interview</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Interview">
+                    <button class="gal__btn" type="button" aria-label="Open photo 7: Interview">
+                        <img src="/assets/partnerships/9.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/9.png" alt="Interview, photo 7 of 10" loading="lazy" decoding="async">
+                        <span class="gal__cap">Interview</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Interview">
+                    <button class="gal__btn" type="button" aria-label="Open photo 8: Interview">
+                        <img src="/assets/partnerships/5.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/5.jpg" alt="Interview, photo 8 of 10" loading="lazy" decoding="async">
+                        <span class="gal__cap">Interview</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Interview">
+                    <button class="gal__btn" type="button" aria-label="Open photo 9: Interview">
+                        <img src="/assets/partnerships/6.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/6.jpg" alt="Interview, photo 9 of 10" loading="lazy" decoding="async">
+                        <span class="gal__cap">Interview</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Interview" hidden>
+                    <button class="gal__btn" type="button" aria-label="Open photo 10: Interview">
+                        <img src="/assets/partnerships/34-762x1024.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/34-762x1024.jpg" alt="Interview, photo 10 of 10" loading="lazy" decoding="async">
+                        <span class="gal__cap">Interview</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                </div>
+            <div class="gal__more" data-more>
+                <p data-more-count></p>
+                <button type="button" aria-expanded="false"><span>See more</span> <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+            </div>
+            </div>
+        </section>
 
-            <a href="/components/about%20us/Our_work.html">
-              Our Work
-            </a>
+        <!-- ============ GALLERY 05 ============ -->
+        <section class="gal vsec--paper" id="press" data-gallery data-page="9" data-title="In the press">
+            <div class="site-container">
+                <div class="gal__head">
+                    <div class="vsec__head" data-reveal>
+                        <div class="v-eyebrow">Gallery 05</div>
+                        <h2 class="vtitle">In the <em>press.</em></h2>
+                        <p class="vtext">Newspaper articles about WAFAA and its work.</p>
+                    </div>
+                    <span class="gal__count" data-count>5 photos</span>
+                </div>
+                <div class="gal__grid">
+                <figure class="gal__item" data-cap="Newspaper article">
+                    <button class="gal__btn" type="button" aria-label="Open photo 1: Newspaper article">
+                        <img src="/assets/partnerships/1-1024x1024.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/1-1024x1024.jpg" alt="Newspaper article, photo 1 of 5" loading="lazy" decoding="async">
+                        <span class="gal__cap">Newspaper article</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Newspaper article">
+                    <button class="gal__btn" type="button" aria-label="Open photo 2: Newspaper article">
+                        <img src="/assets/partnerships/2-1024x735.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/2-1024x735.jpg" alt="Newspaper article, photo 2 of 5" loading="lazy" decoding="async">
+                        <span class="gal__cap">Newspaper article</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Newspaper article">
+                    <button class="gal__btn" type="button" aria-label="Open photo 3: Newspaper article">
+                        <img src="/assets/partnerships/3.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/3.jpg" alt="Newspaper article, photo 3 of 5" loading="lazy" decoding="async">
+                        <span class="gal__cap">Newspaper article</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Newspaper article">
+                    <button class="gal__btn" type="button" aria-label="Open photo 4: Newspaper article">
+                        <img src="/assets/partnerships/4-1024x768.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/4-1024x768.jpg" alt="Newspaper article, photo 4 of 5" loading="lazy" decoding="async">
+                        <span class="gal__cap">Newspaper article</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Newspaper article">
+                    <button class="gal__btn" type="button" aria-label="Open photo 5: Newspaper article">
+                        <img src="/assets/partnerships/5-1-1024x768.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/5-1-1024x768.jpg" alt="Newspaper article, photo 5 of 5" loading="lazy" decoding="async">
+                        <span class="gal__cap">Newspaper article</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                </div>
+            </div>
+        </section>
 
-          </div>
-        </li>
+        <!-- ============ GALLERY 06 ============ -->
+        <section class="gal vsec--lavender" id="un" data-gallery data-page="9" data-title="At the United Nations">
+            <div class="site-container">
+                <div class="gal__head">
+                    <div class="vsec__head" data-reveal>
+                        <div class="v-eyebrow">Gallery 06</div>
+                        <h2 class="vtitle">At the <em>United Nations.</em></h2>
+                        <p class="vtext">Photos from WAFAA&rsquo;s international human rights speech at the United Nations.</p>
+                    </div>
+                    <span class="gal__count" data-count>3 photos</span>
+                </div>
+                <div class="gal__grid">
+                <figure class="gal__item" data-cap="International human rights speech at the United Nations">
+                    <button class="gal__btn" type="button" aria-label="Open photo 1: International human rights speech at the United Nations">
+                        <img src="/assets/partnerships/6BFD7175-42D7-4FD5-88C6-CFDB51FDE330-1-1024x1024.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/6BFD7175-42D7-4FD5-88C6-CFDB51FDE330-1-1024x1024.jpg" alt="International human rights speech at the United Nations, photo 1 of 3" loading="lazy" decoding="async">
+                        <span class="gal__cap">International human rights speech at the United Nations</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="International human rights speech at the United Nations">
+                    <button class="gal__btn" type="button" aria-label="Open photo 2: International human rights speech at the United Nations">
+                        <img src="/assets/partnerships/F2462348-CC69-411E-A6D7-7F2C0FFE5A4F-1-1024x1024.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/F2462348-CC69-411E-A6D7-7F2C0FFE5A4F-1-1024x1024.jpg" alt="International human rights speech at the United Nations, photo 2 of 3" loading="lazy" decoding="async">
+                        <span class="gal__cap">International human rights speech at the United Nations</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="International human rights speech at the United Nations">
+                    <button class="gal__btn" type="button" aria-label="Open photo 3: International human rights speech at the United Nations">
+                        <img src="/assets/partnerships/75616365_188931948931822_1964593393417863618_n1-1-1024x1024.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/75616365_188931948931822_1964593393417863618_n1-1-1024x1024.jpg" alt="International human rights speech at the United Nations, photo 3 of 3" loading="lazy" decoding="async">
+                        <span class="gal__cap">International human rights speech at the United Nations</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                </div>
+            </div>
+        </section>
 
-        <!-- Contribute Dropdown -->
-        <li class="nav-dropdown">
+        <!-- ============ GALLERY 07 ============ -->
+        <section class="gal vsec--cream" id="egypt" data-gallery data-page="9" data-title="The Egypt trip">
+            <div class="site-container">
+                <div class="gal__head">
+                    <div class="vsec__head" data-reveal>
+                        <div class="v-eyebrow">Gallery 07</div>
+                        <h2 class="vtitle">The Egypt <em>trip.</em></h2>
+                        <p class="vtext">During the trip to Egypt, the team visited a mental health hospital and other medical hospitals.</p>
+                    </div>
+                    <span class="gal__count" data-count>15 photos</span>
+                </div>
+                <div class="gal__grid">
+                <figure class="gal__item" data-cap="Egypt trip">
+                    <button class="gal__btn" type="button" aria-label="Open photo 1: Egypt trip">
+                        <img src="/assets/partnerships/pasted-image-0-2.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/pasted-image-0-2.png" alt="Egypt trip, photo 1 of 15" loading="lazy" decoding="async">
+                        <span class="gal__cap">Egypt trip</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Egypt trip">
+                    <button class="gal__btn" type="button" aria-label="Open photo 2: Egypt trip">
+                        <img src="/assets/partnerships/pastedImage0-7-1024x1024.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/pastedImage0-7-1024x1024.png" alt="Egypt trip, photo 2 of 15" loading="lazy" decoding="async">
+                        <span class="gal__cap">Egypt trip</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Egypt trip">
+                    <button class="gal__btn" type="button" aria-label="Open photo 3: Egypt trip">
+                        <img src="/assets/partnerships/20.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/20.jpg" alt="Egypt trip, photo 3 of 15" loading="lazy" decoding="async">
+                        <span class="gal__cap">Egypt trip</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Egypt trip">
+                    <button class="gal__btn" type="button" aria-label="Open photo 4: Egypt trip">
+                        <img src="/assets/partnerships/22-1024x1005.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/22-1024x1005.jpg" alt="Egypt trip, photo 4 of 15" loading="lazy" decoding="async">
+                        <span class="gal__cap">Egypt trip</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Egypt trip">
+                    <button class="gal__btn" type="button" aria-label="Open photo 5: Egypt trip">
+                        <img src="/assets/partnerships/25.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/25.jpg" alt="Egypt trip, photo 5 of 15" loading="lazy" decoding="async">
+                        <span class="gal__cap">Egypt trip</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Egypt trip">
+                    <button class="gal__btn" type="button" aria-label="Open photo 6: Egypt trip">
+                        <img src="/assets/partnerships/29-1024x917.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/29-1024x917.jpg" alt="Egypt trip, photo 6 of 15" loading="lazy" decoding="async">
+                        <span class="gal__cap">Egypt trip</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Egypt trip">
+                    <button class="gal__btn" type="button" aria-label="Open photo 7: Egypt trip">
+                        <img src="/assets/partnerships/36-930x1024.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/36-930x1024.jpg" alt="Egypt trip, photo 7 of 15" loading="lazy" decoding="async">
+                        <span class="gal__cap">Egypt trip</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Egypt trip">
+                    <button class="gal__btn" type="button" aria-label="Open photo 8: Egypt trip">
+                        <img src="/assets/partnerships/pasted-image-0-3.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/pasted-image-0-3.png" alt="Egypt trip, photo 8 of 15" loading="lazy" decoding="async">
+                        <span class="gal__cap">Egypt trip</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Egypt trip">
+                    <button class="gal__btn" type="button" aria-label="Open photo 9: Egypt trip">
+                        <img src="/assets/partnerships/dcgmhrj.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/dcgmhrj.jpg" alt="Egypt trip, photo 9 of 15" loading="lazy" decoding="async">
+                        <span class="gal__cap">Egypt trip</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Hospital entrance" hidden>
+                    <button class="gal__btn" type="button" aria-label="Open photo 10: Hospital entrance">
+                        <img src="/assets/partnerships/Hospital-Entrance.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/Hospital-Entrance.jpg" alt="Hospital entrance, photo 10 of 15" loading="lazy" decoding="async">
+                        <span class="gal__cap">Hospital entrance</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Hospital visit" hidden>
+                    <button class="gal__btn" type="button" aria-label="Open photo 11: Hospital visit">
+                        <img src="/assets/partnerships/Hospital-Visit-2.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/Hospital-Visit-2.jpg" alt="Hospital visit, photo 11 of 15" loading="lazy" decoding="async">
+                        <span class="gal__cap">Hospital visit</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Hospital visit with a doctor" hidden>
+                    <button class="gal__btn" type="button" aria-label="Open photo 12: Hospital visit with a doctor">
+                        <img src="/assets/partnerships/Hospital-Visit-with-Doctor.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/Hospital-Visit-with-Doctor.jpg" alt="Hospital visit with a doctor, photo 12 of 15" loading="lazy" decoding="async">
+                        <span class="gal__cap">Hospital visit with a doctor</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Egypt trip" hidden>
+                    <button class="gal__btn" type="button" aria-label="Open photo 13: Egypt trip">
+                        <img src="/assets/partnerships/IMG_3187-930x1024.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/IMG_3187-930x1024.jpg" alt="Egypt trip, photo 13 of 15" loading="lazy" decoding="async">
+                        <span class="gal__cap">Egypt trip</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Egypt trip" hidden>
+                    <button class="gal__btn" type="button" aria-label="Open photo 14: Egypt trip">
+                        <img src="/assets/partnerships/pasted-image-0-4.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/pasted-image-0-4.png" alt="Egypt trip, photo 14 of 15" loading="lazy" decoding="async">
+                        <span class="gal__cap">Egypt trip</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Egypt trip" hidden>
+                    <button class="gal__btn" type="button" aria-label="Open photo 15: Egypt trip">
+                        <img src="/assets/partnerships/pastedImage0-9-768x1024.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/pastedImage0-9-768x1024.png" alt="Egypt trip, photo 15 of 15" loading="lazy" decoding="async">
+                        <span class="gal__cap">Egypt trip</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                </div>
+            <div class="gal__more" data-more>
+                <p data-more-count></p>
+                <button type="button" aria-expanded="false"><span>See more</span> <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+            </div>
+            </div>
+        </section>
 
-          <button class="nav-dropdown__toggle" type="button" aria-expanded="false">
-            Contribute
-            <i class="fa-solid fa-angle-down"></i>
-          </button>
+        <!-- ============ GALLERY 08 ============ -->
+        <section class="gal vsec--paper" id="community" data-gallery data-page="9" data-title="Health, food &amp; holidays">
+            <div class="site-container">
+                <div class="gal__head">
+                    <div class="vsec__head" data-reveal>
+                        <div class="v-eyebrow">Gallery 08</div>
+                        <h2 class="vtitle">Health, food &amp; <em>holidays.</em></h2>
+                        <p class="vtext">Free medical treatment is available regardless of immigration status, and our partners offer services for car insurance and transportation. Food pantry distributions and holiday programs &mdash; clothing and food drives and Thanksgiving turkey distribution, mostly funded by private donors &mdash; bring the community together.</p>
+                    </div>
+                    <span class="gal__count" data-count>10 photos</span>
+                </div>
+                <div class="gal__grid">
+                <figure class="gal__item" data-cap="Health: free medical treatment regardless of immigration status">
+                    <button class="gal__btn" type="button" aria-label="Open photo 1: Health: free medical treatment regardless of immigration status">
+                        <img src="/assets/partnerships/image62-1024x576.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/image62-1024x576.jpg" alt="Health: free medical treatment regardless of immigration status, photo 1 of 10" loading="lazy" decoding="async">
+                        <span class="gal__cap">Health: free medical treatment regardless of immigration status</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Food pantry and distribution">
+                    <button class="gal__btn" type="button" aria-label="Open photo 2: Food pantry and distribution">
+                        <img src="/assets/partnerships/image63.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/image63.jpg" alt="Food pantry and distribution, photo 2 of 10" loading="lazy" decoding="async">
+                        <span class="gal__cap">Food pantry and distribution</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Food pantry and distribution">
+                    <button class="gal__btn" type="button" aria-label="Open photo 3: Food pantry and distribution">
+                        <img src="/assets/partnerships/image64.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/image64.png" alt="Food pantry and distribution, photo 3 of 10" loading="lazy" decoding="async">
+                        <span class="gal__cap">Food pantry and distribution</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Food pantry and distribution">
+                    <button class="gal__btn" type="button" aria-label="Open photo 4: Food pantry and distribution">
+                        <img src="/assets/partnerships/image65.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/image65.png" alt="Food pantry and distribution, photo 4 of 10" loading="lazy" decoding="async">
+                        <span class="gal__cap">Food pantry and distribution</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Food pantry and distribution">
+                    <button class="gal__btn" type="button" aria-label="Open photo 5: Food pantry and distribution">
+                        <img src="/assets/partnerships/image66-1024x683.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/image66-1024x683.jpg" alt="Food pantry and distribution, photo 5 of 10" loading="lazy" decoding="async">
+                        <span class="gal__cap">Food pantry and distribution</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Food pantry and distribution">
+                    <button class="gal__btn" type="button" aria-label="Open photo 6: Food pantry and distribution">
+                        <img src="/assets/partnerships/image67.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/image67.png" alt="Food pantry and distribution, photo 6 of 10" loading="lazy" decoding="async">
+                        <span class="gal__cap">Food pantry and distribution</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Holiday programs">
+                    <button class="gal__btn" type="button" aria-label="Open photo 7: Holiday programs">
+                        <img src="/assets/partnerships/image69.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/image69.jpg" alt="Holiday programs, photo 7 of 10" loading="lazy" decoding="async">
+                        <span class="gal__cap">Holiday programs</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Holiday programs">
+                    <button class="gal__btn" type="button" aria-label="Open photo 8: Holiday programs">
+                        <img src="/assets/partnerships/image70.jpg" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/image70.jpg" alt="Holiday programs, photo 8 of 10" loading="lazy" decoding="async">
+                        <span class="gal__cap">Holiday programs</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Holiday programs">
+                    <button class="gal__btn" type="button" aria-label="Open photo 9: Holiday programs">
+                        <img src="/assets/partnerships/image71-1024x576.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/image71-1024x576.png" alt="Holiday programs, photo 9 of 10" loading="lazy" decoding="async">
+                        <span class="gal__cap">Holiday programs</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                <figure class="gal__item" data-cap="Holiday programs" hidden>
+                    <button class="gal__btn" type="button" aria-label="Open photo 10: Holiday programs">
+                        <img src="/assets/partnerships/image72.png" data-fallback="https://www.wafaaorganization.org/wp-content/uploads/2020/07/image72.png" alt="Holiday programs, photo 10 of 10" loading="lazy" decoding="async">
+                        <span class="gal__cap">Holiday programs</span>
+                        <span class="gal__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+                    </button>
+                </figure>
+                </div>
+            <div class="gal__more" data-more>
+                <p data-more-count></p>
+                <button type="button" aria-expanded="false"><span>See more</span> <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+            </div>
+            </div>
+        </section>
 
-          <div class="nav-dropdown__menu">
+        <!-- ============ VIDEOS ============ -->
+        <section class="vsec vsec--dark" id="videos">
+            <div class="site-container">
+                <div class="vsec__head" data-reveal>
+                    <div class="v-eyebrow">Watch</div>
+                    <h2 class="vtitle">Stories from <em>the community.</em></h2>
+                </div>
+                <div class="pt-videos">
+                <div class="pt-vid" data-reveal data-delay="1">
+                    <div class="pt-vid__frame" data-yt="DUsn83Ddixo" style="background-image:url('https://i.ytimg.com/vi/DUsn83Ddixo/hqdefault.jpg')">
+                        <button class="pt-vid__play" type="button" aria-label="Play video: Client Testimony"><span></span></button>
+                    </div>
+                    <h3>Client Testimony</h3>
+                    <p>Hear directly from a client about what WAFAA&rsquo;s support meant to them.</p>
+                </div>
+                <div class="pt-vid" data-reveal data-delay="2">
+                    <div class="pt-vid__frame" data-yt="XIu4vSv2uBw" style="background-image:url('https://i.ytimg.com/vi/XIu4vSv2uBw/hqdefault.jpg')">
+                        <button class="pt-vid__play" type="button" aria-label="Play video: The Bridge ART"><span></span></button>
+                    </div>
+                    <h3>The Bridge ART</h3>
+                    <p>Event recording. Originally announced for Friday, March 20 at 9pm EST.</p>
+                </div>
+                </div>
+            </div>
+        </section>
 
-            <a href="/components/contribute/Visit_paypal.html">
-              Visit PayPal
-            </a>
+        <!-- ============ CALL TO ACTION ============ -->
+        <section class="vsec vsec--lavender pt-cta" id="join">
+            <div class="site-container">
+                <div class="vsec__head" data-reveal>
+                    <div class="v-eyebrow">Join us</div>
+                    <h2 class="vtitle">Partner with <em>WAFAA.</em></h2>
+                    <p class="vtext">Agencies, congregations, schools, courts and businesses all help us reach more
+                        families. If your organization would like to work with us, we would love to hear from you.</p>
+                </div>
+                <div class="pt-cta__actions" data-reveal data-delay="1">
+                    <a class="btn btn-accent btn-lg" href="/components/contact/Contact_us.html?type=contact#message"><i
+                            class="fa-solid fa-envelope" aria-hidden="true"></i> Send us a message</a>
+                    <a class="btn btn-outline btn-lg" href="tel:9737662406"><i class="fa-solid fa-phone"
+                            aria-hidden="true"></i> Call 973-766-2406</a>
+                </div>
+            </div>
+        </section>
 
-            <a href="/components/contribute/Volunteer.html">
-              Volunteer
-            </a>
+    </main>
 
-          </div>
-        </li>
+    <!-- ============ LIGHTBOX ============ -->
+    <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+        <button class="lb__btn lb__close" type="button" aria-label="Close photo viewer">&times;</button>
+        <button class="lb__btn lb__prev" type="button" aria-label="Previous photo">&#8249;</button>
+        <button class="lb__btn lb__next" type="button" aria-label="Next photo">&#8250;</button>
+        <div class="lb__stage"><img class="lb__img" id="lb-img" alt=""></div>
+        <div class="lb__bar"><div class="lb__cap" id="lb-cap"></div><div class="lb__count" id="lb-count"></div></div>
+    </div>
 
-        <!-- Contact Dropdown -->
-        <li class="nav-dropdown">
 
-          <button class="nav-dropdown__toggle" type="button" aria-expanded="false">
-            Contact
-            <i class="fa-solid fa-angle-down"></i>
-          </button>
-
-          <div class="nav-dropdown__menu">
-
-            <a href="/components/contact/Contact_us.html">
-              Contact Us
-            </a>
-
-            <a href="/components/contact/Client_intake.html">
-              Client Intake Application
-            </a>
-
-            <a href="/components/contact/Membership_application.html">
-              Membership Application
-            </a>
-
-          </div>
-        </li>
-
-        <!-- Support -->
-        <li>
-          <a class="btn btn-accent" href="https://www.paypal.com/donate/?hosted_button_id=8Z5WPGJKAR2CW" target="_blank">
-            Donate
-          </a>
-        </li>
-
-      </ul>
-    </nav>
-
-  </div>
-</header>
-<main>
-  <h1>Partnership </h1>
-</main>
-<footer class="site-footer">
+    <footer class="site-footer">
 
         <!-- Call to action -->
         <div class="site-container footer-cta">
@@ -1891,9 +3267,9 @@
                 <h2>Need support today, <em>or want to help another family?</em></h2>
             </div>
             <div class="footer-cta__actions">
-                <a class="footer-btn footer-btn--primary" href="#contact"><i class="fa-solid fa-hand-holding-heart"
+                <a class="footer-btn footer-btn--primary" href="/components/contact/Client_intake.html"><i class="fa-solid fa-hand-holding-heart"
                         aria-hidden="true"></i> Get help now</a>
-                <a class="footer-btn footer-btn--outline" href="https://www.paypal.com/donate/?hosted_button_id=8Z5WPGJKAR2CW" target="_blank"><i class="fa-solid fa-heart"
+                <a class="footer-btn footer-btn--outline" href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=8Z5WPGJKAR2CW" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-heart"
                         aria-hidden="true"></i> Donate</a>
                 <a class="footer-btn footer-btn--outline" href="tel:9737662406"><i class="fa-solid fa-phone"
                         aria-hidden="true"></i> Call us</a>
@@ -1915,8 +3291,7 @@
                         aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
                     <a href="https://www.youtube.com/@wafaasaad5965" target="_blank" rel="noopener"
                         aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
-                    <a href="https://www.snapchat.com/@wafaaorg" aria-label="Snapchat"><i class="fa-brands fa-snapchat"></i></a>
-                    <a href="https://www.tiktok.com/@wafaaorg" aria-label="Tiktok"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="https://www.snapchat.com/@wafaaorg" target="_blank" rel="noopener" aria-label="Snapchat"><i class="fa-brands fa-snapchat"></i></a>
                 </div>
             </div>
 
@@ -1932,14 +3307,14 @@
                 <div>
                     <h3>Get involved</h3>
                     <ul>
-                        <li><a href="https://www.paypal.com/donate/?hosted_button_id=8Z5WPGJKAR2CW" target="_blank">Donate</a></li>
-                        <li><a href="../contribute/Volunteer.html" data-form-kind="volunteer">Volunteer</a></li>
+                        <li><a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=8Z5WPGJKAR2CW" target="_blank" rel="noopener noreferrer">Donate</a></li>
+                        <li><a href="/components/contribute/Volunteer.html">Volunteer</a></li>
                         <li><a href="/assets/Arabic_Brochure.pdf" target="_blank"
                                 rel="noopener">Arabic Brochure ↗</a></li>
                         <li><a href="/assets/Brochure_for_WAFAA.pdf" target="_blank"
                                 rel="noopener">English Brochure ↗</a></li>
                         <li><a href="/assets/Spanish_Brochure_WAFAA.pdf" target="_blank"
-                                rel="noopener">Spanish Brochure ↗</a></li>
+                                rel="noopener">Spanish Brochure ↗</a></li>        
                     </ul>
                 </div>
                 <div>
@@ -1965,264 +3340,467 @@
         </div>
     </footer>
 
-<script>
-    document.getElementById('current-year').textContent = new Date().getFullYear();
+    <script>
+        document.getElementById('current-year').textContent = new Date().getFullYear();
 
+        document.addEventListener('DOMContentLoaded', function () {
 
-    document.addEventListener('DOMContentLoaded', function () {
+            const header = document.querySelector('header.site');
+            const nav = document.getElementById('nav');
+            const menuBtn = document.getElementById('menu-btn');
 
-      const header = document.querySelector('header.site');
-      const nav = document.getElementById('nav');
-      const menuBtn = document.getElementById('menu-btn');
+            /* 1. Sticky header */
 
-      /* 1. Sticky header */
+            let ticking = false;
 
-      let ticking = false;
-
-      function onScroll() {
-        header.classList.toggle('scrolled', window.scrollY > 30);
-        ticking = false;
-      }
-
-      window.addEventListener('scroll', function () {
-        if (!ticking) {
-          requestAnimationFrame(onScroll);
-          ticking = true;
-        }
-      }, { passive: true });
-
-      onScroll();
-
-
-      /* 2. Close all dropdowns */
-
-      function closeDropdowns(except = null) {
-
-        nav.querySelectorAll('.nav-dropdown.open').forEach(function (dropdown) {
-
-          if (dropdown !== except) {
-            dropdown.classList.remove('open');
-
-            const button = dropdown.querySelector(':scope > .nav-dropdown__toggle');
-
-            if (button) {
-              button.setAttribute('aria-expanded', 'false');
-            }
-          }
-
-        });
-
-        nav.querySelectorAll('.submenu.open').forEach(function (submenu) {
-
-          submenu.classList.remove('open');
-
-          const button = submenu.querySelector('.submenu__toggle');
-
-          if (button) {
-            button.setAttribute('aria-expanded', 'false');
-          }
-
-        });
-
-      }
-
-
-      /* 3. Main dropdown buttons */
-
-      nav.querySelectorAll('.nav-dropdown__toggle').forEach(function (button) {
-
-        button.addEventListener('click', function (event) {
-
-          event.stopPropagation();
-
-          const dropdown = button.closest('.nav-dropdown');
-          const isOpen = dropdown.classList.contains('open');
-
-          closeDropdowns(dropdown);
-
-          dropdown.classList.toggle('open', !isOpen);
-
-          button.setAttribute('aria-expanded', String(!isOpen));
-
-        });
-
-      });
-
-
-      /* 4. Nested More Services submenu */
-
-      nav.querySelectorAll('.submenu__toggle').forEach(function (button) {
-
-        button.addEventListener('click', function (event) {
-
-          event.stopPropagation();
-
-          const submenu = button.closest('.submenu');
-          const isOpen = submenu.classList.contains('open');
-
-          submenu.classList.toggle('open', !isOpen);
-
-          button.setAttribute('aria-expanded', String(!isOpen));
-
-        });
-
-      });
-
-
-      /* 5. Mobile menu */
-
-      function closeMobileMenu() {
-
-        nav.classList.remove('open');
-
-        menuBtn.setAttribute('aria-expanded', 'false');
-        menuBtn.setAttribute('aria-label', 'Open navigation menu');
-
-        menuBtn.innerHTML = '<i class="fa-solid fa-bars"></i>';
-
-        closeDropdowns();
-
-      }
-
-      menuBtn.addEventListener('click', function (event) {
-
-        event.stopPropagation();
-
-        const isOpen = nav.classList.toggle('open');
-
-        menuBtn.setAttribute('aria-expanded', String(isOpen));
-
-        if (isOpen) {
-          menuBtn.setAttribute('aria-label', 'Close navigation menu');
-          menuBtn.innerHTML = '<i class="fa-solid fa-xmark"></i>';
-        } else {
-          closeMobileMenu();
-        }
-
-      });
-
-
-      /* 6. Close after clicking a link */
-
-      nav.querySelectorAll('a').forEach(function (link) {
-
-        link.addEventListener('click', function () {
-          closeMobileMenu();
-        });
-
-      });
-
-
-      /* 7. Close when clicking outside */
-
-      document.addEventListener('click', function (event) {
-
-        if (!header.contains(event.target)) {
-          closeMobileMenu();
-          closeDropdowns();
-        }
-
-      });
-
-
-      /* 8. Close menus when switching to desktop */
-
-      window.addEventListener('resize', function () {
-
-        if (window.innerWidth > 760) {
-          nav.classList.remove('open');
-
-          menuBtn.setAttribute('aria-expanded', 'false');
-          menuBtn.innerHTML = '<i class="fa-solid fa-bars"></i>';
-
-        }
-
-      });
-
-
-      /* 9. Highlight current page */
-
-      const currentPath =
-        window.location.pathname.replace(/\/+$/, '') || '/';
-
-      nav.querySelectorAll('a.link, .nav-dropdown__menu a, .submenu__menu a')
-        .forEach(function (link) {
-
-          const linkPath = new URL(link.href, window.location.origin)
-            .pathname.replace(/\/+$/, '') || '/';
-
-          if (linkPath === currentPath) {
-
-            link.classList.add('active');
-            link.setAttribute('aria-current', 'page');
-
-            const parentDropdown = link.closest('.nav-dropdown');
-
-            if (parentDropdown) {
-              const parentButton =
-                parentDropdown.querySelector(':scope > .nav-dropdown__toggle');
-
-              if (parentButton) {
-                parentButton.classList.add('active');
-              }
+            function onScroll() {
+                header.classList.toggle('scrolled', window.scrollY > 30);
+                ticking = false;
             }
 
-          }
+            window.addEventListener('scroll', function () {
+                if (!ticking) {
+                    requestAnimationFrame(onScroll);
+                    ticking = true;
+                }
+            }, { passive: true });
 
+            onScroll();
+
+
+            /* 2. Close all dropdowns */
+
+            function closeDropdowns(except = null) {
+
+                nav.querySelectorAll('.nav-dropdown.open').forEach(function (dropdown) {
+
+                    if (dropdown !== except) {
+                        dropdown.classList.remove('open');
+
+                        const button = dropdown.querySelector(':scope > .nav-dropdown__toggle');
+
+                        if (button) {
+                            button.setAttribute('aria-expanded', 'false');
+                        }
+                    }
+
+                });
+
+                nav.querySelectorAll('.submenu.open').forEach(function (submenu) {
+
+                    submenu.classList.remove('open');
+
+                    const button = submenu.querySelector('.submenu__toggle');
+
+                    if (button) {
+                        button.setAttribute('aria-expanded', 'false');
+                    }
+
+                });
+
+            }
+
+
+            /* 3. Main dropdown buttons */
+
+            nav.querySelectorAll('.nav-dropdown__toggle').forEach(function (button) {
+
+                button.addEventListener('click', function (event) {
+
+                    event.stopPropagation();
+
+                    const dropdown = button.closest('.nav-dropdown');
+                    const isOpen = dropdown.classList.contains('open');
+
+                    closeDropdowns(dropdown);
+
+                    dropdown.classList.toggle('open', !isOpen);
+
+                    button.setAttribute('aria-expanded', String(!isOpen));
+
+                });
+
+            });
+
+
+            /* 4. Nested More Services submenu */
+
+            nav.querySelectorAll('.submenu__toggle').forEach(function (button) {
+
+                button.addEventListener('click', function (event) {
+
+                    event.stopPropagation();
+
+                    const submenu = button.closest('.submenu');
+                    const isOpen = submenu.classList.contains('open');
+
+                    submenu.classList.toggle('open', !isOpen);
+
+                    button.setAttribute('aria-expanded', String(!isOpen));
+
+                });
+
+            });
+
+
+            /* 5. Mobile menu */
+
+            function closeMobileMenu() {
+
+                nav.classList.remove('open');
+
+                menuBtn.setAttribute('aria-expanded', 'false');
+                menuBtn.setAttribute('aria-label', 'Open navigation menu');
+
+                menuBtn.innerHTML = '<i class="fa-solid fa-bars"></i>';
+
+                closeDropdowns();
+
+            }
+
+            menuBtn.addEventListener('click', function (event) {
+
+                event.stopPropagation();
+
+                const isOpen = nav.classList.toggle('open');
+
+                menuBtn.setAttribute('aria-expanded', String(isOpen));
+
+                if (isOpen) {
+                    menuBtn.setAttribute('aria-label', 'Close navigation menu');
+                    menuBtn.innerHTML = '<i class="fa-solid fa-xmark"></i>';
+                } else {
+                    closeMobileMenu();
+                }
+
+            });
+
+
+            /* 6. Close after clicking a link */
+
+            nav.querySelectorAll('a').forEach(function (link) {
+
+                link.addEventListener('click', function () {
+                    closeMobileMenu();
+                });
+
+            });
+
+
+            /* 7. Close when clicking outside */
+
+            document.addEventListener('click', function (event) {
+
+                if (!header.contains(event.target)) {
+                    closeMobileMenu();
+                    closeDropdowns();
+                }
+
+            });
+
+
+            /* 8. Close menus when switching to desktop */
+
+            window.addEventListener('resize', function () {
+
+                if (window.innerWidth > 870) {
+                    nav.classList.remove('open');
+
+                    menuBtn.setAttribute('aria-expanded', 'false');
+                    menuBtn.innerHTML = '<i class="fa-solid fa-bars"></i>';
+
+                }
+
+            });
+
+
+            /* 9. Highlight current page
+                  - the page link itself (dropdown or "More Services" submenu)
+                  - the "More Services" button, if the page is inside that submenu
+                  - the top-level dropdown button (Our Services, About Us, ...)      */
+
+            function normalizePath(path) {
+                try { path = decodeURIComponent(path); } catch (e) { }
+                path = path.toLowerCase()
+                    .replace(/\/index\.html?$/, '/')   // /index.html  -> /
+                    .replace(/\.html?$/, '')            // /page.html   -> /page
+                    .replace(/\/+$/, '');               // trailing slash
+                return path || '/';
+            }
+
+            const currentPath = normalizePath(window.location.pathname);
+
+            // first matching link only (some menu items may share the same URL)
+            const currentLink = Array.from(
+                nav.querySelectorAll('a.link, .nav-dropdown__menu a, .submenu__menu a')
+            ).find(function (link) {
+                return normalizePath(new URL(link.href, window.location.origin).pathname) === currentPath;
+            });
+
+            if (currentLink) {
+
+                currentLink.classList.add('active');
+                currentLink.setAttribute('aria-current', 'page');
+
+                const parentSubmenu = currentLink.closest('.submenu');
+                if (parentSubmenu) {
+                    const submenuButton = parentSubmenu.querySelector(':scope > .submenu__toggle');
+                    if (submenuButton) submenuButton.classList.add('active');
+                }
+
+                const parentDropdown = currentLink.closest('.nav-dropdown');
+                if (parentDropdown) {
+                    const parentButton = parentDropdown.querySelector(':scope > .nav-dropdown__toggle');
+                    if (parentButton) parentButton.classList.add('active');
+                }
+
+            }
         });
-    });
 
 
-    // -------- Hero Animation --------
-    const revealObserver = new IntersectionObserver(entries => entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('is-visible'); revealObserver.unobserve(entry.target);
-      }
-    }), { threshold: .12, rootMargin: '0px 0px -48px 0px' });
-    document.querySelectorAll('[data-reveal]').forEach(element => revealObserver.observe(element));
+        // -------- Reveal on scroll --------
+        const revealObserver = new IntersectionObserver(entries => entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible'); revealObserver.unobserve(entry.target);
+            }
+        }), { threshold: .12, rootMargin: '0px 0px -48px 0px' });
+        document.querySelectorAll('[data-reveal]').forEach(element => revealObserver.observe(element));
 
-    
-    /* Highlight current page
-   - the page link itself (dropdown or "More Services" submenu)
-   - the "More Services" button, if the page is inside that submenu
-   - the top-level dropdown button (Our Services, About Us, ...)      */
+        /* =====================================================================
+           PARTNERSHIPS PAGE
+        ===================================================================== */
+        (function () {
 
-function normalizePath(path) {
-    try { path = decodeURIComponent(path); } catch (e) { }
-    path = path.toLowerCase()
-        .replace(/\/index\.html?$/, '/')   // /index.html  -> /
-        .replace(/\.html?$/, '')            // /page.html   -> /page
-        .replace(/\/+$/, '');               // trailing slash
-    return path || '/';
-}
+            /* ---------- images: local copy first, old website as a safety net ---------- */
+            document.addEventListener('error', function (e) {
+                const img = e.target;
+                if (!img || img.tagName !== 'IMG') return;
+                const fb = img.getAttribute('data-fallback');
+                if (fb && !img.dataset.tried) {            // 1st failure: try the old website
+                    img.dataset.tried = '1';
+                    img.src = fb;
+                    return;
+                }
+                const item = img.closest('.gal__item');
+                if (item) {                                 // really missing: hide the tile
+                    item.classList.add('is-broken');
+                    const g = item.closest('[data-gallery]');
+                    if (g && g._refresh) g._refresh();
+                } else {                                    // a logo: the initials show instead
+                    img.remove();
+                }
+            }, true);
 
-const currentPath = normalizePath(window.location.pathname);
+            /* ---------- logo carousel (same behaviour as the home page) ---------- */
+            class InfiniteMarquee {
+                constructor(root) {
+                    this.root = root;
+                    this.track = root.querySelector('.marquee__track');
+                    this.source = root.querySelector('.marquee__set');
+                    this.speed = parseFloat(root.dataset.speed) || 60;       // px per second
+                    this.signature = '';
+                    this.lastWidth = 0;
+                    this.build();
+                    let timer;
+                    new ResizeObserver(() => {
+                        if (this.root.clientWidth === this.lastWidth) return;
+                        clearTimeout(timer);
+                        timer = setTimeout(() => this.build(), 120);
+                    }).observe(this.root);
+                }
+                build() {
+                    const viewport = this.root.clientWidth;
+                    this.lastWidth = viewport;
+                    const setWidth = this.source.getBoundingClientRect().width;
+                    if (!setWidth) return;
+                    const perHalf = Math.max(1, Math.ceil(viewport / setWidth));
+                    const signature = perHalf + '|' + setWidth.toFixed(2);
+                    if (signature === this.signature) return;
+                    this.track.querySelectorAll('.is-clone').forEach(el => el.remove());
+                    for (let i = 1; i < perHalf * 2; i++) {
+                        const clone = this.source.cloneNode(true);
+                        clone.classList.add('is-clone');
+                        clone.setAttribute('aria-hidden', 'true');
+                        clone.querySelectorAll('img').forEach(im => im.removeAttribute('loading'));
+                        this.track.appendChild(clone);
+                    }
+                    this.track.style.setProperty('--duration', ((perHalf * setWidth) / this.speed).toFixed(2) + 's');
+                    this.signature = signature;
+                }
+            }
+            document.querySelectorAll('.marquee').forEach(el => new InfiniteMarquee(el));
 
-// first matching link only (some menu items may share the same URL)
-const currentLink = Array.from(
-    nav.querySelectorAll('a.link, .nav-dropdown__menu a, .submenu__menu a')
-).find(function (link) {
-    return normalizePath(new URL(link.href, window.location.origin).pathname) === currentPath;
-});
+            const mq = document.querySelector('.marquee');
+            const toggle = document.getElementById('marquee-toggle');
+            if (mq && toggle) {
+                toggle.addEventListener('click', function () {
+                    const paused = mq.classList.toggle('is-paused');
+                    toggle.setAttribute('aria-pressed', String(paused));
+                    toggle.setAttribute('aria-label', paused ? 'Play the partner logo carousel' : 'Pause the partner logo carousel');
+                    document.getElementById('marquee-toggle-label').textContent = paused ? 'Play' : 'Pause';
+                });
+            }
 
-if (currentLink) {
+            /* ---------- reveal of the photos ---------- */
+            const io = 'IntersectionObserver' in window ? new IntersectionObserver(function (entries) {
+                entries.forEach(function (en) {
+                    if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+                });
+            }, { threshold: .08, rootMargin: '0px 0px -40px 0px' }) : null;
+            function arm(item) { if (io) io.observe(item); else item.classList.add('in'); }
 
-    currentLink.classList.add('active');
-    currentLink.setAttribute('aria-current', 'page');
+            /* ---------- lightbox ---------- */
+            const lb = document.getElementById('lb');
+            const lbImg = document.getElementById('lb-img');
+            const lbCap = document.getElementById('lb-cap');
+            const lbCount = document.getElementById('lb-count');
+            let lbList = [], lbIndex = 0, lbOpener = null, lbTitle = '';
 
-    const parentSubmenu = currentLink.closest('.submenu');
-    if (parentSubmenu) {
-        const submenuButton = parentSubmenu.querySelector(':scope > .submenu__toggle');
-        if (submenuButton) submenuButton.classList.add('active');
-    }
+            function visibleItems(g) {
+                return Array.from(g.querySelectorAll('.gal__item')).filter(it => !it.hidden && !it.classList.contains('is-broken'));
+            }
 
-    const parentDropdown = currentLink.closest('.nav-dropdown');
-    if (parentDropdown) {
-        const parentButton = parentDropdown.querySelector(':scope > .nav-dropdown__toggle');
-        if (parentButton) parentButton.classList.add('active');
-    }
-}
-  </script>
+            function lbShow(i) {
+                lbIndex = (i + lbList.length) % lbList.length;
+                const item = lbList[lbIndex];
+                const small = item.querySelector('img');
+                const src = small.currentSrc || small.src;
+                lbImg.classList.add('is-loading');
+                lbImg.onload = function () { lbImg.classList.remove('is-loading'); };
+                lbImg.onerror = function () {
+                    const fb = small.getAttribute('data-fallback');
+                    if (fb && lbImg.src !== fb) lbImg.src = fb; else lbImg.classList.remove('is-loading');
+                };
+                lbImg.src = src;
+                lbImg.alt = small.alt;
+                lbCap.textContent = item.dataset.cap || lbTitle;
+                lbCount.textContent = (lbIndex + 1) + ' / ' + lbList.length + '  \u00b7  ' + lbTitle.toUpperCase();
+                // warm up the neighbours
+                [1, -1].forEach(function (d) {
+                    const n = lbList[(lbIndex + d + lbList.length) % lbList.length].querySelector('img');
+                    const p = new Image(); p.src = n.currentSrc || n.src;
+                });
+                const single = lbList.length < 2;
+                lb.querySelector('.lb__prev').hidden = single;
+                lb.querySelector('.lb__next').hidden = single;
+            }
+
+            function lbOpen(g, item, opener) {
+                lbList = visibleItems(g);
+                lbTitle = g.dataset.title || '';
+                lbOpener = opener;
+                lb.classList.add('is-open');
+                document.body.classList.add('lb-open');
+                lbShow(Math.max(0, lbList.indexOf(item)));
+                lb.querySelector('.lb__close').focus();
+            }
+
+            function lbClose() {
+                if (!lb.classList.contains('is-open')) return;
+                lb.classList.remove('is-open');
+                document.body.classList.remove('lb-open');
+                lbImg.removeAttribute('src');
+                if (lbOpener && lbOpener.focus) lbOpener.focus({ preventScroll: true });
+            }
+
+            lb.querySelector('.lb__close').addEventListener('click', lbClose);
+            lb.querySelector('.lb__prev').addEventListener('click', function () { lbShow(lbIndex - 1); });
+            lb.querySelector('.lb__next').addEventListener('click', function () { lbShow(lbIndex + 1); });
+            lb.addEventListener('click', function (e) { if (e.target === lb || e.target.classList.contains('lb__stage')) lbClose(); });
+
+            document.addEventListener('keydown', function (e) {
+                if (!lb.classList.contains('is-open')) return;
+                if (e.key === 'Escape') { e.preventDefault(); lbClose(); }
+                else if (e.key === 'ArrowRight') { lbShow(lbIndex + 1); }
+                else if (e.key === 'ArrowLeft') { lbShow(lbIndex - 1); }
+                else if (e.key === 'Tab') {                       // keep focus inside the viewer
+                    const f = Array.from(lb.querySelectorAll('button')).filter(b => !b.hidden);
+                    const first = f[0], last = f[f.length - 1];
+                    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+                    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+                }
+            });
+
+            // swipe on touch screens
+            let tx = null;
+            lb.addEventListener('touchstart', function (e) { tx = e.touches[0].clientX; }, { passive: true });
+            lb.addEventListener('touchend', function (e) {
+                if (tx === null) return;
+                const dx = e.changedTouches[0].clientX - tx; tx = null;
+                if (Math.abs(dx) > 50) lbShow(lbIndex + (dx < 0 ? 1 : -1));
+            }, { passive: true });
+
+            /* ---------- galleries: first 9, then 9 more ---------- */
+            document.querySelectorAll('[data-gallery]').forEach(function (g) {
+                const PAGE = parseInt(g.dataset.page, 10) || 9;
+                const items = Array.from(g.querySelectorAll('.gal__item'));
+                const more = g.querySelector('[data-more]');
+                const btn = more && more.querySelector('button');
+                const countEl = g.querySelector('[data-count]');
+                let visible = PAGE;
+
+                function usable() { return items.filter(it => !it.classList.contains('is-broken')); }
+
+                function render(animateNew) {
+                    const list = usable();
+                    let order = 0;
+                    list.forEach(function (it, i) {
+                        const show = i < visible;
+                        if (show && it.hidden) {
+                            it.hidden = false;
+                            it.classList.add('in');
+                            if (animateNew) {
+                                it.style.setProperty('--appear-delay', (order++ * 0.12) + 's');
+                                it.classList.add('appear');
+                                it.addEventListener('animationend', function done() { it.classList.remove('appear'); it.removeEventListener('animationend', done); });
+                            }
+                        } else if (!show) { it.hidden = true; }
+                    });
+                    list.forEach(function (it) { if (!it.hidden) arm(it); });
+                    if (countEl) countEl.textContent = list.length + (list.length === 1 ? ' photo' : ' photos');
+                    if (more) {
+                        more.hidden = list.length <= PAGE;
+                        const all = visible >= list.length;
+                        btn.querySelector('span').textContent = all ? 'See less' : 'See more';
+                        btn.setAttribute('aria-expanded', String(all));
+                        more.querySelector('[data-more-count]').textContent = 'Showing ' + Math.min(visible, list.length) + ' of ' + list.length + ' photos';
+                    }
+                }
+
+                if (btn) btn.addEventListener('click', function () {
+                    const total = usable().length;
+                    if (visible >= total) {
+                        visible = PAGE; render(false);
+                        g.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    } else { visible += PAGE; render(true); }
+                });
+
+                g._refresh = function () { render(false); };
+
+                g.addEventListener('click', function (e) {
+                    const b = e.target.closest('.gal__btn');
+                    if (b) lbOpen(g, b.closest('.gal__item'), b);
+                });
+
+                items.forEach(function (it) { if (!it.hidden) arm(it); });
+                render(false);
+            });
+
+            /* ---------- videos: load YouTube only when clicked ---------- */
+            document.querySelectorAll('[data-yt]').forEach(function (box) {
+                box.querySelector('.pt-vid__play').addEventListener('click', function () {
+                    const f = document.createElement('iframe');
+                    f.src = 'https://www.youtube-nocookie.com/embed/' + box.dataset.yt + '?autoplay=1&rel=0';
+                    f.title = box.parentNode.querySelector('h3').textContent;
+                    f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen';
+                    f.allowFullscreen = true;
+                    box.innerHTML = '';
+                    box.appendChild(f);
+                });
+            });
+        })();
+
+    </script>
+    <script src="/event-popup.js" defer></script>
 </body>
-
 </html>
