@@ -1,5 +1,6 @@
 /*! WAFAA – event image popup
- *  One file for the whole website. Add this single line before </body> on every page:
+ *  One file for the whole website. Add this single line before <script src="/event-popup.js" defer></script>
+</body> on every page:
  *      <script src="/event-popup.js" defer></script>
  *  Edit ONLY the EVENT block below – every page updates at once.
  */
