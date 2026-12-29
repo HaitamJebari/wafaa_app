@@ -847,53 +847,157 @@
       background: var(--bg);
     }
 
-    .video-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 26px;
-    }
+  .video-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(18px, 2.6vw, 30px);
+  }
 
-    .video-card {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      overflow: hidden;
-      box-shadow: var(--shadow);
-      transition: transform .3s, box-shadow .3s;
-    }
+  .video-card {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid rgba(26, 35, 92, .10);
+    border-radius: clamp(14px, 1.8vw, 20px);
+    background: var(--paper);
+    box-shadow: 0 12px 34px rgba(26, 35, 92, .07);
+    transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+  }
 
+  @media (hover: hover) {
     .video-card:hover {
       transform: translateY(-6px);
-      box-shadow: 0 18px 44px rgba(23, 27, 53, .14);
+      border-color: rgba(242, 93, 77, .35);
+      box-shadow: 0 20px 46px rgba(26, 35, 92, .13);
     }
+  }
 
-    .video-frame {
-      position: relative;
-      aspect-ratio: 16 / 9;
-      background: #171b35;
-    }
+ /* 16:9 frame: holds the poster (click to play) and, after the click, the player */
+  .video-frame {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: linear-gradient(135deg, #29366f, #171b35);
+  }
 
-    .video-frame iframe {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      border: 0;
-    }
+  .video-frame iframe {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
 
-    .video-meta {
-      padding: 22px 24px;
-    }
 
-    .video-meta h3 {
-      font-size: 1.2rem;
-      margin-bottom: 7px;
-    }
+ .vplay {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #fff;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
 
-    .video-meta p {
-      color: var(--muted);
-      font-size: .92rem;
-    }
+  .vplay img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    transition: transform .6s cubic-bezier(.2, .7, .2, 1);
+  }
+
+  .vplay::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(12, 18, 43, .05) 40%, rgba(12, 18, 43, .55) 100%);
+    pointer-events: none;
+  }
+
+  .vplay__icon {
+    position: absolute;
+    z-index: 1;
+    top: 50%;
+    left: 50%;
+    width: clamp(56px, 9vw, 80px);
+    height: clamp(56px, 9vw, 80px);
+    margin: calc(clamp(56px, 9vw, 80px) / -2) 0 0 calc(clamp(56px, 9vw, 80px) / -2);
+    border-radius: 50%;
+    background: var(--coral);
+    box-shadow: 0 0 0 8px rgba(255, 255, 255, .22), 0 12px 30px rgba(0, 0, 0, .3);
+    transition: transform .3s ease, background .3s ease;
+  }
+
+  /* CSS triangle, so no icon font is needed */
+  .vplay__icon::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    margin: -11px 0 0 -7px;
+    border-style: solid;
+    border-width: 11px 0 11px 19px;
+    border-color: transparent transparent transparent #fff;
+  }
+
+  .vplay__label {
+    position: absolute;
+    z-index: 1;
+    left: clamp(12px, 2vw, 20px);
+    bottom: clamp(10px, 1.8vw, 18px);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    text-shadow: 0 1px 8px rgba(0, 0, 0, .5);
+  }
+
+  @media (hover: hover) {
+    .vplay:hover img { transform: scale(1.05); }
+    .vplay:hover .vplay__icon { transform: scale(1.1); background: var(--coral-dark); }
+  }
+
+  .vplay:focus-visible {
+    outline: 3px solid var(--coral);
+    outline-offset: -3px;
+  }
+
+  .video-card__content {
+    padding: clamp(16px, 2.2vw, 24px) clamp(16px, 2.4vw, 26px) clamp(18px, 2.4vw, 26px);
+  }
+  .video-card h3 {
+    margin-bottom: 6px;
+    font-family: Fraunces, Georgia, serif;
+    font-size: clamp(1.1rem, 2vw, 1.35rem);
+    font-weight: 500;
+    letter-spacing: -.02em;
+    line-height: 1.3;
+    color: var(--ink);
+  }
+  .video-card p {
+    color: var(--muted);
+    font-size: clamp(.82rem, 1.4vw, .92rem);
+    line-height: 1.7;
+  }
+
+  /* phones: one video per row, full width */
+  @media (max-width: 720px) {
+    .video-grid { grid-template-columns: minmax(0, 1fr); }
+  }
+
+  @media (max-width: 420px) {
+    .vplay__label { display: none; }
+  }
 
     /* CTA — matched to Insurance Assistance */
     .cta-section { padding: 88px 0; background: var(--bg); }
@@ -1152,8 +1256,7 @@
         min-height: 300px;
       }
 
-      .service-grid,
-      .video-grid {
+      .service-grid {
         grid-template-columns: 1fr;
       }
 
@@ -5471,40 +5574,36 @@
             highlight the work and mission of WAFAA.
           </p>
         </div>
-        <div class="video-grid">
-          <article class="video-card reveal zoom">
-            <div class="video-frame">
-              <iframe
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
-                src="https://www.youtube.com/embed/DUsn83Ddixo" title="WAFAA client testimony">
-              </iframe>
-            </div>
-            <div class="video-meta">
-              <h3>Client Testimony</h3>
-              <p>
-                A member of the WAFAA community shares their
-                personal experience.
-              </p>
-            </div>
-          </article>
-          <article class="video-card reveal zoom">
-            <div class="video-frame">
-              <iframe
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
-                src="https://www.youtube.com/embed/XIu4vSv2uBw" title="The Bridge ART community broadcast">
-              </iframe>
-            </div>
-            <div class="video-meta">
-              <h3>The Bridge ART</h3>
-              <p>
-                Community broadcast recording from March 20
-                at 9 PM EST.
-              </p>
-            </div>
-          </article>
-        </div>
+              <div class="video-grid">
+                <article class="video-card reveal zoom" style="--d: .05s">
+                  <div class="video-frame">
+                    <a class="vplay" href="https://www.youtube.com/watch?v=DUsn83Ddixo" target="_blank" rel="noopener noreferrer"
+                      data-video-id="DUsn83Ddixo" data-video-title="Client Testimony" aria-label="Play video: Client Testimony">
+                      <img src="https://i.ytimg.com/vi/DUsn83Ddixo/hqdefault.jpg" alt="" loading="lazy" decoding="async">
+                      <span class="vplay__icon" aria-hidden="true"></span>
+                      <span class="vplay__label" aria-hidden="true">Play video</span>
+                    </a>
+                  </div>
+                  <div class="video-card__content">
+                    <h3>Client Testimony</h3>
+                    <p>A community story about reaching out, finding support and moving forward.</p>
+                  </div>
+                </article>
+                <article class="video-card reveal zoom" style="--d: .15s">
+                  <div class="video-frame">
+                    <a class="vplay" href="https://www.youtube.com/watch?v=XIu4vSv2uBw" target="_blank" rel="noopener noreferrer"
+                      data-video-id="XIu4vSv2uBw" data-video-title="The Bridge ART" aria-label="Play video: The Bridge ART">
+                      <img src="https://i.ytimg.com/vi/XIu4vSv2uBw/hqdefault.jpg" alt="" loading="lazy" decoding="async">
+                      <span class="vplay__icon" aria-hidden="true"></span>
+                      <span class="vplay__label" aria-hidden="true">Play video</span>
+                    </a>
+                  </div>
+                  <div class="video-card__content">
+                    <h3>The Bridge ART</h3>
+                    <p>A community broadcast featuring WAFAA and its continuing work.</p>
+                  </div>
+                </article>
+              </div>
       </div>
     </section>
     <!-- CTA -->
@@ -5627,7 +5726,7 @@
             <a class="footer-top-btn" href="#top" aria-label="Back to top">Back to top <span><i
                         class="fa-solid fa-arrow-up" aria-hidden="true"></i></span></a>
         </div>
-    </footer>
+</footer>
   <script>
 
 (function () {
@@ -5986,6 +6085,24 @@ if (currentLink) {
 })();
 
 
+
+/* VIDEOS: the player loads only when the poster is clicked (faster page, nothing is sent to YouTube before) */
+(function () {
+  document.querySelectorAll('.vplay[data-video-id]').forEach(function (btn) {
+    btn.addEventListener('click', function (event) {
+      event.preventDefault();
+      var iframe = document.createElement('iframe');
+      iframe.src = 'https://www.youtube-nocookie.com/embed/' + btn.dataset.videoId +
+        '?autoplay=1&rel=0&playsinline=1';
+      iframe.title = btn.dataset.videoTitle || 'Video';
+      iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      iframe.allowFullscreen = true;
+      iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+      btn.parentElement.replaceChildren(iframe);
+      iframe.focus();
+    });
+  });
+})();
 </script>
 <script src="/event-popup.js" defer></script>
 </body>
