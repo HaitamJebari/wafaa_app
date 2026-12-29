@@ -1708,6 +1708,23 @@
 
   /* =========================== INSURANCE ASSISTANCE CONTENT ============================== */
 
+      .services-eyebrow {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 18px;
+        color: var(--coral);
+        font-size: 10px;
+        font-weight: 800;
+        letter-spacing: .16em;
+    }
+
+    .services-eyebrow span {
+        width: 25px;
+        height: 1px;
+        background: var(--coral);
+    }
+
   /* Scroll reveal system used across the new WAFAA site */
   .reveal {
     opacity: 0;
@@ -2421,7 +2438,9 @@
   <section class="service-section" aria-labelledby="support-heading">
     <div class="wrap service-intro">
       <div class="reveal left">
-        <span class="section-kicker">Practical support</span>
+        <span class="services-eyebrow">
+            <span></span> PRACTICAL SUPPORT
+        </span>
         <h2 id="support-heading">Bills and insurance assistance.</h2>
         <img src="../../assets/bill-assistance-illustration.png" alt="Illustration representing bills and insurance assistance" loading="lazy">
       </div>
@@ -2451,7 +2470,9 @@
   <section class="service-section service-section--soft" aria-labelledby="help-heading">
     <div class="wrap">
       <div class="section-heading reveal">
-        <span class="section-kicker">How we can help</span>
+        <span class="services-eyebrow">
+                  <span></span> HOW WE CAN HELP
+              </span>
         <h2 id="help-heading">Support built around your situation.</h2>
         <p>We start with what you are facing now and help you identify a realistic path forward.</p>
       </div>
@@ -2478,7 +2499,9 @@
   <section class="service-section" aria-labelledby="process-heading">
     <div class="wrap">
       <div class="section-heading reveal">
-        <span class="section-kicker">A simple starting point</span>
+        <span class="services-eyebrow">
+                  <span></span> A SIMPLE STARTING POINT
+              </span>
         <h2 id="process-heading">One conversation. A clearer next step.</h2>
       </div>
       <div class="steps">
@@ -2505,20 +2528,13 @@
   <section class="service-section video-section" aria-labelledby="stories-heading">
     <div class="wrap">
       <div class="section-heading reveal">
-        <span class="section-kicker">Community voices</span>
+        <span class="services-eyebrow">
+                  <span></span> WATCH
+              </span>
         <h2 id="stories-heading">Stories from the WAFAA community.</h2>
         <p>Hear directly from community members and partners who share their experiences, encouragement and connection with WAFAA.</p>
       </div>
       <div class="video-grid">
-        <article class="video-card reveal zoom" style="--d: .05s">
-          <div class="video-frame">
-            <iframe loading="lazy" src="https://www.youtube.com/embed/qB10dkgIY9g?feature=oembed" title="Wafaa testimony with Gaby Williams" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-          </div>
-          <div class="video-card__content">
-            <h3>Wafaa Testimony</h3>
-            <p>Gaby Williams shares a message of support and community connection.</p>
-          </div>
-        </article>
         <article class="video-card reveal zoom" style="--d: .15s">
           <div class="video-frame">
             <iframe loading="lazy" src="https://www.youtube.com/embed/DUsn83Ddixo" title="Client testimony for WAFAA" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
@@ -2560,7 +2576,9 @@
   <section class="related">
     <div class="wrap">
       <div class="section-head" style="margin-bottom:28px">
-        <span class="tag">Explore more</span>
+        <span class="services-eyebrow">
+                  <span></span> EXPLORE MORE
+              </span>
         <h2>Other WAFAA services</h2>
       </div>
       <div class="rel-grid">

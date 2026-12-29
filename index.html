@@ -2716,64 +2716,101 @@
     /* =========================== END URGENT BANNER ============================== */
 
     /* =========================== VIDEOS SECTION ============================== */
+
     .videos {
+        position: relative;
+        overflow: hidden;
+        padding: clamp(64px, 9vw, 120px) 0;
         background: #fff;
-        padding: 8em
+        color: var(--ink);
     }
 
-    /* Match the Videos section styling from Parenting_classes.html */
+    .videos .wrap {
+        width: min(1180px, calc(100% - 64px));
+        margin-inline: auto;
+    }
+
     .videos .section-head {
         max-width: 680px;
-        margin-bottom: 48px;
+        margin-bottom: clamp(30px, 4.5vw, 52px);
     }
 
     .videos .section-head .tag {
-        color: #e0824f;
-        font-weight: 600;
-        letter-spacing: .1em;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 18px;
+        color: var(--coral);
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: .16em;
         text-transform: uppercase;
-        font-size: .78rem;
-        margin-bottom: 10px;
-        display: block;
+    }
+
+    .videos .section-head .tag::before {
+        content: "";
+        width: 30px;
+        height: 1px;
+        background: currentColor;
     }
 
     .videos .section-head h2 {
-        font-size: clamp(1.9rem, 3.4vw, 2.6rem);
-        margin-bottom: 14px;
+        margin: 0 0 16px;
+        color: var(--ink);
+        font-family: "Fraunces", Georgia, serif;
+        font-size: clamp(34px, 5vw, 58px);
+        font-weight: 500;
+        line-height: 1.06;
+        letter-spacing: -.04em;
+        text-wrap: balance;
+    }
+
+    .videos .section-head h2 em {
+        color: var(--coral);
+        font-weight: 500;
     }
 
     .videos .section-head p {
-        color: #5b6675;
-        font-size: 1.05rem;
+        max-width: 560px;
+        margin: 0;
+        color: var(--muted);
+        font-size: clamp(14px, 1.5vw, 16px);
+        line-height: 1.8;
     }
 
     .vgrid {
         display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 28px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: clamp(18px, 2.6vw, 30px);
     }
 
     .vcard {
         min-width: 0;
-        background: #fbf9f6;
-        border: 1px solid #e8e3db;
-        border-radius: 18px;
+        display: flex;
+        flex-direction: column;
+        background: var(--paper);
+        border: 1px solid rgba(26, 35, 92, .10);
+        border-radius: clamp(14px, 1.8vw, 20px);
         overflow: hidden;
-        box-shadow: 0 10px 30px rgba(31, 42, 55, .08);
-        transition: transform .3s, box-shadow .3s;
+        box-shadow: 0 12px 34px rgba(26, 35, 92, .07);
+        transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease;
     }
 
-    .vcard:hover {
-        transform: translateY(-6px);
-        box-shadow: 0 18px 44px rgba(31, 42, 55, .14);
+    @media (hover: hover) {
+        .vcard:hover {
+            transform: translateY(-6px);
+            border-color: rgba(242, 93, 77, .35);
+            box-shadow: 0 20px 46px rgba(26, 35, 92, .13);
+        }
     }
 
+    /* 16:9 frame: holds the poster (click to play) and, after the click, the player */
     .frame {
         position: relative;
         width: 100%;
         aspect-ratio: 16 / 9;
         overflow: hidden;
-        background: #0d1b1a;
+        background: linear-gradient(135deg, #29366f, #171b35);
     }
 
     .frame iframe {
@@ -2785,23 +2822,142 @@
         border: 0;
     }
 
+    .vplay {
+        position: absolute;
+        inset: 0;
+        display: block;
+        width: 100%;
+        height: 100%;
+        padding: 0;
+        border: 0;
+        background: transparent;
+        color: #fff;
+        cursor: pointer;
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    .vplay img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform .6s cubic-bezier(.2, .7, .2, 1), filter .4s ease;
+    }
+
+    .vplay::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(180deg, rgba(12, 18, 43, .05) 40%, rgba(12, 18, 43, .55) 100%);
+        pointer-events: none;
+    }
+
+    .vplay__icon {
+        position: absolute;
+        z-index: 1;
+        top: 50%;
+        left: 50%;
+        width: clamp(56px, 9vw, 80px);
+        height: clamp(56px, 9vw, 80px);
+        margin: calc(clamp(56px, 9vw, 80px) / -2) 0 0 calc(clamp(56px, 9vw, 80px) / -2);
+        border-radius: 50%;
+        background: var(--coral);
+        box-shadow: 0 0 0 8px rgba(255, 255, 255, .22), 0 12px 30px rgba(0, 0, 0, .3);
+        transition: transform .3s ease, background .3s ease;
+    }
+
+    /* CSS triangle, so no icon font is needed */
+    .vplay__icon::before {
+        content: "";
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        margin: -11px 0 0 -7px;
+        border-style: solid;
+        border-width: 11px 0 11px 19px;
+        border-color: transparent transparent transparent #fff;
+    }
+
+    .vplay__label {
+        position: absolute;
+        z-index: 1;
+        left: clamp(12px, 2vw, 20px);
+        bottom: clamp(10px, 1.8vw, 18px);
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: .12em;
+        text-transform: uppercase;
+        text-shadow: 0 1px 8px rgba(0, 0, 0, .5);
+    }
+
+    @media (hover: hover) {
+        .vplay:hover img {
+            transform: scale(1.05);
+        }
+
+        .vplay:hover .vplay__icon {
+            transform: scale(1.1);
+            background: var(--coral-dark);
+        }
+    }
+
+    .vplay:focus-visible {
+        outline: 3px solid var(--coral);
+        outline-offset: -3px;
+    }
+
     .vcard .meta {
-        padding: 20px 24px;
+        padding: clamp(16px, 2.2vw, 24px) clamp(16px, 2.4vw, 26px) clamp(18px, 2.4vw, 26px);
     }
 
     .vcard h3 {
-        font-size: 1.15rem;
-        margin-bottom: 4px;
+        margin: 0 0 6px;
+        color: var(--ink);
+        font-family: "Fraunces", Georgia, serif;
+        font-size: clamp(1.1rem, 2vw, 1.35rem);
+        font-weight: 500;
+        letter-spacing: -.02em;
+        line-height: 1.3;
     }
 
     .vcard p {
-        color: #5b6675;
-        font-size: .92rem;
+        margin: 0;
+        color: var(--muted);
+        font-size: clamp(13px, 1.4vw, 14.5px);
+        line-height: 1.7;
     }
 
-    @media (max-width: 960px) {
+    /* tablet: the two videos stay side by side, tighter */
+    @media (max-width: 900px) {
+        .videos .wrap {
+            width: calc(100% - 40px);
+        }
+    }
+
+    /* phones: one video per row, full width */
+    @media (max-width: 720px) {
         .videos .vgrid {
-            grid-template-columns: 1fr;
+            grid-template-columns: minmax(0, 1fr);
+        }
+    }
+
+    @media (max-width: 420px) {
+        .videos .wrap {
+            width: calc(100% - 32px);
+        }
+
+        .vplay__label {
+            display: none;
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+        .vcard,
+        .vplay img,
+        .vplay__icon {
+            transition: none;
         }
     }
 
@@ -4614,6 +4770,615 @@
 
 
 
+    /* =========================== BROCHURES SECTION ============================== */
+
+    .brochures {
+        position: relative;
+        overflow: hidden;
+        padding: 110px 0;
+        background: var(--cream, #f8f5ef);
+        color: var(--ink, #1a235c);
+    }
+
+    .brochures::before,
+    .brochures::after {
+        content: "";
+        position: absolute;
+        border-radius: 50%;
+        pointer-events: none;
+    }
+
+    .brochures::before {
+        top: -170px;
+        right: -150px;
+        width: 420px;
+        height: 420px;
+        background: rgba(222, 217, 245, .4);
+    }
+
+    .brochures::after {
+        bottom: -190px;
+        left: -140px;
+        width: 380px;
+        height: 380px;
+        background: rgba(247, 194, 168, .2);
+    }
+
+    .brochures .site-container {
+        position: relative;
+        z-index: 1;
+    }
+
+    /* Header (same pattern as the President's letter) */
+
+    .brochures__header {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 40px;
+        margin-bottom: 55px;
+    }
+
+    .brochures__header .eyebrow {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 18px;
+        color: var(--coral, #f25d4d);
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: .15em;
+        text-transform: uppercase;
+    }
+
+    .brochures__header .eyebrow__line {
+        width: 30px;
+        height: 1px;
+        background: currentColor;
+    }
+
+    .brochures__header h2 {
+        margin: 0;
+        font-family: "Fraunces", Georgia, serif;
+        font-size: clamp(42px, 5vw, 66px);
+        font-weight: 500;
+        line-height: 1.05;
+        letter-spacing: -.045em;
+    }
+
+    .brochures__header h2 em {
+        color: var(--coral, #f25d4d);
+    }
+
+    .brochures__header>p {
+        max-width: 390px;
+        margin: 0 0 5px;
+        color: var(--muted, #77788b);
+        font-size: 14px;
+        line-height: 1.9;
+    }
+
+    /* Grid + cards (white "document" cards like the certificates) */
+
+    .brochures__grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 24px;
+        align-items: stretch;
+    }
+
+    .brochure-card {
+        display: flex;
+        flex-direction: column;
+        min-width: 0;
+        padding: 14px;
+        border: 1px solid rgba(26, 35, 92, .10);
+        border-radius: 18px;
+        background: #fff;
+        box-shadow: 0 12px 34px rgba(26, 35, 92, .07);
+        transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease;
+    }
+
+    @media (hover: hover) {
+        .brochure-card:hover {
+            transform: translateY(-7px);
+            border-color: rgba(242, 93, 77, .35);
+            box-shadow: 0 22px 48px rgba(26, 35, 92, .13);
+        }
+    }
+
+    .brochure-card__top,
+    .brochure-card__foot {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 6px 6px 12px;
+        color: var(--muted, #77788b);
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: .02em;
+    }
+
+    .brochure-card__top span:first-child {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .brochure-card__top i {
+        color: var(--coral, #f25d4d);
+        font-size: 15px;
+    }
+
+    .brochure-card__lang {
+        padding: 5px 10px;
+        border-radius: 30px;
+        background: var(--lavender-soft, #eeebfb);
+        color: var(--ink, #1a235c);
+        font-size: 10px;
+        font-weight: 800;
+        letter-spacing: .09em;
+        text-transform: uppercase;
+    }
+
+    /* Cover preview: a drawn brochure cover on a soft stage. A real cover image (optional) sits on top. */
+
+    .brochure-card__cover {
+        position: relative;
+        display: grid;
+        place-items: center;
+        overflow: hidden;
+        aspect-ratio: 4 / 3.3;
+        border-radius: 11px;
+        background: #f4f1e9;
+        isolation: isolate;
+    }
+
+    .brochure-card__cover:focus-visible {
+        outline: 3px solid var(--coral, #f25d4d);
+        outline-offset: 2px;
+    }
+
+    .brochure-card__cover>img {
+        position: absolute;
+        inset: 0;
+        z-index: 2;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        background: #f4f1e9;
+    }
+
+    .brochure-card__cover>img[hidden] {
+        display: none;
+    }
+
+    .bcover {
+        --bc-bg: var(--ink, #1a235c);
+        --bc-fg: #fff;
+        --bc-accent: var(--coral, #f25d4d);
+        position: relative;
+        z-index: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: min(46%, 190px);
+        aspect-ratio: 3 / 4;
+        padding: 14px 13px 13px;
+        border-radius: 5px 9px 9px 5px;
+        background: var(--bc-bg);
+        color: var(--bc-fg);
+        box-shadow: -3px 0 0 rgba(0, 0, 0, .18) inset, 0 18px 34px rgba(26, 35, 92, .28);
+        transform: rotate(-3deg);
+        transition: transform .5s cubic-bezier(.2, .7, .2, 1);
+    }
+
+    .brochure-card--coral .bcover {
+        --bc-bg: var(--coral, #f25d4d);
+        --bc-accent: #fff;
+    }
+
+    .brochure-card--lavender .bcover {
+        --bc-bg: var(--lavender, #ded9f5);
+        --bc-fg: var(--ink, #1a235c);
+    }
+
+    @media (hover: hover) {
+        .brochure-card:hover .bcover {
+            transform: rotate(0deg) scale(1.05);
+        }
+    }
+
+    .bcover__bar {
+        width: 26px;
+        height: 3px;
+        border-radius: 3px;
+        background: var(--bc-accent);
+    }
+
+    .bcover__brand {
+        display: block;
+        margin-top: 8px;
+        font-family: "Fraunces", Georgia, serif;
+        font-size: clamp(15px, 1.6vw, 19px);
+        font-weight: 700;
+        letter-spacing: .03em;
+    }
+
+    .bcover__word {
+        display: block;
+        font-family: "Fraunces", Georgia, serif;
+        font-size: clamp(22px, 2.6vw, 31px);
+        font-weight: 500;
+        line-height: 1.05;
+        letter-spacing: -.03em;
+    }
+
+    .bcover[dir="rtl"] .bcover__word {
+        font-family: "Segoe UI", Tahoma, "Noto Naskh Arabic", Arial, sans-serif;
+        font-weight: 700;
+        letter-spacing: 0;
+    }
+
+    .bcover__lines {
+        display: grid;
+        gap: 5px;
+        margin-top: 9px;
+    }
+
+    .bcover__lines i {
+        display: block;
+        height: 3px;
+        border-radius: 3px;
+        background: currentColor;
+        opacity: .28;
+    }
+
+    .bcover__lines i:nth-child(2) {
+        width: 82%;
+    }
+
+    .bcover__lines i:nth-child(3) {
+        width: 58%;
+    }
+
+    .bcover__small {
+        font-size: 7px;
+        font-weight: 700;
+        letter-spacing: .12em;
+        line-height: 1.5;
+        text-transform: uppercase;
+        opacity: .75;
+    }
+
+    /* "Open" hint over the cover */
+
+    .brochure-card__open {
+        position: absolute;
+        z-index: 3;
+        right: 12px;
+        bottom: 12px;
+        display: grid;
+        width: 40px;
+        height: 40px;
+        place-items: center;
+        border-radius: 50%;
+        background: rgba(255, 253, 249, .95);
+        color: var(--ink, #1a235c);
+        font-size: 13px;
+        box-shadow: 0 6px 16px rgba(26, 35, 92, .15);
+        opacity: 0;
+        transform: translateY(8px);
+        transition: opacity .3s ease, transform .3s ease;
+    }
+
+    .brochure-card__cover:hover .brochure-card__open,
+    .brochure-card__cover:focus-visible .brochure-card__open {
+        opacity: 1;
+        transform: none;
+    }
+
+    @media (hover: none) {
+        .brochure-card__open {
+            opacity: 1;
+            transform: none;
+        }
+    }
+
+    /* Text + actions */
+
+    .brochure-card__body {
+        display: flex;
+        flex: 1;
+        flex-direction: column;
+        padding: 20px 8px 6px;
+    }
+
+    .brochure-card__eyebrow {
+        display: block;
+        margin-bottom: 10px;
+        color: var(--coral, #f25d4d);
+        font-size: 10px;
+        font-weight: 800;
+        letter-spacing: .13em;
+        text-transform: uppercase;
+    }
+
+    .brochure-card__body h3 {
+        margin: 0 0 10px;
+        color: var(--ink, #1a235c);
+        font-family: "Fraunces", Georgia, serif;
+        font-size: clamp(22px, 2vw, 26px);
+        font-weight: 500;
+        line-height: 1.25;
+        letter-spacing: -.025em;
+    }
+
+    .brochure-card__body p {
+        margin: 0 0 22px;
+        color: var(--muted, #77788b);
+        font-size: 13px;
+        line-height: 1.85;
+    }
+
+    .brochure-card__actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: auto;
+    }
+
+    .brochure-card__btn {
+        display: inline-flex;
+        flex: 1 1 auto;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        min-height: 48px;
+        padding: 12px 20px;
+        border: 1.5px solid var(--ink, #1a235c);
+        border-radius: 50px;
+        background: var(--ink, #1a235c);
+        color: #fff;
+        font-size: 12px;
+        font-weight: 700;
+        white-space: nowrap;
+        transition: background .3s ease, border-color .3s ease, color .3s ease, transform .3s ease, box-shadow .3s ease;
+    }
+
+    .brochure-card__btn:hover {
+        background: var(--coral, #f25d4d);
+        border-color: var(--coral, #f25d4d);
+        transform: translateY(-3px);
+        box-shadow: 0 12px 25px rgba(242, 93, 77, .2);
+    }
+
+    .brochure-card__btn--ghost {
+        background: transparent;
+        color: var(--ink, #1a235c);
+    }
+
+    .brochure-card__btn--ghost:hover {
+        color: #fff;
+    }
+
+    .brochure-card__btn:focus-visible {
+        outline: 3px solid var(--coral, #f25d4d);
+        outline-offset: 3px;
+    }
+
+    .brochure-card__btn i {
+        font-size: 12px;
+    }
+
+    .brochure-card__foot {
+        padding: 14px 6px 4px;
+        border-top: 1px solid rgba(26, 35, 92, .08);
+        margin-top: 16px;
+    }
+
+    /* Right-to-left card (Arabic) */
+
+    .brochure-card[dir="rtl"] .brochure-card__body,
+    .brochure-card[dir="rtl"] .brochure-card__foot {
+        text-align: right;
+    }
+
+    .brochure-card[dir="rtl"] .brochure-card__body h3 {
+        letter-spacing: 0;
+        font-family: "Segoe UI", Tahoma, "Noto Naskh Arabic", Arial, sans-serif;
+        font-weight: 700;
+        font-size: clamp(20px, 1.9vw, 24px);
+    }
+
+    .brochure-card[dir="rtl"] .brochure-card__body p,
+    .brochure-card[dir="rtl"] .brochure-card__btn {
+        font-family: "Segoe UI", Tahoma, "Noto Naskh Arabic", Arial, sans-serif;
+    }
+
+    .brochure-card[dir="rtl"] .brochure-card__eyebrow {
+        letter-spacing: 0;
+        font-size: 12px;
+    }
+
+    /* Bottom note (like the letter section) */
+
+    .brochures__bottom {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 15px;
+        margin-top: 55px;
+        padding-top: 22px;
+        border-top: 1px solid rgba(26, 35, 92, .1);
+        color: var(--muted, #77788b);
+        font-size: 11px;
+    }
+
+    .brochures__bottom i {
+        color: var(--coral, #f25d4d);
+    }
+
+    /* Scroll reveal */
+
+    [data-brochure-reveal] {
+        opacity: 0;
+        transform: translateY(35px);
+        transition: opacity .8s ease, transform .8s cubic-bezier(.2, .7, .2, 1);
+        transition-delay: var(--brochure-delay, 0ms);
+    }
+
+    [data-brochure-reveal].is-visible {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    /* Responsive */
+
+    @media (max-width: 1000px) {
+        .brochures__grid {
+            gap: 16px;
+        }
+
+        .brochure-card {
+            padding: 11px;
+        }
+    }
+
+    /* tablet: one wide card per row, cover on the left */
+    @media (max-width: 900px) {
+        .brochures {
+            padding: 85px 0;
+        }
+
+        .brochures__header {
+            align-items: flex-start;
+            flex-direction: column;
+            gap: 18px;
+            margin-bottom: 40px;
+        }
+
+        .brochures__grid {
+            grid-template-columns: minmax(0, 1fr);
+            gap: 18px;
+            max-width: 720px;
+            margin-inline: auto;
+        }
+
+        .brochure-card {
+            display: grid;
+            grid-template-columns: minmax(200px, 40%) minmax(0, 1fr);
+            grid-template-rows: auto 1fr auto;
+            column-gap: 22px;
+            padding: 14px;
+        }
+
+        .brochure-card__top {
+            grid-column: 1 / -1;
+        }
+
+        .brochure-card__cover {
+            grid-column: 1;
+            grid-row: 2 / 4;
+            aspect-ratio: auto;
+            min-height: 230px;
+        }
+
+        .brochure-card__body {
+            grid-column: 2;
+            grid-row: 2;
+            padding: 6px 6px 0;
+        }
+
+        .brochure-card__foot {
+            grid-column: 2;
+            grid-row: 3;
+            margin-top: 12px;
+        }
+
+        .bcover {
+            width: min(62%, 150px);
+        }
+    }
+
+    /* phones: stacked cards */
+    @media (max-width: 600px) {
+        .brochures {
+            padding: 65px 0;
+        }
+
+        .brochures__header h2 {
+            font-size: 43px;
+        }
+
+        .brochure-card {
+            display: flex;
+        }
+
+        .brochure-card__cover {
+            aspect-ratio: 4 / 3.1;
+            min-height: 0;
+        }
+
+        .bcover {
+            width: min(44%, 170px);
+        }
+
+        .brochure-card__body {
+            padding: 18px 6px 4px;
+        }
+
+        .brochure-card__foot {
+            margin-top: 14px;
+        }
+
+        .brochure-card__actions {
+            flex-direction: column;
+        }
+
+        .brochure-card__btn {
+            width: 100%;
+        }
+
+        .brochures__bottom {
+            align-items: flex-start;
+            font-size: 10px;
+            line-height: 1.7;
+        }
+    }
+
+    /* the old global rule turns .site-container into a centred flex row below 570px: keep this section normal */
+    @media (max-width: 570px) {
+        .brochures .site-container {
+            display: block;
+            text-align: left;
+        }
+
+        .brochures .brochure-card[dir="rtl"] .brochure-card__body,
+        .brochures .brochure-card[dir="rtl"] .brochure-card__foot {
+            text-align: right;
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        [data-brochure-reveal] {
+            opacity: 1;
+            transform: none;
+            transition: none;
+        }
+
+        .brochure-card,
+        .brochure-card__btn,
+        .brochure-card__open,
+        .bcover {
+            transition: none;
+        }
+    }
+
+    /* =========================== END BROCHURES SECTION ============================== */
+
+
     /* =========================== SITE FOOTER============================== */
 
     .site-footer {
@@ -5884,10 +6649,9 @@
 
                 <div class="section-heading section-heading--light" data-reveal="up">
                     <div>
-                        <div class="eyebrow eyebrow--light">
-                            <span class="eyebrow__line"></span>
-                            What we do
-                        </div>
+                        <span class="services-eyebrow">
+                            <span></span> OUR WORK
+                        </span>
 
                         <h2>
                             One door.<br />
@@ -5937,10 +6701,9 @@
                 <!-- Founder content -->
                 <div class="founder__content" data-reveal="right">
 
-                    <div class="section-kicker">
-                        <span class="section-kicker__rule"></span>
-                        <span>Our founder</span>
-                    </div>
+                    <span class="services-eyebrow">
+                            <span></span> OUR FOUNDER
+                        </span>
 
                     <h2>
                         A life spent<br />
@@ -5987,8 +6750,9 @@
             <div class="site-container">
                 <div class="section-heading section-heading--light" data-reveal="up">
                     <div>
-                        <div class="eyebrow eyebrow--light"><span class="eyebrow__line"></span> Trust, earned over time
-                        </div>
+                        <span class="services-eyebrow">
+                            <span></span> TRUST, EARNED OVER TIME
+                        </span>
                         <h2>Showing up<br /><em>is the work.</em></h2>
                     </div>
                     <p>WAFAA’s impact has been recognized by civic leaders, community partners and the people who count
@@ -6262,39 +7026,53 @@
             </div>
         </section>
         
-        <section class="videos" id="stories">
+        <section class="videos" id="stories" aria-labelledby="stories-title">
             <div class="wrap">
-                <div class="section-head">
+                <div class="section-head" data-reveal="up">
                     <span class="tag">Watch</span>
-                    <h2>Hear from our community</h2>
+                    <h2 id="stories-title">Hear from <em>our community.</em></h2>
                     <p>A client testimony and a recording from The Bridge ART, a community broadcast.</p>
                 </div>
                 <div class="vgrid">
-                    <div class="vcard">
-                        <div class="frame"><iframe src="https://www.youtube.com/embed/DUsn83Ddixo"
-                                title="WAFAA client testimony" loading="lazy" allowfullscreen></iframe></div>
+                    <article class="vcard" data-reveal="up" data-delay="1">
+                        <div class="frame">
+                            <a class="vplay" href="https://www.youtube.com/watch?v=DUsn83Ddixo" target="_blank" rel="noopener noreferrer"
+                                data-video-id="DUsn83Ddixo" data-video-title="Client Testimony" aria-label="Play video: Client Testimony">
+                                <img src="https://i.ytimg.com/vi/DUsn83Ddixo/hqdefault.jpg" alt="" loading="lazy" decoding="async">
+                                <span class="vplay__icon" aria-hidden="true"></span>
+                                <span class="vplay__label" aria-hidden="true">Play video</span>
+                            </a>
+                        </div>
                         <div class="meta">
                             <h3>Client Testimony</h3>
                             <p>In their own words, a client shares their experience with WAFAA.</p>
                         </div>
-                    </div>
-                    <div class="vcard">
-                        <div class="frame"><iframe src="https://www.youtube.com/embed/XIu4vSv2uBw" title="The Bridge ART"
-                                loading="lazy" allowfullscreen></iframe></div>
+                    </article>
+                    <article class="vcard" data-reveal="up" data-delay="2">
+                        <div class="frame">
+                            <a class="vplay" href="https://www.youtube.com/watch?v=XIu4vSv2uBw" target="_blank" rel="noopener noreferrer"
+                                data-video-id="XIu4vSv2uBw" data-video-title="The Bridge ART" aria-label="Play video: The Bridge ART">
+                                <img src="https://i.ytimg.com/vi/XIu4vSv2uBw/hqdefault.jpg" alt="" loading="lazy" decoding="async">
+                                <span class="vplay__icon" aria-hidden="true"></span>
+                                <span class="vplay__label" aria-hidden="true">Play video</span>
+                            </a>
+                        </div>
                         <div class="meta">
                             <h3>The Bridge ART</h3>
                             <p>Broadcast recording from March 20 at 9pm EST.</p>
                         </div>
-                    </div>
+                    </article>
                 </div>
             </div>
-    </section>
+        </section>
 
         <section class="support section-pad" id="support">
             <div class="site-container">
                 <div class="section-heading" data-reveal="up">
                     <div>
-                        <div class="eyebrow"><span class="eyebrow__line"></span> Help us grow</div>
+                        <span class="services-eyebrow">
+                            <span></span> HELP US GROW
+                        </span>
                         <h2>There are many ways<br /><em>to stand with WAFAA.</em></h2>
                     </div>
                     <p style="color: #1a235c;">Whether you give time, resources or a one-time gift, your support helps
@@ -6435,6 +7213,164 @@
 
             </div>
         </section>
+
+        <!-- =========================== BROCHURES ============================== -->
+        <section class="brochures" id="brochures" aria-labelledby="brochures-title">
+            <div class="site-container">
+
+                <div class="brochures__header" data-brochure-reveal>
+                    <div>
+                        <div class="eyebrow">
+                            <span class="eyebrow__line"></span>
+                            Take WAFAA with you
+                        </div>
+
+                        <h2 id="brochures-title">Our <em>brochures.</em></h2>
+                    </div>
+
+                    <p>
+                        Download our brochure in English, Arabic or Spanish and share our
+                        services with family, friends and neighbors.
+                    </p>
+                </div>
+
+                <div class="brochures__grid">
+                    <article class="brochure-card brochure-card--ink" lang="en" data-brochure-reveal>
+                        <div class="brochure-card__top">
+                            <span><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> PDF brochure</span>
+                            <span class="brochure-card__lang">English</span>
+                        </div>
+
+                        <!-- Optional: add a picture of page 1 at assets/brochure-english-cover.jpg to show the real cover (the drawn one is the fallback) -->
+                        <a class="brochure-card__cover" href="/assets/Brochure_for_WAFAA.pdf" target="_blank" rel="noopener" aria-label="View brochure: WAFAA brochure">
+                            <span class="bcover" aria-hidden="true">
+                                <span>
+                                    <span class="bcover__bar"></span>
+                                    <span class="bcover__brand" dir="ltr">WAFAA</span>
+                                </span>
+                                <span>
+                                    <span class="bcover__word">Our<br>story</span>
+                                    <span class="bcover__lines"><i></i><i></i><i></i></span>
+                                </span>
+                                <span class="bcover__small" dir="ltr">Women &amp; Families<br>Ascending Association</span>
+                            </span>
+                            <img src="assets/brochure-english-cover.jpg" alt="" decoding="async" hidden onload="this.hidden=false">
+                            <span class="brochure-card__open" aria-hidden="true"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                        </a>
+
+                        <div class="brochure-card__body">
+                            <span class="brochure-card__eyebrow">English</span>
+                            <h3>WAFAA brochure</h3>
+                            <p>Our mission, services and how to reach us &mdash; in English.</p>
+                            <div class="brochure-card__actions">
+                                <a class="brochure-card__btn" href="/assets/Brochure_for_WAFAA.pdf" target="_blank" rel="noopener">
+                                    <i class="fa-solid fa-book-open" aria-hidden="true"></i> View brochure
+                                </a>
+                                <a class="brochure-card__btn brochure-card__btn--ghost" href="/assets/Brochure_for_WAFAA.pdf" download="WAFAA-Brochure-English.pdf">
+                                    <i class="fa-solid fa-download" aria-hidden="true"></i> Download
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="brochure-card__foot">
+                            <span>Free to download &amp; share</span>
+                            <i class="fa-solid fa-star" aria-hidden="true" style="color:var(--coral,#f25d4d)"></i>
+                        </div>
+                    </article>
+                    <article class="brochure-card brochure-card--coral" lang="ar" dir="rtl" data-brochure-reveal>
+                        <div class="brochure-card__top">
+                            <span><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> PDF brochure</span>
+                            <span class="brochure-card__lang">Arabic</span>
+                        </div>
+
+                        <!-- Optional: add a picture of page 1 at assets/brochure-arabic-cover.jpg to show the real cover (the drawn one is the fallback) -->
+                        <a class="brochure-card__cover" href="/assets/Arabic_Brochure.pdf" target="_blank" rel="noopener" aria-label="عرض الكُتيّب: كُتيّب WAFAA">
+                            <span class="bcover" dir="rtl" aria-hidden="true">
+                                <span>
+                                    <span class="bcover__bar"></span>
+                                    <span class="bcover__brand" dir="ltr">WAFAA</span>
+                                </span>
+                                <span>
+                                    <span class="bcover__word">كُتيّب<br>WAFAA</span>
+                                    <span class="bcover__lines"><i></i><i></i><i></i></span>
+                                </span>
+                                <span class="bcover__small" dir="ltr">Women &amp; Families<br>Ascending Association</span>
+                            </span>
+                            <img src="assets/brochure-arabic-cover.jpg" alt="" decoding="async" hidden onload="this.hidden=false">
+                            <span class="brochure-card__open" aria-hidden="true"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                        </a>
+
+                        <div class="brochure-card__body">
+                            <span class="brochure-card__eyebrow">العربية</span>
+                            <h3>كُتيّب WAFAA</h3>
+                            <p>رسالتنا وخدماتنا وكيفية التواصل معنا &mdash; باللغة العربية.</p>
+                            <div class="brochure-card__actions">
+                                <a class="brochure-card__btn" href="/assets/Arabic_Brochure.pdf" target="_blank" rel="noopener">
+                                    <i class="fa-solid fa-book-open" aria-hidden="true"></i> عرض الكُتيّب
+                                </a>
+                                <a class="brochure-card__btn brochure-card__btn--ghost" href="/assets/Arabic_Brochure.pdf" download="WAFAA-Brochure-Arabic.pdf">
+                                    <i class="fa-solid fa-download" aria-hidden="true"></i> تحميل
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="brochure-card__foot">
+                            <span>مجاني للتحميل والمشاركة</span>
+                            <i class="fa-solid fa-star" aria-hidden="true" style="color:var(--coral,#f25d4d)"></i>
+                        </div>
+                    </article>
+                    <article class="brochure-card brochure-card--lavender" lang="es" data-brochure-reveal>
+                        <div class="brochure-card__top">
+                            <span><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> PDF brochure</span>
+                            <span class="brochure-card__lang">Espa&ntilde;ol</span>
+                        </div>
+
+                        <!-- Optional: add a picture of page 1 at assets/brochure-spanish-cover.jpg to show the real cover (the drawn one is the fallback) -->
+                        <a class="brochure-card__cover" href="/assets/Spanish_Brochure_WAFAA.pdf" target="_blank" rel="noopener" aria-label="Ver folleto: Folleto de WAFAA">
+                            <span class="bcover" aria-hidden="true">
+                                <span>
+                                    <span class="bcover__bar"></span>
+                                    <span class="bcover__brand" dir="ltr">WAFAA</span>
+                                </span>
+                                <span>
+                                    <span class="bcover__word">Nuestra<br>historia</span>
+                                    <span class="bcover__lines"><i></i><i></i><i></i></span>
+                                </span>
+                                <span class="bcover__small" dir="ltr">Women &amp; Families<br>Ascending Association</span>
+                            </span>
+                            <img src="assets/brochure-spanish-cover.jpg" alt="" decoding="async" hidden onload="this.hidden=false">
+                            <span class="brochure-card__open" aria-hidden="true"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+                        </a>
+
+                        <div class="brochure-card__body">
+                            <span class="brochure-card__eyebrow">Espa&ntilde;ol</span>
+                            <h3>Folleto de WAFAA</h3>
+                            <p>Nuestra misi&oacute;n, nuestros servicios y c&oacute;mo contactarnos &mdash; en espa&ntilde;ol.</p>
+                            <div class="brochure-card__actions">
+                                <a class="brochure-card__btn" href="/assets/Spanish_Brochure_WAFAA.pdf" target="_blank" rel="noopener">
+                                    <i class="fa-solid fa-book-open" aria-hidden="true"></i> Ver folleto
+                                </a>
+                                <a class="brochure-card__btn brochure-card__btn--ghost" href="/assets/Spanish_Brochure_WAFAA.pdf" download="WAFAA-Folleto-Espanol.pdf">
+                                    <i class="fa-solid fa-download" aria-hidden="true"></i> Descargar
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="brochure-card__foot">
+                            <span>Gratis para descargar y compartir</span>
+                            <i class="fa-solid fa-star" aria-hidden="true" style="color:var(--coral,#f25d4d)"></i>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="brochures__bottom" data-brochure-reveal>
+                    <span>Printable PDFs &mdash; share them with someone who may need support.</span>
+                    <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                </div>
+
+            </div>
+        </section>
+        <!-- =========================== END BROCHURES ============================== -->
 
         <!-- <section class="contact section-pad section-pad--cream" id="contact">
       <div class="site-container contact__grid">
@@ -7723,6 +8659,46 @@
         revealItems.forEach(item => item.classList.add('is-visible'));
     }
 })();
+</script>
+
+<script>
+    /* VIDEOS: the player loads only when the poster is clicked (faster page, nothing is sent to YouTube before) */
+    (function () {
+        document.querySelectorAll('.vplay[data-video-id]').forEach(function (btn) {
+            btn.addEventListener('click', function (event) {
+                event.preventDefault();
+                var frame = btn.parentElement;
+                var iframe = document.createElement('iframe');
+                iframe.src = 'https://www.youtube-nocookie.com/embed/' + btn.dataset.videoId +
+                    '?autoplay=1&rel=0&playsinline=1';
+                iframe.title = btn.dataset.videoTitle || 'Video';
+                iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+                iframe.allowFullscreen = true;
+                iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+                frame.replaceChildren(iframe);
+                iframe.focus();
+            });
+        });
+    })();
+</script>
+
+<script>
+    /* BROCHURES - scroll animation (staggered) */
+    (function () {
+        var items = document.querySelectorAll('#brochures [data-brochure-reveal]');
+        if (!items.length) return;
+        items.forEach(function (el, i) { el.style.setProperty('--brochure-delay', (i * 130) + 'ms'); });
+        if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            items.forEach(function (el) { el.classList.add('is-visible'); });
+            return;
+        }
+        var io = new IntersectionObserver(function (entries, obs) {
+            entries.forEach(function (e) {
+                if (e.isIntersecting) { e.target.classList.add('is-visible'); obs.unobserve(e.target); }
+            });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        items.forEach(function (el) { io.observe(el); });
+    })();
 </script>
 
 <script src="/event-popup.js" defer></script>

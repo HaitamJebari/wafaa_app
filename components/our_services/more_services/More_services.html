@@ -808,29 +808,6 @@
     padding: 38px 0 67px;
   }
 
-  .eyebrow {
-    display: inline-flex;
-    align-items: center;
-    gap: 9px;
-    color: var(--coral);
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: .16em;
-    line-height: 1.2;
-    text-transform: uppercase;
-  }
-
-  .eyebrow--light {
-    color: var(--peach);
-  }
-
-  .eyebrow__line {
-    display: inline-block;
-    width: 29px;
-    height: 1px;
-    background: currentColor;
-  }
-
   .hero h1,
   .section-heading h2,
   .mission__quote p,
@@ -1869,12 +1846,32 @@
     line-height: 1.7;
   }
 
-  .notary-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 14px;
-  }
+      .notary-actions{
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
 
+    .notary-actions .btn-light {
+      background: #fff;
+      color: var(--coral-dark);
+    }
+
+    .notary-actions .btn-light:hover {
+      background: #fff3ea;
+      transform: translateY(-3px);
+    }
+
+    .notary-actions .btn-ghost {
+      border-color: #fff;
+      color: #fff;
+    }
+
+    .notary-actions .btn-ghost:hover {
+      background: #fff;
+      color: var(--ink);
+    }
   .notary-hero .btn-ghost {
     border: 2px solid rgba(255, 255, 255, .7);
     color: #fff;
@@ -2757,7 +2754,7 @@
 
 
 
-  /* ---- Gallery popup (same look as the achievements popup) ---- */
+  /* ---- Gallery viewer: dark screen with arrows, round X, counter, swipe ---- */
   .workshop-modal[hidden] {
     display: none;
   }
@@ -2766,13 +2763,9 @@
     position: fixed;
     inset: 0;
     z-index: 99999;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 24px;
-    background: rgba(10, 13, 30, .88);
-    -webkit-backdrop-filter: blur(7px);
-    backdrop-filter: blur(7px);
+    background: rgba(10, 14, 34, .95);
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
     opacity: 0;
     transition: opacity .25s ease;
   }
@@ -2781,105 +2774,126 @@
     opacity: 1;
   }
 
-  .workshop-modal__panel {
-    position: relative;
-    width: min(100%, 1000px);
-    max-height: 92vh;
+  .workshop-modal__stage {
+    position: absolute;
+    inset: 0;
     display: flex;
-    flex-direction: column;
     align-items: center;
-    transform: translateY(14px) scale(.98);
-    transition: transform .25s ease;
-  }
-
-  .workshop-modal.is-open .workshop-modal__panel {
-    transform: none;
+    justify-content: center;
+    padding: 64px 84px 128px;
   }
 
   .workshop-modal__image {
     display: block;
     max-width: 100%;
-    max-height: 74vh;
+    max-height: 100%;
     width: auto;
     height: auto;
     object-fit: contain;
-    border-radius: 8px;
+    border-radius: 10px;
     background: #fff;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, .5);
+    transition: opacity .2s ease;
   }
 
-  .workshop-modal__content {
-    margin: 14px 50px 0;
+  .workshop-modal__image.is-loading {
+    opacity: .25;
+  }
+
+  .workshop-modal__bar {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 14px 96px calc(18px + env(safe-area-inset-bottom, 0px));
     color: #fff;
     text-align: center;
+    pointer-events: none;
   }
 
-  .workshop-modal__content h2 {
-    margin: 0 0 4px;
+  .workshop-modal__bar h2 {
+    margin: 0 0 3px;
     color: #fff;
     font: 600 16px/1.4 Inter, sans-serif;
   }
 
-  .workshop-modal__content p {
-    margin: 0;
+  .workshop-modal__bar p {
+    max-width: 760px;
+    margin: 0 auto;
     color: rgba(255, 255, 255, .78);
     font-size: 13.5px;
     line-height: 1.5;
   }
 
-  .workshop-modal__close {
+  .workshop-modal__count {
+    margin-top: 6px;
+    color: rgba(255, 255, 255, .6);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: .12em;
+  }
+
+  .workshop-modal__btn {
     position: absolute;
-    top: -18px;
-    right: -18px;
-    z-index: 1;
+    z-index: 2;
     display: grid;
     place-items: center;
-    width: 44px;
-    height: 44px;
+    width: 48px;
+    height: 48px;
     padding: 0;
-    border: 1px solid rgba(255, 255, 255, .35);
+    border: 1px solid rgba(255, 255, 255, .25);
     border-radius: 50%;
-    background: #fff;
-    color: var(--ink);
-    font-size: 25px;
-    line-height: 1;
-    cursor: pointer;
-    transition: background .2s ease, color .2s ease;
-  }
-
-  .workshop-modal__close:hover {
-    background: var(--coral);
+    background: rgba(255, 255, 255, .1);
     color: #fff;
+    font: 400 24px/1 Arial, sans-serif;
+    cursor: pointer;
+    transition: background .2s ease, border-color .2s ease;
   }
 
-  .workshop-modal__close:focus-visible,
+  .workshop-modal__btn:hover {
+    background: var(--coral);
+    border-color: var(--coral);
+  }
+
+  .workshop-modal__btn[hidden] {
+    display: none;
+  }
+
+  .workshop-modal__close { top: 16px; right: 16px; }
+  .workshop-modal__prev,
+  .workshop-modal__next { top: 50%; margin-top: -24px; }
+  .workshop-modal__prev { left: 16px; }
+  .workshop-modal__next { right: 16px; }
+
+  .workshop-modal__btn:focus-visible,
   .workshop-card:focus-visible {
     outline: 3px solid var(--coral);
     outline-offset: 3px;
+  }
+
+  .workshop-modal__btn:focus-visible {
+    outline-color: var(--peach);
+    outline-offset: 2px;
   }
 
   body.modal-open {
     overflow: hidden;
   }
 
-  @media (max-width: 600px) {
-    .workshop-modal {
-      padding: 16px;
-    }
-
-    .workshop-modal__close {
-      top: -14px;
-      right: -8px;
-    }
-
-    .workshop-modal__content {
-      margin: 14px 8px 0;
-    }
+  @media (max-width: 650px) {
+    .workshop-modal__stage { padding: 66px 12px 150px; }
+    .workshop-modal__prev,
+    .workshop-modal__next { top: auto; bottom: 24px; margin-top: 0; }
+    .workshop-modal__prev { left: 14px; }
+    .workshop-modal__next { right: 14px; }
+    .workshop-modal__bar { padding: 12px 76px calc(18px + env(safe-area-inset-bottom, 0px)); }
+    .workshop-modal__bar h2 { font-size: 14px; }
+    .workshop-modal__bar p { font-size: 12.5px; }
   }
 
   @media (prefers-reduced-motion: reduce) {
-
     .workshop-modal,
-    .workshop-modal__panel {
+    .workshop-modal__image {
       transition: none;
     }
   }
@@ -3314,6 +3328,26 @@
     .notary-related-link:hover, .notary-card:hover { transform: none; }
   }
 
+
+  /* Desktop submenu: grows to fit its longest link, so "More Services & Workshops" stays on one line
+     (the link of the page you are on is bold and needs more room than the fixed 230px). */
+  @media (min-width: 871px) {
+    .submenu__menu {
+      width: max-content;
+      min-width: 230px;
+    }
+
+    .submenu__menu a {
+      white-space: nowrap;
+    }
+
+    /* the last dropdown (Contact) is hidden but stuck out past the viewport at ~871-1260px */
+    .nav-dropdown:nth-last-child(2) > .nav-dropdown__menu {
+      left: auto;
+      right: 0;
+    }
+  }
+
 </style>
 <body>
 <div class="topline">
@@ -3722,22 +3756,27 @@
 
   <div class="workshop-modal" id="workshop-modal" hidden role="dialog" aria-modal="true"
     aria-labelledby="workshop-modal-title">
-    <div class="workshop-modal__panel">
-      <button class="workshop-modal__close" id="workshop-modal-close" type="button"
-        aria-label="Close photo preview">&times;</button>
+    <button class="workshop-modal__btn workshop-modal__close" id="workshop-modal-close" type="button"
+      aria-label="Close photo viewer">&times;</button>
+    <button class="workshop-modal__btn workshop-modal__prev" id="workshop-modal-prev" type="button"
+      aria-label="Previous photo">&#8249;</button>
+    <button class="workshop-modal__btn workshop-modal__next" id="workshop-modal-next" type="button"
+      aria-label="Next photo">&#8250;</button>
+    <div class="workshop-modal__stage">
       <img class="workshop-modal__image" id="workshop-modal-image" src="" alt="">
-      <div class="workshop-modal__content">
-        <h2 id="workshop-modal-title"></h2>
-        <p id="workshop-modal-description"></p>
-      </div>
+    </div>
+    <div class="workshop-modal__bar">
+      <h2 id="workshop-modal-title"></h2>
+      <p id="workshop-modal-description"></p>
+      <div class="workshop-modal__count" id="workshop-modal-count"></div>
     </div>
   </div>
   <!-- =========================== END GALLERY ============================== -->
 
   <section class="workshops-details section-padding" aria-labelledby="workshops-details-title">
     <div class="wrap workshops-details-grid">
-      <div class="workshops-details-copy notary-reveal left">
-        <div class="section-label">Home Rehabilitation Program &amp; Weatherization</div>
+      <div class="workshops-details-copy workshops-gallery-head notary-reveal left">
+                <div class="eyebrow"><span></span> Home Rehabilitation Program &amp; Weatherization</div>
         <h2 id="workshops-details-title">Practical help for <span>local households.</span></h2>
         <p>Home Rehabilitation Program &amp; Weatherization</p>
         <p>Also visit <a href="https://passaiccountynj.org/" target="_blank" rel="noopener">passaiccountynj.org</a></p>
@@ -3758,9 +3797,8 @@
           <div class="section-label" style="justify-content:center;color:#fff4ed">More Services &amp; Workshops</div>
           <h2 id="workshops-cta-title">Stay connected with WAFAA.</h2>
           <p>Explore workshops, community activities and practical programs.</p>
-          <div class="notary-actions" style="justify-content:center"><a class="btn btn-light"
-              href="/components/contact/Contact_us.html">Contact WAFAA &nbsp; →</a><a class="btn btn-ghost"
-              href="/components/contact/Client_intake.html">Client Intake Application</a></div>
+          <div class="notary-actions" style="justify-content:center">              <a class="btn btn-light" href="../contact/Client_intake.html">Client Intake Application &nbsp; →</a>
+              <a class="btn btn-ghost" href="../contact/Contact_us.html">Contact WAFAA</a></div>
         </div>
       </div>
     </div>
@@ -3768,7 +3806,9 @@
   
   <section class="notary-related" aria-labelledby="related-title">
     <div class="wrap">
-      <div class="notary-related-head"><span class="tag">Explore more</span>
+      <div class="workshops-gallery-head notary-related-head">        
+        <div class="eyebrow"><span></span>EXPLORE MORE</div>
+
         <h2 id="related-title">Other WAFAA services</h2>
       </div>
       <div class="notary-related-grid"><a class="notary-related-link notary-reveal"
@@ -4115,28 +4155,60 @@
       });
     });
 
-    // -------- Workshops gallery photo popup --------
+    // -------- Workshops gallery viewer: arrows, X, counter, keyboard, swipe --------
     const workshopModal = document.getElementById('workshop-modal');
     const workshopModalImage = document.getElementById('workshop-modal-image');
     const workshopModalTitle = document.getElementById('workshop-modal-title');
     const workshopModalDescription = document.getElementById('workshop-modal-description');
+    const workshopModalCount = document.getElementById('workshop-modal-count');
     const workshopModalClose = document.getElementById('workshop-modal-close');
+    const workshopModalPrev = document.getElementById('workshop-modal-prev');
+    const workshopModalNext = document.getElementById('workshop-modal-next');
     let workshopModalReturnFocus = null;
     let workshopModalTimer = null;
+    let workshopList = [];
+    let workshopIndex = 0;
 
-    function openWorkshopModal(card) {
+    // only the photos the visitor can see right now (follows the selected filter)
+    function visibleWorkshopCards() {
+      return Array.from(document.querySelectorAll('.workshop-item'))
+        .filter(function (item) { return !item.hidden; })
+        .map(function (item) { return item.querySelector('.workshop-card'); });
+    }
+
+    function showWorkshop(i) {
+      workshopIndex = (i + workshopList.length) % workshopList.length;
+      const card = workshopList[workshopIndex];
       const image = card.querySelector('img');
       const title = card.querySelector('h3');
       const description = card.querySelector('p');
-      if (!image || !title || !description) return;
-      clearTimeout(workshopModalTimer);
-      workshopModalReturnFocus = card;
+      workshopModalImage.classList.add('is-loading');
+      workshopModalImage.onload = function () { workshopModalImage.classList.remove('is-loading'); };
+      workshopModalImage.onerror = function () { workshopModalImage.classList.remove('is-loading'); };
       workshopModalImage.src = image.currentSrc || image.src;
       workshopModalImage.alt = image.alt;
-      workshopModalTitle.textContent = title.textContent;
-      workshopModalDescription.textContent = description.textContent;
+      workshopModalTitle.textContent = title ? title.textContent : '';
+      workshopModalDescription.textContent = description ? description.textContent : '';
+      workshopModalCount.textContent = (workshopIndex + 1) + ' / ' + workshopList.length;
+      const single = workshopList.length < 2;
+      workshopModalPrev.hidden = single;
+      workshopModalNext.hidden = single;
+      // warm up the neighbours so the arrows feel instant
+      [1, -1].forEach(function (step) {
+        const near = workshopList[(workshopIndex + step + workshopList.length) % workshopList.length].querySelector('img');
+        const pre = new Image();
+        pre.src = near.currentSrc || near.src;
+      });
+    }
+
+    function openWorkshopModal(card) {
+      workshopList = visibleWorkshopCards();
+      if (!workshopList.length) return;
+      clearTimeout(workshopModalTimer);
+      workshopModalReturnFocus = card;
       workshopModal.hidden = false;
       document.body.classList.add('modal-open');
+      showWorkshop(Math.max(0, workshopList.indexOf(card)));
       requestAnimationFrame(function () { workshopModal.classList.add('is-open'); });
       workshopModalClose.focus();
     }
@@ -4147,21 +4219,42 @@
       document.body.classList.remove('modal-open');
       workshopModalTimer = setTimeout(function () {
         workshopModal.hidden = true;
-        workshopModalImage.src = '';
+        workshopModalImage.removeAttribute('src');
       }, 250);
-      if (workshopModalReturnFocus) workshopModalReturnFocus.focus();
+      if (workshopModalReturnFocus) workshopModalReturnFocus.focus({ preventScroll: true });
     }
 
     document.querySelectorAll('.workshop-card').forEach(function (card) {
       card.addEventListener('click', function () { openWorkshopModal(card); });
     });
     workshopModalClose.addEventListener('click', closeWorkshopModal);
+    workshopModalPrev.addEventListener('click', function () { showWorkshop(workshopIndex - 1); });
+    workshopModalNext.addEventListener('click', function () { showWorkshop(workshopIndex + 1); });
     workshopModal.addEventListener('click', function (event) {
-      if (event.target === workshopModal) closeWorkshopModal();
+      if (event.target === workshopModal || event.target.classList.contains('workshop-modal__stage')) closeWorkshopModal();
     });
     document.addEventListener('keydown', function (event) {
-      if (event.key === 'Escape') closeWorkshopModal();
+      if (workshopModal.hidden) return;
+      if (event.key === 'Escape') { event.preventDefault(); closeWorkshopModal(); }
+      else if (event.key === 'ArrowRight') { showWorkshop(workshopIndex + 1); }
+      else if (event.key === 'ArrowLeft') { showWorkshop(workshopIndex - 1); }
+      else if (event.key === 'Tab') {                         // keep keyboard focus inside the viewer
+        const buttons = Array.from(workshopModal.querySelectorAll('button')).filter(function (b) { return !b.hidden; });
+        const first = buttons[0], last = buttons[buttons.length - 1];
+        if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+        else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+      }
     });
+
+    // swipe left / right on touch screens
+    let workshopTouchX = null;
+    workshopModal.addEventListener('touchstart', function (event) { workshopTouchX = event.touches[0].clientX; }, { passive: true });
+    workshopModal.addEventListener('touchend', function (event) {
+      if (workshopTouchX === null) return;
+      const dx = event.changedTouches[0].clientX - workshopTouchX;
+      workshopTouchX = null;
+      if (Math.abs(dx) > 50) showWorkshop(workshopIndex + (dx < 0 ? 1 : -1));
+    }, { passive: true });
 
     /* Highlight current page
    - the page link itself (dropdown or "More Services" submenu)

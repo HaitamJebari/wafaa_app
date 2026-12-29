@@ -1807,22 +1807,32 @@
     line-height: 1.7;
   }
 
-  .immigration-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 14px;
-  }
+    .immigration-actions {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
 
-  .immigration-hero .btn-ghost {
-    border: 2px solid rgba(255, 255, 255, .7);
-    color: #fff;
-    background: transparent;
-  }
+    .immigration-actions .btn-light {
+      background: #fff;
+      color: var(--coral-dark);
+    }
 
-  .immigration-hero .btn-ghost:hover {
-    background: #fff;
-    color: var(--ink);
-  }
+    .immigration-actions .btn-light:hover {
+      background: #fff3ea;
+      transform: translateY(-3px);
+    }
+
+    .immigration-actions .btn-ghost {
+      border-color: #fff;
+      color: #fff;
+    }
+
+    .immigration-actions .btn-ghost:hover {
+      background: #fff;
+      color: var(--ink);
+    }
 
   .immigration-hero-card {
     padding: 32px;
@@ -2503,7 +2513,7 @@
   
   <section class="immigration-related" aria-labelledby="related-title">
     <div class="wrap">
-      <div class="immigration-related-head"><span class="tag">Explore more</span>
+      <div class="immigration-related-head"><span class="section-label">Explore more</span>
         <h2 id="related-title">Other WAFAA services</h2>
       </div>
       <div class="immigration-related-grid">

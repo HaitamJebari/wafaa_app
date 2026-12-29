@@ -1870,11 +1870,32 @@
     line-height: 1.7;
   }
 
-  .notary-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 14px;
-  }
+        .notary-actions{
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .notary-actions .btn-light {
+      background: #fff;
+      color: var(--coral-dark);
+    }
+
+    .notary-actions .btn-light:hover {
+      background: #fff3ea;
+      transform: translateY(-3px);
+    }
+
+    .notary-actions .btn-ghost {
+      border-color: #fff;
+      color: #fff;
+    }
+
+    .notary-actions .btn-ghost:hover {
+      background: #fff;
+      color: var(--ink);
+    }
 
   .notary-hero .btn-ghost {
     border: 2px solid rgba(255, 255, 255, .7);
@@ -3240,7 +3261,7 @@
 
     <section class="notary-related" aria-labelledby="related-title">
       <div class="wrap">
-        <div class="notary-related-head"><span class="tag">Explore more</span>
+        <div class="notary-related-head"><span class="section-label">Explore more</span>
           <h2 id="related-title">Other WAFAA services</h2>
         </div>
         <div class="notary-related-grid"><a class="notary-related-link notary-reveal"

@@ -1737,7 +1737,32 @@
   .notary-hero h1 { max-width: 700px; margin-bottom: 20px; color: #fff; font-family: Fraunces, Georgia, serif; font-size: clamp(2.5rem, 5vw, 4.2rem); line-height: 1.08; }
   .notary-hero h1 span { color: var(--peach); }
   .notary-hero .lead { max-width: 58ch; margin-bottom: 30px; color: rgba(255,255,255,.74); font-size: 1.1rem; line-height: 1.7; }
-  .notary-actions { display: flex; flex-wrap: wrap; gap: 14px; }
+      .notary-actions{
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .notary-actions .btn-light {
+      background: #fff;
+      color: var(--coral-dark);
+    }
+
+    .notary-actions .btn-light:hover {
+      background: #fff3ea;
+      transform: translateY(-3px);
+    }
+
+    .notary-actions .btn-ghost {
+      border-color: #fff;
+      color: #fff;
+    }
+
+    .notary-actions .btn-ghost:hover {
+      background: #fff;
+      color: var(--ink);
+    }
   .notary-hero .btn-ghost { border: 2px solid rgba(255,255,255,.7); color: #fff; background: transparent; }
   .notary-hero .btn-ghost:hover { background: #fff; color: var(--ink); }
   .notary-hero-card { padding: 32px; border: 1px solid rgba(222,217,245,.18); border-radius: 18px; background: rgba(255,255,255,.07); backdrop-filter: blur(6px); }
@@ -2252,7 +2277,7 @@
   </section>
   <section class="notary-related" aria-labelledby="related-title">
     <div class="wrap">
-      <div class="notary-related-head"><span class="tag">Explore more</span>
+      <div class="notary-related-head"><span class="section-label">Explore more</span>
         <h2 id="related-title">Learn more about WAFAA</h2>
       </div>
       <div class="notary-related-grid"><a class="notary-related-link notary-reveal"

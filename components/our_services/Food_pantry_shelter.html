@@ -2143,6 +2143,33 @@
     background: #fff4ed;
   }
 
+      .food-cta-content .actions {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .food-cta-content .btn-light {
+      background: #fff;
+      color: var(--coral-dark);
+    }
+
+    .food-cta-content .btn-light:hover {
+      background: #fff3ea;
+      transform: translateY(-3px);
+    }
+
+    .food-cta-content .btn-ghost {
+      border-color: #fff;
+      color: #fff;
+    }
+
+    .food-cta-content .btn-ghost:hover {
+      background: #fff;
+      color: var(--ink);
+    }
+
   .food-related {
     padding: 0 0 88px;
     background: var(--lavender-soft);
@@ -2585,57 +2612,112 @@
     .community-gallery-section .gallery { grid-template-columns: 1fr; }
   }
 
-  /* Gallery lightbox */
+  /* Gallery lightbox: dark viewer with arrows, round X, counter, swipe */
   .gallery-lightbox {
     position: fixed;
     inset: 0;
     z-index: 99999;
-    display: grid;
-    place-items: center;
-    padding: 28px;
-    background: rgba(15, 18, 35, .88);
+    background: rgba(10, 14, 34, .95);
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
     opacity: 0;
     visibility: hidden;
     transition: opacity .25s ease, visibility .25s ease;
   }
   .gallery-lightbox.open { opacity: 1; visibility: visible; }
-  .gallery-lightbox__dialog {
-    position: relative;
-    width: min(100%, 1000px);
-    max-height: 92vh;
+  .gallery-lightbox__stage {
+    position: absolute;
+    inset: 0;
     display: flex;
-    flex-direction: column;
     align-items: center;
+    justify-content: center;
+    padding: 64px 84px 92px;
   }
   .gallery-lightbox__image {
     display: block;
     max-width: 100%;
-    max-height: 86vh;
+    max-height: 100%;
     width: auto;
     height: auto;
     object-fit: contain;
-    border: 2px solid rgba(255,255,255,.92);
-    border-radius: 16px;
-    box-shadow: 0 24px 80px rgba(0,0,0,.4);
-  }
-  .gallery-lightbox__close {
-    position: absolute;
-    top: -18px;
-    right: -18px;
-    width: 44px;
-    height: 44px;
-    border: 1px solid rgba(255, 255, 255, .35);
-    border-radius: 50%;
+    border-radius: 10px;
     background: #fff;
-    color: var(--ink, #1a235c);
-    font-size: 25px;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, .5);
+    transition: opacity .2s ease;
+  }
+  .gallery-lightbox__image.is-loading { opacity: .25; }
+  .gallery-lightbox__bar {
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    padding: 14px 20px calc(18px + env(safe-area-inset-bottom, 0px));
+    color: #fff;
+    text-align: center;
+    pointer-events: none;
+  }
+  .gallery-lightbox__cap { font-size: 15px; font-weight: 600; line-height: 1.4; }
+  .gallery-lightbox__count {
+    margin-top: 4px;
+    color: rgba(255, 255, 255, .6);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: .12em;
+  }
+  .gallery-lightbox__btn {
+    position: absolute;
+    z-index: 2;
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    border: 1px solid rgba(255, 255, 255, .25);
+    border-radius: 50%;
+    background: rgba(255, 255, 255, .1);
+    color: #fff;
+    font: 400 24px/1 Arial, sans-serif;
     cursor: pointer;
+    transition: background .2s ease, border-color .2s ease;
   }
+  .gallery-lightbox__btn:hover { background: var(--coral); border-color: var(--coral); }
+  .gallery-lightbox__btn:focus-visible { outline: 3px solid var(--peach); outline-offset: 2px; }
+  .gallery-lightbox__btn[hidden] { display: none; }
+  .gallery-lightbox__close { top: 16px; right: 16px; }
+  .gallery-lightbox__prev, .gallery-lightbox__next { top: 50%; margin-top: -24px; }
+  .gallery-lightbox__prev { left: 16px; }
+  .gallery-lightbox__next { right: 16px; }
   body.gallery-lightbox-open { overflow: hidden; }
-  @media (max-width: 600px) {
-    .gallery-lightbox { padding: 16px; }
-    .gallery-lightbox__close { top: -12px; right: -8px; }
+  @media (max-width: 650px) {
+    .gallery-lightbox__stage { padding: 66px 12px 104px; }
+    .gallery-lightbox__prev, .gallery-lightbox__next { top: auto; bottom: 22px; margin-top: 0; }
+    .gallery-lightbox__prev { left: 14px; }
+    .gallery-lightbox__next { right: 14px; }
+    .gallery-lightbox__bar { padding-inline: 76px; }
+    .gallery-lightbox__cap { font-size: 13.5px; }
   }
+
+  /* gallery tiles: small zoom badge on hover, like the Partnerships gallery */
+  .community-gallery-section .gallery .item:hover,
+  .community-gallery-section .gallery .item:focus-visible {
+    border-color: rgba(242, 93, 77, .45);
+  }
+  .gallery__zoom {
+    position: absolute;
+    top: 10px; right: 10px;
+    display: grid;
+    place-items: center;
+    width: 36px; height: 36px;
+    border-radius: 50%;
+    background: rgba(17, 24, 47, .7);
+    color: #fff;
+    font-size: 14px;
+    opacity: 0;
+    transform: scale(.85);
+    transition: opacity .25s ease, transform .25s ease;
+    pointer-events: none;
+  }
+  .community-gallery-section .gallery .item:hover .gallery__zoom,
+  .community-gallery-section .gallery .item:focus-visible .gallery__zoom { opacity: 1; transform: none; }
+  @media (hover: none) { .gallery__zoom { display: none; } }
 
   /* photos revealed by "See more" slide up and fade in, one after another */
   .gallery .item.gallery-appear {
@@ -2808,7 +2890,6 @@
     .food-related-link:hover { transform: none; }
   }
 
-  .gallery-lightbox__image { max-height: 82vh; max-height: 82dvh; }
 
 </style>
 <body>
@@ -3048,116 +3129,153 @@
           <li class="active" data-cat="all" role="tab" aria-selected="true" tabindex="0">All Work</li>
         </ul>
         <div class="gallery" id="gallery-grid">
-          <button type="button" class="item all web" data-cat="web">
+          <button type="button" aria-label="Open photo" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img11.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>      
-          <button type="button" class="item all web" data-cat="web">
+          <button type="button" aria-label="Open photo" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img7.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>      
-          <button type="button" class="item all web" data-cat="web">
+          <button type="button" aria-label="Open photo" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img19.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>      
-          <button type="button" class="item all web" data-cat="web">
+          <button type="button" aria-label="Open photo" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img27.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>      
-          <button type="button" class="item all web" data-cat="web">
+          <button type="button" aria-label="Open photo" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img28.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>      
-          <button type="button" class="item all web" data-cat="web">
+          <button type="button" aria-label="Open photo" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img29.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>      
-          <button type="button" class="item all web" data-cat="web">
+          <button type="button" aria-label="Open photo" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img30.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>      
-          <button type="button" class="item all web" data-cat="web">
+          <button type="button" aria-label="Open photo" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img31.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>      
-          <button type="button" class="item all web" data-cat="web">
+          <button type="button" aria-label="Open photo" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img32.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>      
-          <button type="button" class="item all web" data-cat="web">
+          <button type="button" aria-label="Open photo" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img33.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>      
-          <button type="button" class="item all web" data-cat="web">
+          <button type="button" aria-label="Open photo" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img34.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>      
-          <button type="button" class="item all web" data-cat="web">
+          <button type="button" aria-label="Open photo" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img22.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>      
-          <button type="button" class="item all web" data-cat="web">
+          <button type="button" aria-label="Open photo" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img23.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>      
-          <button type="button" class="item all web" data-cat="web">
+          <button type="button" aria-label="Open photo" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img24.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>      
-          <button type="button" class="item all web" data-cat="web">
+          <button type="button" aria-label="Open photo" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img25.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>      
-          <button type="button" class="item all web" data-cat="web">
+          <button type="button" aria-label="Open photo" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img26.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>      
-          <button type="button" class="item all web" data-cat="web">
+          <button type="button" aria-label="Open photo" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img20.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>      
-          <button type="button" class="item all web" data-cat="web">
+          <button type="button" aria-label="Open photo" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img21.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>      
-          <button type="button" class="item all web" data-cat="web">
+          <button type="button" aria-label="Open photo" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img14.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>      
-          <button type="button" class="item all web" data-cat="web">
+          <button type="button" aria-label="Open photo" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img15.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>      
-          <button type="button" class="item all web" data-cat="web">
+          <button type="button" aria-label="Open photo" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img18.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>      
-          <button type="button" class="item all web" data-cat="web">
+          <button type="button" aria-label="Open photo" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img10.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>      
-          <button type="button" class="item all web" data-cat="web">
+          <button type="button" aria-label="Open photo" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img12.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>      
-          <button type="button" class="item all web" data-cat="web">
+          <button type="button" aria-label="Open photo" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img13.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>      
-          <button type="button" class="item all web" data-cat="web">
+          <button type="button" aria-label="Open photo" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img8.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>      
-          <button type="button" class="item all web" data-cat="web">
+          <button type="button" aria-label="Open photo" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img9.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>      
-          <button type="button" class="item all web" data-cat="web">
+          <button type="button" aria-label="Open photo" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img16.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>
-          <button type="button" class="item all gfx" data-cat="gfx">
+          <button type="button" aria-label="Open photo" class="item all gfx" data-cat="gfx">
             <img src="/assets/food_pantry_img4.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>     
-          <button type="button" class="item all gfx" data-cat="gfx">
+          <button type="button" aria-label="Open photo" class="item all gfx" data-cat="gfx">
             <img src="/assets/food_pantry_img17.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>
-          <button type="button" class="item all marketing" data-cat="marketing">
+          <button type="button" aria-label="Open photo" class="item all marketing" data-cat="marketing">
             <img src="/assets/food_pantry_img20.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>
-          <button type="button" class="item all web" data-cat="web">
+          <button type="button" aria-label="Open photo" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img1.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>
-          <button type="button" class="item all marketing" data-cat="marketing">
+          <button type="button" aria-label="Open photo" class="item all marketing" data-cat="marketing">
             <img src="/assets/food_pantry_img2.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>
-          <button type="button" class="item all gfx" data-cat="gfx">
+          <button type="button" aria-label="Open photo" class="item all gfx" data-cat="gfx">
             <img src="/assets/food_pantry_img18.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>
-          <button type="button" class="item all gfx" data-cat="gfx">
+          <button type="button" aria-label="Open photo" class="item all gfx" data-cat="gfx">
             <img src="/assets/food_pantry_img19.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>
-          <button type="button" class="item all web" data-cat="web">
+          <button type="button" aria-label="Open photo" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img4.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>
-          <button type="button" class="item all web" data-cat="web">
+          <button type="button" aria-label="Open photo" class="item all web" data-cat="web">
             <img src="/assets/food_pantry_img6.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>
-          <button type="button" class="item all marketing" data-cat="marketing">
+          <button type="button" aria-label="Open photo" class="item all marketing" data-cat="marketing">
             <img src="/assets/food_pantry_img3.jpg" alt="WAFAA community photo" loading="lazy" decoding="async">
+          <span class="gallery__zoom" aria-hidden="true"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
           </button>
         </div>
         <div class="gallery-more" id="gallery-more" hidden>
@@ -3196,9 +3314,10 @@
           <h2 id="food-cta-title">Need food support?</h2>
           <p>If you or someone you know is experiencing hunger, contact WAFAA to learn more about the Food Pantry &amp;
             Shelter program.</p>
-          <div class="food-actions" style="justify-content:center"><a class="btn btn-light"
-              href="/components/contact/Client_intake.html">Client Intake Application &nbsp; →</a><a class="btn btn-ghost"
-              href="/components/contact/Contact_us.html">Contact WAFAA</a></div>
+          <div class="actions">
+              <a class="btn btn-light" href="../contact/Client_intake.html">Client Intake Application &nbsp; →</a>
+              <a class="btn btn-ghost" href="../contact/Contact_us.html">Contact WAFAA</a>
+          </div>
         </div>
       </div>
     </div>
@@ -3206,7 +3325,7 @@
   
   <section class="food-related" aria-labelledby="related-title">
     <div class="wrap">
-      <div class="related-head"><span class="tag">Explore more</span>
+      <div class="related-head"><span class="section-label">Explore more</span>
         <h2 id="related-title">Other WAFAA services</h2>
       </div>
       <div class="food-related-grid">
@@ -3238,10 +3357,14 @@
   </section>
 </main>
 
-<div class="gallery-lightbox" id="gallery-lightbox" aria-hidden="true">
-  <div class="gallery-lightbox__dialog" role="dialog" aria-modal="true" aria-label="Expanded gallery photo">
-    <button class="gallery-lightbox__close" type="button" aria-label="Close image">&times;</button>
-    <img class="gallery-lightbox__image" src="" alt="">
+<div class="gallery-lightbox" id="gallery-lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true">
+  <button class="gallery-lightbox__btn gallery-lightbox__close" type="button" aria-label="Close photo viewer">&times;</button>
+  <button class="gallery-lightbox__btn gallery-lightbox__prev" type="button" aria-label="Previous photo">&#8249;</button>
+  <button class="gallery-lightbox__btn gallery-lightbox__next" type="button" aria-label="Next photo">&#8250;</button>
+  <div class="gallery-lightbox__stage"><img class="gallery-lightbox__image" src="" alt=""></div>
+  <div class="gallery-lightbox__bar">
+    <div class="gallery-lightbox__cap">WAFAA in the community</div>
+    <div class="gallery-lightbox__count"></div>
   </div>
 </div>
 
@@ -3686,43 +3809,99 @@ if (currentLink) {
     }
 }
 
-    // -------- Community gallery lightbox --------
+    // -------- Community gallery lightbox: arrows, X, counter, keyboard, swipe --------
     (function () {
       const lightbox = document.getElementById('gallery-lightbox');
       if (!lightbox) return;
+      const grid = document.querySelector('.community-gallery-section .gallery');
       const preview = lightbox.querySelector('.gallery-lightbox__image');
       const closeButton = lightbox.querySelector('.gallery-lightbox__close');
+      const prevButton = lightbox.querySelector('.gallery-lightbox__prev');
+      const nextButton = lightbox.querySelector('.gallery-lightbox__next');
+      const countEl = lightbox.querySelector('.gallery-lightbox__count');
+      let list = [];
+      let index = 0;
       let previousFocus = null;
 
+      // only the photos the visitor can see right now (respects "See more")
+      function visibleCards() {
+        return Array.from(grid.querySelectorAll('.item')).filter(function (card) { return !card.hidden; });
+      }
+
+      function show(i) {
+        index = (i + list.length) % list.length;
+        const image = list[index].querySelector('img');
+        preview.classList.add('is-loading');
+        preview.onload = function () { preview.classList.remove('is-loading'); };
+        preview.onerror = function () { preview.classList.remove('is-loading'); };
+        preview.src = image.currentSrc || image.src;
+        preview.alt = image.alt || 'Community gallery photo';
+        countEl.textContent = (index + 1) + ' / ' + list.length;
+        const single = list.length < 2;
+        prevButton.hidden = single;
+        nextButton.hidden = single;
+        // warm up the neighbours so arrows feel instant
+        [1, -1].forEach(function (step) {
+          const near = list[(index + step + list.length) % list.length].querySelector('img');
+          const pre = new Image();
+          pre.src = near.currentSrc || near.src;
+        });
+      }
+
+      function openLightbox(card) {
+        list = visibleCards();
+        previousFocus = card;
+        lightbox.classList.add('open');
+        lightbox.setAttribute('aria-hidden', 'false');
+        document.body.classList.add('gallery-lightbox-open');
+        show(Math.max(0, list.indexOf(card)));
+        // the viewer fades in (visibility is still changing), so move focus a moment later
+        setTimeout(function () { closeButton.focus(); }, 60);
+      }
+
       function closeLightbox() {
+        if (!lightbox.classList.contains('open')) return;
         lightbox.classList.remove('open');
         lightbox.setAttribute('aria-hidden', 'true');
         document.body.classList.remove('gallery-lightbox-open');
-        preview.src = '';
-        if (previousFocus) previousFocus.focus();
+        preview.removeAttribute('src');
+        if (previousFocus) previousFocus.focus({ preventScroll: true });
       }
 
-      document.querySelectorAll('.community-gallery-section .gallery .item').forEach(function (card) {
-        card.addEventListener('click', function () {
-          const image = card.querySelector('img');
-          if (!image) return;
-          previousFocus = card;
-          preview.src = image.currentSrc || image.src;
-          preview.alt = image.alt || 'Community gallery photo';
-          lightbox.classList.add('open');
-          lightbox.setAttribute('aria-hidden', 'false');
-          document.body.classList.add('gallery-lightbox-open');
-          closeButton.focus();
-        });
+      grid.addEventListener('click', function (event) {
+        const card = event.target.closest('.item');
+        if (card) openLightbox(card);
       });
 
       closeButton.addEventListener('click', closeLightbox);
+      prevButton.addEventListener('click', function () { show(index - 1); });
+      nextButton.addEventListener('click', function () { show(index + 1); });
       lightbox.addEventListener('click', function (event) {
-        if (event.target === lightbox) closeLightbox();
+        if (event.target === lightbox || event.target.classList.contains('gallery-lightbox__stage')) closeLightbox();
       });
+
       document.addEventListener('keydown', function (event) {
-        if (event.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
+        if (!lightbox.classList.contains('open')) return;
+        if (event.key === 'Escape') { event.preventDefault(); closeLightbox(); }
+        else if (event.key === 'ArrowRight') { show(index + 1); }
+        else if (event.key === 'ArrowLeft') { show(index - 1); }
+        else if (event.key === 'Tab') {                       // keep keyboard focus inside the viewer
+          const buttons = Array.from(lightbox.querySelectorAll('button')).filter(function (b) { return !b.hidden; });
+          const first = buttons[0], last = buttons[buttons.length - 1];
+          if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+          else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+        }
       });
+
+      // swipe left / right on touch screens
+      let startX = null;
+      lightbox.addEventListener('touchstart', function (event) { startX = event.touches[0].clientX; }, { passive: true });
+      lightbox.addEventListener('touchend', function (event) {
+        if (startX === null) return;
+        const dx = event.changedTouches[0].clientX - startX;
+        startX = null;
+        if (Math.abs(dx) > 50) show(index + (dx < 0 ? 1 : -1));
+      }, { passive: true });
     })();
 
   </script>
